@@ -71,7 +71,7 @@ export const consultationProcessSteps = [
     tag: "Első Találkozás",
     title: "Összehangolódás és Tájékozódás",
     lead: "Az első 50 perces ülés a megismerkedésről, a biztonságos ráhangolódásról és a hozott téma feltérképezéséről szól.",
-    desc: "Meghallgatom a történetedet, feltárjuk az aktuális belső dilemmáidat vagy elakadásaidat. Nincs elköteleződési kényszer: az ülés végén mindketten őszintén megvizsgáljuk, megvan-e a kölcsönös szimpátia és bizalom, és én vagyok-e a legmegfelelőbb kísérő a folyamatodhoz. Ha igen, tisztázzuk a kereteket és a ritmust; ha más jellegű támogatásra van szükséged, segítő útmutatással látlak el.",
+    desc: "Meghallgatom a történetedet, feltárjuk az aktuális belső dilemmáidat vagy elakadásaidat. Az ülés végén mindketten őszintén megvizsgáljuk, megvan-e a kölcsönös szimpátia és bizalom, és én vagyok-e a legmegfelelőbb kísérő a folyamatodhoz. Ha igen, tisztázzuk a kereteket és a ritmust; ha más jellegű támogatásra van szükséged, segítő útmutatással látlak el.",
     points: [
       {
         icon: "ear",

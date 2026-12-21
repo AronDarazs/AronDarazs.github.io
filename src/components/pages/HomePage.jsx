@@ -356,7 +356,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow" style={{ color: '#9BD0BC' }}>Kapcsolat és első találkozás</span>
               <h2>Írj pár sort, és megnézzük együtt, mi lehet a következő lépés.</h2>
               <p>
-                Nincs elköteleződési kényszer: egy rövid bemutatkozó levél után 1–2 munkanapon belül
+                Egy rövid bemutatkozó levél után 1–2 munkanapon belül
                 válaszolok, és átláthatóan egyeztetjük a kereteket.
               </p>
             </div>
