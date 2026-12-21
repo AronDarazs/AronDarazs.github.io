@@ -162,6 +162,14 @@ export function MusicIcon(props) {
   );
 }
 
+export function TikTokIcon(props) {
+  return (
+    <svg {...defaultProps} {...props} viewBox="0 0 24 24">
+      <path d="M19.6 8.2a7.3 7.3 0 0 1-4.3-1.4v7.1a5.5 5.5 0 1 1-4.8-5.4v3.2a2.3 2.3 0 1 0 1.6 2.2V2.5h3.2c.2 2.2 1.8 3.9 4.3 4.2v1.5Z" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 // 15. Facebook / Közösség
 export function UsersIcon(props) {
   return (

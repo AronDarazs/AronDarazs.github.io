@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { fourPerspectives, wordRoots } from '../../data/brandContent';
+import { fourPerspectives } from '../../data/brandContent';
 import { integralBasicsData } from '../../data/aboutData';
 import { quadrantsData } from '../../data/quadrantsData';
 import { Compass } from '../sections/Compass';
@@ -20,11 +20,11 @@ export function ApproachPage({ onNavigate, onSelectTopic }) {
             <span>Szemlélet</span>
           </div>
           <span className="eyebrow">Hogyan dolgozom?</span>
-          <h1>Szemlélet, AQAL és a nyelvi háttér</h1>
+          <h1>Szemlélet és AQAL</h1>
           <p className="section-lead">
             A főoldalon a tapasztalat és az emberi találkozás áll elöl. Itt mélyebben is
             bepillanthatsz a mögöttes gondolati keretrendszerbe: Ken Wilber integrál modelljébe,
-            a Tiszta Kommunikációba, a körvezetés elveibe és a magyar szógyökök rendszerébe.
+            a Tiszta Kommunikáció és a körvezetés elveibe.
           </p>
         </div>
       </section>
@@ -42,7 +42,6 @@ export function ApproachPage({ onNavigate, onSelectTopic }) {
                 <span className="perspective-tag">{p.tag}</span>
                 <h3>{p.title}</h3>
                 <p style={{ fontSize: '0.92rem' }}>{p.desc}</p>
-                <span className="perspective-root">{p.root}</span>
               </article>
             ))}
           </div>
@@ -109,8 +108,7 @@ export function ApproachPage({ onNavigate, onSelectTopic }) {
             <span className="eyebrow">Magyar kulturális rétegek</span>
             <h2>A 4 kvadráns együttes képe</h2>
             <p className="section-lead">
-              A hagyományos elemek nálunk nem kötelező díszletek, hanem ott jelennek meg
-              módszertani és kulturális erőforrásként, ahol valóban kapcsolódnak a témához.
+              A hagyományos elemek módszertani és kulturális erőforrásként jelennek meg, amikor valóban kapcsolódnak a témához.
             </p>
           </div>
           <div className="grid-2">
@@ -132,29 +130,6 @@ export function ApproachPage({ onNavigate, onSelectTopic }) {
                   ))}
                 </ul>
               </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Linguistic Roots */}
-      <section className="section section-alt">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Nyelvi háttér · Szóbokrok</span>
-            <h2>Magyar szócsaládok a Teljeskép mögött</h2>
-            <p className="section-lead">
-              A szakdolgozatban kidolgozott szóbokor-logika nem díszítőelem: a programnevek,
-              a beszélgetések és a Szóbokor-rovat gondolati kerete.
-            </p>
-          </div>
-          <div className="roots-grid">
-            {wordRoots.map((r) => (
-              <div className="root-card" key={r.root}>
-                <div className="root-label">{r.root}</div>
-                <div className="root-words">{r.words}</div>
-                <p className="root-meaning">{r.meaning}</p>
-              </div>
             ))}
           </div>
         </div>

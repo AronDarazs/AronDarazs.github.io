@@ -16,10 +16,10 @@ export function BrandSymbol({ size = 32, className = '' }) {
       className={className}
       aria-hidden="true"
     >
-      <circle cx="15.5" cy="20" r="10.25" stroke="currentColor" strokeWidth="1.9" />
-      <circle cx="24.5" cy="20" r="10.25" stroke="currentColor" strokeWidth="1.9" opacity="0.68" />
+      <circle cx="15.25" cy="20" r="9.5" stroke="currentColor" strokeWidth="1.7" />
+      <circle cx="24.75" cy="20" r="9.5" stroke="currentColor" strokeWidth="1.7" opacity="0.68" />
       <path
-        d="M20 10.7C22.4 13.1 23.75 16.4 23.75 20C23.75 23.6 22.4 26.9 20 29.3C17.6 26.9 16.25 23.6 16.25 20C16.25 16.4 17.6 13.1 20 10.7Z"
+        d="M20 11.772A9.5 9.5 0 0 1 20 28.228A9.5 9.5 0 0 1 20 11.772Z"
         fill="var(--color-ochre)"
         fillOpacity="0.88"
       />

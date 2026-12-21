@@ -7,7 +7,7 @@ import {
   fourPerspectives
 } from '../../data/brandContent';
 import { programFormats, upcomingPrograms } from '../../data/programsData';
-import { utonOtthonData, hatarhidData } from '../../data/travelData';
+import { utonOtthonData } from '../../data/travelData';
 import { podcastData } from '../../data/mediaData';
 import { EditorialFrame } from '../common/EditorialFrame';
 
@@ -103,7 +103,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <div className="meta-stat-row">
                 <span className="meta-stat-label">Szakmai keretek</span>
                 <span className="meta-stat-value">
-                  Önismereti kísérés és közösségi facilitáció — nem klinikai terápia.
+                  Önismereti kísérés és közösségi facilitáció
                 </span>
               </div>
             </aside>
@@ -184,7 +184,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                   </span>
                   <h4>Jelenleg nincs meghirdetett dátum</h4>
                   <p>
-                    Az első nyitott Népkör, Esték és Élményműhelyek időpontjai szervezés alatt állnak.
+                    Az első nyitott Népkör, tematikus esték és Élményműhelyek időpontjai szervezés alatt állnak.
                     Ha szeretnél értesítést kapni, jelezd előzetes érdeklődésedet.
                   </p>
                 </div>
@@ -232,8 +232,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             <span className="eyebrow">Szemlélet és teljeskép</span>
             <h2 className="section-title">Egy helyzet mindig több nézőpontból látható</h2>
             <p className="section-lead">
-              A közös munka hátterében az integrál szemlélet áll: nem elég csak a gondolatokat elemezni,
-              ha közben figyelmen kívül marad a test, a kapcsolatok vagy a környezet, amiben élünk.
+              Az integrál szemlélet a gondolatok mellett a test, a kapcsolatok és a környezet tapasztalatát is figyelembe veszi.
             </p>
           </div>
 
@@ -243,7 +242,6 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 <span className="perspective-tag">{p.tag}</span>
                 <h3 style={{ marginBottom: '0.35rem' }}>{p.title}</h3>
                 <p style={{ fontSize: '0.92rem' }}>{p.desc}</p>
-                <span className="perspective-root">{p.root}</span>
               </article>
             ))}
           </div>
@@ -253,7 +251,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               Hogyan dolgozom? — részletes szemlélet és AQAL
             </button>
             <button type="button" className="btn btn-ghost" onClick={() => go('tudastar')}>
-              Szóbokrok és Tudástár →
+              Tudástár →
             </button>
           </div>
         </div>
@@ -292,48 +290,12 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* 7. HATÁRHÍD */}
-      <section className="section" id="hatarhid-blokk">
-        <div className="container">
-          <div className="feature-split reversed">
-            <div>
-              <span className="eyebrow">{hatarhidData.eyebrow}</span>
-              <h2>{hatarhidData.title}</h2>
-              <p className="section-lead" style={{ marginBottom: '1rem' }}>
-                {hatarhidData.lead}
-              </p>
-              <ul className="clean-list" style={{ marginBottom: '1.5rem' }}>
-                {hatarhidData.values.slice(0, 3).map((v) => (
-                  <li key={v.title}>
-                    <span className="list-dot list-dot-terracotta" aria-hidden="true" />
-                    <span><strong>{v.title}:</strong> {v.desc}</span>
-                  </li>
-                ))}
-              </ul>
-              <button type="button" className="btn btn-secondary" onClick={() => go('hatarhid')}>
-                Határhíd programok →
-              </button>
-            </div>
-
-            <div className="feature-split-media">
-              <EditorialFrame
-                src={hatarhidData.heroImage}
-                alt={hatarhidData.heroImageAlt}
-                slot={hatarhidData.heroImageSlot}
-                caption={hatarhidData.heroImageCaption}
-                ratio="16 / 10"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* 8. PODCAST ÉS TARTALMAK */}
       <section className="section section-surface" id="tartalmak">
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">Podcast és tartalmak</span>
-            <h2 className="section-title">Hangok, történetek és szóbokrok</h2>
+            <h2 className="section-title">Hangok, történetek és gondolatok</h2>
             <p className="section-lead">
               Készülő podcast, rövid videós reflexiók és szerkesztett írások az önismeret,
               a kultúra, a nyelv és az emberi tapasztalat határterületeiről.
@@ -346,10 +308,9 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 <span className="status-dot" aria-hidden="true" />
                 {podcastData.status}
               </span>
-              <h3>{podcastData.workingTitle} (podcast)</h3>
+              <h3>{podcastData.workingTitle} podcast</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Beszélgetések és Szóbokor-jegyzetek. A „{podcastData.workingTitle}” jelenleg munkacím;
-                az első epizódok előkészületben vannak.
+                Beszélgetések és jegyzetek. A „{podcastData.workingTitle}” az első epizódok előkészületben vannak.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('podcast')}>
                 Podcast oldal →
@@ -360,9 +321,9 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <span className="status-pill status-pill-forest" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
                 Olvasnivaló
               </span>
-              <h3>Tudástár és Szóbokor</h3>
+              <h3>Tudástár</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Magazinszerű írások magyar szógyökökről, mesékről, archetípusokról és
+                Magazinszerű írások a magyar nyelvről, mesékről, archetípusokról és
                 személyiségtípusokról (MBTI, Enneagram).
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('tudastar')}>
@@ -377,7 +338,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <h3>Digitális műhely</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
                 Fejlesztési és validációs szakaszban lévő digitális eszközötletek: önreflexiós napló,
-                szóbokor-tudástár és külhoni közösségi tér.
+                tudástár és külhoni közösségi tér.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
                 Projektek megtekintése →

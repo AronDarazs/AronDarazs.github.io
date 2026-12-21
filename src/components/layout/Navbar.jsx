@@ -228,15 +228,6 @@ export function Navbar({ currentRoute, onNavigate }) {
               </li>
               <li>
                 <a
-                  href="#/tudastar"
-                  className={`mobile-nav-link ${currentRoute === 'tudastar' ? 'active' : ''}`}
-                  onClick={(e) => handleLink(e, 'tudastar')}
-                >
-                  Tudástár
-                </a>
-              </li>
-              <li>
-                <a
                   href="#/digitalis-muhely"
                   className={`mobile-nav-link ${currentRoute === 'digitalis-muhely' ? 'active' : ''}`}
                   onClick={(e) => handleLink(e, 'digitalis-muhely')}

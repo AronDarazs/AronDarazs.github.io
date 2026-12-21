@@ -57,7 +57,7 @@ export const galleryTimelineEvents = [
     desc: "Intenzív hétvégi folyamat a magyar népmesék beavatási útjairól. Hogyan segít a sárkánnyal való küzdelem a lehasított belső életerő integrálásában és a valódi önelfogadásban?",
     highlights: [
       "3-2-1 árnyékmunka gyakorlata",
-      "A 7 magyar vezérgyök a beszédben",
+      "Magyar nyelv és hétköznapi tapasztalat",
       "Meseelemzés és archetipikus rajzok"
     ],
     icon: "shield",

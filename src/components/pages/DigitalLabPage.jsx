@@ -44,14 +44,13 @@ export function DigitalLabPage({ onNavigate, onSelectTopic }) {
           {/* Explicitly illustrative diagram replacing removed fake HRV/sleep dashboard */}
           <div className="card-sand">
             <span className="status-pill" style={{ marginBottom: '0.75rem' }}>
-              Illusztratív vázlat · nem valós adat
+              Koncepció · fejlesztési terv
             </span>
-            <h3>Hogyan gondolkodunk a négy nézőpontú naplózásról?</h3>
+            <h3>Négy nézőpontú önreflexiós napló</h3>
             <p style={{ maxWidth: '720px' }}>
-              A korábbi weboldalon szereplő HRV- és alvásértékeket tartalmazó műszerfalat eltávolítottuk,
-              hogy ne keltsen orvosi vagy mérési szolgáltatás benyomást. Az alábbi vázlat kizárólag
-              annak a szemléleti elvnek az illusztrációja, hogyan lehetne egy jövőbeli önreflexiós
-              eszközben egyben látni a négy életterületet:
+              Egy tervezett naplóban röviden rögzítheted, hogyan élted meg a napot. A négy nézőpont
+              segíthet észrevenni a belső élmény, a test, a kapcsolatok és a környezet összefüggéseit.
+              Ez még koncepció, az eszköz fejlesztés alatt áll.
             </p>
             <div className="illustrative-grid">
               <div className="illustrative-cell">

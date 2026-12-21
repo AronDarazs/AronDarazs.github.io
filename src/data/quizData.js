@@ -109,7 +109,7 @@ export const quizQuestions = [
         preference: { tech: false, folklore: true },
         icon: "sprout",
         title: "Kultúra, nyelv és szimbólumok:",
-        desc: "Megszólítanak a történetek, a magyar szóbokrok jelentésrétegei és a kulturális gyökerek önismereti nézőpontjai."
+        desc: "Megszólítanak a történetek, a magyar nyelv és kultúra önismereti nézőpontjai."
       },
       {
         approachId: "community",
@@ -141,7 +141,7 @@ export const pillarResults = {
   },
   2: {
     focusName: "Elme és Tiszta Rálátás (Mentális Pillér)",
-    coreInsight: "A válaszaid alapján a legfőbb belső igényed most a tisztánlátás és a helyzetek átfogó megértése. Gyakran nem maguk a körülmények akasztanak meg bennünket, hanem azok a rögzült gondolati minták és előfeltevések, amelyeken keresztül a helyzetünket szemléljük.",
+    coreInsight: "A válaszaid alapján a legfőbb belső igényed most a tisztánlátás és a helyzetek átfogó megértése. A helyzetünkről alkotott rögzült gondolati minták és előfeltevések gyakran befolyásolják, merre indulunk tovább.",
     practices: [
       "Gondolatok átkeretezése: a korlátozó belső mondatok és feltételezések tudatos feltárása és újragondolása.",
       "Tiszta Kommunikáció az önreflexióban: belső játszmák helyett nyílt, felelősségteljes helyzetértékelés.",
@@ -159,7 +159,7 @@ export const pillarResults = {
   },
   4: {
     focusName: "Szellem és Életértelmezés (Szellemi Pillér)",
-    coreInsight: "A válaszaid arra utalnak, hogy a hétköznapi feladatokon túl mélyebb életértelemre, belső békére és szellemi megalapozottságra vágysz. Az integrál szemlélet a transzcendens tapasztalatokat nem elszállásként, hanem a kiteljesedő személyiség természetes részeként kezeli.",
+    coreInsight: "A válaszaid arra utalnak, hogy a hétköznapi feladatokon túl mélyebb életértelemre, belső békére és szellemi megalapozottságra vágysz. Az integrál szemlélet a transzcendens tapasztalatokat a személyiség tágabb összefüggésében vizsgálja.",
     practices: [
       "Csendes figyelem: a mindennapi megállás, a tanú-tudatosság (belső megfigyelő) rendszeres megélése.",
       "Gyökerek és tágabb rend: a személyes életút beágyazása a tágabb emberi és természeti összefüggésekbe.",
@@ -178,10 +178,10 @@ export const approachRecommendations = {
   },
   language: {
     badge: "Nyelv és történetek",
-    name: "Tudástár és Esték",
-    serviceName: "Esték",
-    desc: "Érdemes belenézned a Tudástár és a Szóbokor-tartalmak világába, vagy figyelni a kötetlen, történetekre és nyelvi reflexióra épülő Estéket.",
-    actionText: "Érdeklődöm az Esték iránt"
+    name: "Tudástár és tematikus esték",
+    serviceName: "Tematikus esték",
+    desc: "Érdemes belenézned a Tudástárba, vagy figyelni a történetekre és nyelvi reflexióra épülő tematikus estéket.",
+    actionText: "Érdeklődöm a tematikus esték iránt"
   },
   community: {
     badge: "Közös tér",

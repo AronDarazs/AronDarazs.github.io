@@ -56,7 +56,7 @@ export const pillarsData = [
     title: "Árnyék-pillér: Népmesei beavatás és érzelmi integráció",
     lead: "A háttérbe szorított érzések és nehezen vállalt belső részeink integrálása a magyar népmesék szimbolikus útmutatásával és Ken Wilber 3-2-1 módszerével.",
     dimensionTitle: "Integrál Szemlélet és Belső Árnyékmunka",
-    dimensionDesc: "A népmese a lélek térképe: a próbák és a sárkány nem elpusztítandó ellenségek, hanem a tudattalanba szorult életerőnk, amelyet a táltos paripa (tiszta, éber tudat) segítségével szelídítünk értékes belső erőforrássá. Az 5 alapérzelem (düh, félelem, szomorúság, öröm, szeretet) biztonságos megélése.",
+    dimensionDesc: "A népmese a lélek térképe: a próbák és a sárkány a tudattalanba szorult életerőt jelenítik meg, amelyet a táltos paripa (tiszta, éber tudat) segítségével szelídítünk értékes belső erőforrássá. Az 5 alapérzelem (düh, félelem, szomorúság, öröm, szeretet) biztonságos megélése.",
     tags: [
       "Népmesei archetípusok",
       "Árnyékmunka",
@@ -93,6 +93,6 @@ export const pillarsData = [
         desc: "Napi lelassulás és elcsendesedés: a természet ritmusának megfigyelése, egy archaikus népi fohász felidézése és a tiszta jelenlét csendjében való megpihenés."
       }
     ],
-    quote: "„A csend nem a hang hiánya, hanem a lélek tágas jelenléte.”"
+    quote: "„A csendben a lélek tágas jelenléte válik érzékelhetővé.”"
   }
 ];

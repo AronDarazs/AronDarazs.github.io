@@ -4,7 +4,7 @@ import { brandConfig } from '../../config/brand';
 const topicOptions = [
   'Egyéni útitárs',
   'Népkör (előzetes érdeklődés)',
-  'Esték (előzetes érdeklődés)',
+  'Tematikus esték (előzetes érdeklődés)',
   'Élményműhelyek (előzetes érdeklődés)',
   'Elvonulások (előzetes érdeklődés)',
   'Határhíd (külhoni közösségi együttműködés)',
@@ -82,7 +82,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
           <h1>Írj pár sort</h1>
           <p className="section-lead">
             Akár az Egyéni útitárs, akár egy közösségi program, a Határhíd, egy vendégbeszélgetés
-            vagy a Digitális műhely kapcsán keresel, 1–2 munkanapon belül válaszolok.
+            vagy a Digitális műhely kapcsán keresel, írj bátran. Amint lehet, válaszolok.
           </p>
         </div>
       </section>
@@ -145,12 +145,8 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                   <div>
                     <strong>Közösségi profilok</strong>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
-                      <a href="https://www.instagram.com/arondarazs.integral" target="_blank" rel="noopener noreferrer">
-                        Instagram: @arondarazs.integral
-                      </a>
-                      <a href="https://www.tiktok.com/@arondarazs.integral" target="_blank" rel="noopener noreferrer">
-                        TikTok: @arondarazs.integral
-                      </a>
+                      <span>Instagram</span>
+                      <span>TikTok</span>
                     </div>
                   </div>
                 </div>
@@ -170,6 +166,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
               <h3 style={{ marginBottom: '0.35rem' }}>Üzenet előkészítése</h3>
               <p style={{ fontSize: '0.9rem', marginBottom: '1.5rem' }}>
                 Nem kell mindent részletesen megírnod: elég pár sor arról, mivel kapcsolatban keresel.
+                Az oldal nem küldi el automatikusan az üzenetet. A levelezőprogramodban még a Küldésre kell kattintanod.
               </p>
 
               <form onSubmit={handleMailtoSubmit}>

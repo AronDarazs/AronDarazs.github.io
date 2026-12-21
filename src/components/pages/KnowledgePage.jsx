@@ -2,10 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { knowledgeCategories, knowledgeArticles } from '../../data/knowledgeData';
 
 export function KnowledgePage({ onNavigate }) {
-  const [selectedCategory, setSelectedCategory] = useState('Mind');
+  const [selectedCategory, setSelectedCategory] = useState('Összes');
   const [activeArticle, setActiveArticle] = useState(null);
 
-  const filtered = selectedCategory === 'Mind'
+  const filtered = selectedCategory === 'Összes'
     ? knowledgeArticles
     : knowledgeArticles.filter((a) => a.category === selectedCategory);
 
@@ -35,8 +35,8 @@ export function KnowledgePage({ onNavigate }) {
           <span className="eyebrow">Magazin és háttérírások</span>
           <h1>Tudástár és archetípusok</h1>
           <p className="section-lead">
-            Szerkesztett esszék a magyar szógyökökről, népmesék szimbolikájáról, a Világfa és a
-            Tejút gondolati képeiről, valamint a személyiségtípusokról (MBTI, Enneagram).
+            Szerkesztett írások a magyar nyelv és tapasztalat kapcsolatáról, népmesék szimbolikájáról,
+            a Világfa és a Tejút gondolati képeiről, valamint a személyiségtípusokról (MBTI, Enneagram).
           </p>
         </div>
       </section>
@@ -88,13 +88,6 @@ export function KnowledgePage({ onNavigate }) {
             ))}
           </div>
 
-          <div className="callout-box" style={{ marginTop: '2.5rem' }}>
-            <h4>Szerkesztőségi megjegyzés</h4>
-            <p>
-              A Tudástár írásai önismereti és kulturális gondolatébresztők — nem minősülnek
-              pszichológiai vagy orvosi szakmai tájékoztatónak.
-            </p>
-          </div>
         </div>
       </section>
 

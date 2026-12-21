@@ -36,11 +36,11 @@ export const servicesData = [
     visibility: "all",
     icon: "sprout",
     type: "Szimbolikus Mélylélektan",
-    name: "Népmesék, Archetípusok és a 7 Vezérgyök",
+    name: "Népmesék és archetípusok",
     desc: "Szakdolgozati kutatásomon alapuló módszertan: a magyar népmesék próbatételei, a nyelv gyökrendszere és az archetípusok (Világfa, Tejút, Tarot) mint belső beavatási térképek.",
     features: [
       "Népmesei 3-2-1 árnyékmunka és a belső sárkányok megszelídítése",
-      "A 7 magyar vezérgyök bölcselete a kognitív átkeretezésben",
+      "Népmesék és szimbolikus történetek",
       "Archetípusos szimbólumok az elakadások feloldására"
     ],
     buttonText: "Részletek és jelentkezés →",
@@ -89,14 +89,14 @@ export const consultationProcessSteps = [
         text: "Rendszeres heti folyamat vagy 1–3 alkalmas fókuszált orientáció megbeszélése."
       }
     ],
-    quote: "„Az első ülés nem elköteleződés, hanem a tiszta rálátás és az összehangolódás tere.”"
+    quote: "„Az első ülés a tiszta rálátás és az összehangolódás tere.”"
   },
   {
     step: "02",
     tag: "Módszertanunk",
     title: "Személyre Szabott Eszköztár",
-    lead: "A kísérés nem egyetlen merev sablonra épül, hanem az elme, a test, az érzelmek és a szimbólumok integrált találkozására.",
-    desc: "A folyamatban az adott helyzethez és a te személyiségedhez igazítjuk az eszközöket: a Tiszta Kommunikáció segít a mindennapi kapcsolatok és konfliktusok rendezésében; a személyiségtípustanok (MBTI, Enneagram) rávilágítanak a kognitív és motivációs szűrőidre; míg az elmélyült fázisokban a magyar népmesék, a 7 vezérgyök vagy az élettani jelzések (HRV, légzés) támogatják a mélyebb rendeződést.",
+    lead: "A kísérés az elme, a test, az érzelmek és a szimbólumok tapasztalatát kapcsolja össze.",
+    desc: "A folyamatban az adott helyzethez és a te személyiségedhez igazítjuk az eszközöket: a Tiszta Kommunikáció segít a mindennapi kapcsolatok és konfliktusok rendezésében; a személyiségtípustanok (MBTI, Enneagram) rávilágítanak a kognitív és motivációs szűrőidre; míg az elmélyült fázisokban a magyar népmesék, a nyelvi reflexió vagy a testi jelzések (HRV, légzés) támogatják a mélyebb rendeződést.",
     points: [
       {
         icon: "speech",
@@ -139,13 +139,13 @@ export const consultationProcessSteps = [
         text: "Nem diagnosztizálunk: önismereti és életvezetési kísérést végzünk egészséges keretek között."
       }
     ],
-    quote: "„A tiszta határok nem korlátot jelentenek, hanem a valódi biztonság és méltóság garanciáját.”"
+    quote: "„A tiszta határok a biztonság és a méltóság alapjai.”"
   },
   {
     step: "04",
     tag: "Szemléletünk",
-    title: "Nem „Javítás”, hanem Integráció",
-    lead: "Az önismeret nem hibák kijavítása, hanem a bennünk lévő részek megbékélése és felnőtt kibontakoztatása.",
+    title: "Integráció és önismeret",
+    lead: "Az önismeret a bennünk lévő részek megértését és összehangolását támogatja.",
     desc: "A modern ember ritkán beteg a szó szoros értelmében, viszont gyakran elszigetelődött a testi valóságától, megrekedt a megszokott szerepeiben, vagy hiányzik a kapcsolata a mélyebb gyökereivel. A kísérés során nem hibás alkatrészt keresünk. A cél a belső autonómia, az érzelmi érettség elmélyítése, a lehasított részek integrálása és a szabadabb, örömtelibb mindennapi jelenlét.",
     points: [
       {
@@ -156,7 +156,7 @@ export const consultationProcessSteps = [
       {
         icon: "soul",
         label: "Árnyékintegráció",
-        text: "A nehéz érzések nem ellenségek, hanem átalakítható belső életerő-források."
+        text: "A nehéz érzések fontos belső erőforrásokra és szükségletekre irányíthatják a figyelmet."
       },
       {
         icon: "sparkle",
@@ -164,7 +164,7 @@ export const consultationProcessSteps = [
         text: "Képessé válni a saját életünkért való felelős, örömteli és békés helytállásra."
       }
     ],
-    quote: "„A cél nem a tökéletesség, hanem a teljesség: önmagunk minden részének elfogadása és szabad megélése.”"
+    quote: "„A teljesség önmagunk minden részének elfogadásával és szabad megélésével alakul.”"
   }
 ];
 

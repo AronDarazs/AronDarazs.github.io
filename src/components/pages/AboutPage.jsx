@@ -1,7 +1,6 @@
 import React from 'react';
 import { brandConfig } from '../../config/brand';
 import { journeyData } from '../../data/journeyData';
-import { photoGuidelines } from '../../data/brandContent';
 import { EditorialFrame } from '../common/EditorialFrame';
 
 export function AboutPage({ onNavigate, onSelectTopic }) {
@@ -23,9 +22,9 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
                 a külföldi tapasztalat, a közösségi kultúra és az önismereti kísérés találkozik.
               </p>
               <p>
-                Nem guru-szerepből és nem elvont elméleti magaslatról dolgozom: érdekel, hogyan
-                válik egy megélt élményből, egy beszélgetésből vagy egy közös délutánból olyan
-                tiszta nézőpont, amivel a hétköznapokban is lehet mit kezdeni.
+                A józan gondolkodás, a megélt élmény és a hétköznapokban is használható belátások érdekelnek.
+                Így válik egy beszélgetésből vagy egy közös délutánból olyan tiszta nézőpont, amivel
+                a gyakorlatban is lehet mit kezdeni.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
                 <button type="button" className="btn btn-primary" onClick={() => onSelectTopic('Egyéni útitárs')}>
@@ -40,8 +39,8 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
             <div className="feature-split-media" style={{ maxWidth: '380px', marginLeft: 'auto', width: '100%' }}>
               <EditorialFrame
                 slot="portrait"
-                alt="Darázs Áron természetes fényű portréfotójának helye"
-                caption="Profilkép helye (természetes fényű portré)"
+                alt="Visszafogott, geometrikus portréhelykitöltő, amíg valódi portré nem kerül az oldalra"
+                showHint={false}
                 ratio="4 / 5"
               />
             </div>
@@ -95,47 +94,6 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* Photo Direction Guide */}
-      <section className="section section-alt">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Vizuális arculati irányelv</span>
-            <h2>Három fotótípus a valódi jelenléthez</h2>
-            <p className="section-lead">
-              A Teljeskép elsődleges vizuális hordozója nem egy logó vagy illusztráció, hanem
-              valódi portrék és saját környezetből származó fotók. Addig visszafogott helykitöltő
-              kompozíciók állnak a képek helyén.
-            </p>
-          </div>
-
-          <div className="grid-3">
-            {photoGuidelines.map((guide) => (
-              <article className="card" key={guide.type}>
-                <h3>{guide.type}</h3>
-                <p style={{ fontSize: '0.9rem', marginBottom: '1rem' }}>{guide.purpose}</p>
-                <div className="detail-block-label">Ajánlott</div>
-                <ul className="clean-list" style={{ marginBottom: '1rem' }}>
-                  {guide.doList.map((item, i) => (
-                    <li key={i} style={{ fontSize: '0.88rem' }}>
-                      <span className="list-dot" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <div className="detail-block-label" style={{ color: 'var(--color-terracotta)' }}>Kerülendő</div>
-                <ul className="clean-list">
-                  {guide.avoidList.map((item, i) => (
-                    <li key={i} style={{ fontSize: '0.88rem' }}>
-                      <span className="list-dot list-dot-terracotta" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

@@ -5,7 +5,7 @@ export const podcastData = {
   subtitle:
     'Beszélgetések és hangzó jegyzetek az önismeret, a kultúra, az emberi tapasztalat, az utazás, az identitás, a közösség és a nyelv határán.',
   description:
-    'A „Szóköz” jelenleg munkacím. Az első epizódok előkészületben vannak — amint megjelennek, itt hallgathatók meg rövid leírással, vendégbemutatóval és linkekkel. Addig nem szerepeltetünk meg nem jelent epizódokat valós tartalomként.',
+    'Az első epizódok előkészületben vannak',
   themes: [
     'Önismeret és mindennapi nézőpontváltás',
     'Kultúra, hagyomány és kortárs élet',
@@ -13,17 +13,11 @@ export const podcastData = {
     'Többes kötődés és közösségi tapasztalat',
     'Nyelv, gondolkodás és jelentésrétegek'
   ],
-  szobokorSegment: {
-    title: 'Szóbokor-rovat',
+  languageSegment: {
+    title: 'Nyelvi jegyzetek',
     status: 'Visszatérő rovat (előkészületben)',
     desc:
-      'Egy-egy magyar szócsalád jelentésrétegeit vizsgáljuk meg emberi tapasztalatokon keresztül — nem száraz nyelvészkedésként, hanem gondolatébresztő nézőpontként.',
-    sampleRoots: [
-      { root: 'LÁT', words: 'rálátás · átlát · belátás · látókör' },
-      { root: 'SZER', words: 'szeretet · szerkezet · szerves · szerep' },
-      { root: 'ŰR / CSEND', words: 'szünet · figyelem · elcsendesedés' },
-      { root: 'MÉR', words: 'mérték · mérleg · mérlegel' }
-    ]
+      'A magyar szavak jelentésrétegeit emberi tapasztalatokon keresztül vizsgáljuk, új kérdéseket keresve a hétköznapi nyelvben.',
   },
   plannedSlots: [
     {
@@ -35,8 +29,8 @@ export const podcastData = {
     {
       number: '02',
       status: 'Előkészületben',
-      title: 'Szóbokor: LÁT és ŰR — mit ad a szünet a rálátásnak?',
-      desc: 'Az első Szóbokor-jegyzet arról, hogyan segít a lelassulás és a figyelem abban, hogy másképp lássuk a helyzeteinket.'
+      title: 'Mit ad a szünet a rálátásnak?',
+      desc: 'Tervezett jegyzet arról, hogyan segít a lelassulás és a figyelem abban, hogy másképp lássuk a helyzeteinket.'
     },
     {
       number: '03',
@@ -51,18 +45,18 @@ export const socialChannels = [
   {
     id: 'instagram',
     name: 'Instagram',
-    handle: '@arondarazs.integral',
+    handle: '',
     url: 'https://www.instagram.com/arondarazs.integral',
     available: true,
-    desc: 'Rövid jegyzetek, fotók, program-előzetesek és vizuális Szóbokor-lapok.'
+    desc: 'Rövid videók és jegyzetek az önismeretről és a hétköznapi tapasztalatokról.'
   },
   {
     id: 'tiktok',
     name: 'TikTok',
-    handle: '@arondarazs.integral',
+    handle: '',
     url: 'https://www.tiktok.com/@arondarazs.integral',
     available: true,
-    desc: 'Rövid videók hétköznapi önismereti kérdésekről, nyelvi érdekességekről és utazásokról.'
+    desc: 'Rövid videók és jegyzetek az önismeretről és a hétköznapi tapasztalatokról.'
   },
   {
     id: 'youtube',
@@ -93,7 +87,7 @@ export const shortVideoPillars = [
   },
   {
     title: 'Kulturális és nyelvi érdekességek',
-    desc: 'Szóbokor-minivideók: mit rejtenek a hétköznapi magyar szavaink.'
+    desc: 'Rövid videók a hétköznapi magyar szavak és történetek jelentésrétegeiről.'
   },
   {
     title: 'Utazások és helyszíni tapasztalatok',
@@ -101,7 +95,7 @@ export const shortVideoPillars = [
   },
   {
     title: 'Közösségi alkalmak és programok',
-    desc: 'Betekintés a Népkör, Esték és Élményműhelyek készülésébe és hangulatába.'
+    desc: 'Betekintés a Népkör, Tematikus esték és Élményműhelyek készülésébe és hangulatába.'
   },
   {
     title: 'Szakmai reflexiók',
@@ -122,10 +116,10 @@ export const digitalLabProjects = [
   {
     id: 'szobokor-tudastar',
     status: 'Koncepció / Prototípus-terv',
-    title: 'Magyar szóbokrok és kulturális tudástár',
+    title: 'Magyar nyelv és kulturális tudástár',
     tag: 'Nyelv és kultúra',
     desc:
-      'Interaktív szótár- és térképterv, amely vizuálisan mutatja meg a magyar szógyökök és szóbokrok kapcsolódásait, történelmi és mindennapi jelentésrétegeit.',
+      'Interaktív szótár- és térképterv, amely a magyar szavak történeti és mindennapi jelentésrétegeit mutatná be.',
     note: 'Első lépésként a weboldal Tudástár és Szóköz-rovataiban teszteljük a tartalmi szerkezetet.'
   },
   {

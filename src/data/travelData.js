@@ -2,10 +2,10 @@ export const utonOtthonData = {
   eyebrow: 'Úton–otthon',
   title: 'Elindulás, távolság és visszatérés.',
   lead:
-    'Belhoni és külhoni helyszínekhez, kulturális találkozásokhoz és emberi történetekhez kapcsolódó tartalmak és programötletek. Az utazás mint nézőpontváltás — nem mint menekülés és nem mint csodaszer.',
+    'Belhoni és külhoni helyszínekhez, kulturális találkozásokhoz és emberi történetekhez kapcsolódó tartalmak és programötletek. Az utazás új nézőpontot adhat, ha időt hagyunk a megfigyelésre és a hazatérés utáni átgondolásra.',
   heroImage: null,
   heroImageSlot: 'uton',
-  heroImageCaption: 'Fotó helye: táj, út vagy helyszíni pillanat (saját utazási fotó)',
+  heroImageCaption: 'Elindulás, távolság és visszatérés',
   heroImageAlt:
     'Úton–otthon utazási és helyszíni fotó helye',
   principle: {
@@ -17,7 +17,7 @@ export const utonOtthonData = {
   pillars: [
     {
       title: 'Belhoni és külhoni helyszínek',
-      desc: 'Nem turistalátványosságok pipálása, hanem lassabb időtöltés konkrét városokban, tájakon és közösségekben.'
+      desc: 'Lassabb időtöltés konkrét városokban, tájakon és közösségekben, figyelemmel a hely mindennapi életére.'
     },
     {
       title: 'Kulturális és közösségi találkozások',
@@ -51,7 +51,7 @@ export const utonOtthonData = {
   ],
   disclaimers: [
     'Az Úton–otthon tartalmak és helyszíni programok nem minősülnek terápiának: egy utazás önmagában nem jelent feldolgozást vagy gyógyulást.',
-    'A weboldal és Darázs Áron nem működik kereskedelmi utazásszervezőként. A saját tartalomkészítés, a személyes utazási naplók és az esetleges közösségi találkozások elkülönülnek minden kereskedelmi utazásszervezési tevékenységtől.'
+    'Ha egy program utazással vagy szállással is összekapcsolódik, annak pontos feltételeit és díjazását közvetlenül a meghirdetéskor ismertetjük. Az itt bemutatott utazási jegyzetek önmagukban nem jelentenek szervezett utazási ajánlatot.'
   ]
 };
 
@@ -59,24 +59,24 @@ export const hatarhidData = {
   eyebrow: 'Határhíd',
   title: 'Kölcsönös találkozások határokon át.',
   lead:
-    'A külhoni magyar közösségekkel és a világ különböző pontjain élő magyarokkal való közös munka kerete. Többes kötődésre, közösségi részvételre és valódi kíváncsiságra építve — politika és ideológia nélkül.',
+    'A Határhíd a külhoni magyar közösségekkel és a világ különböző pontjain élő magyarokkal való találkozások kerete. A többes kötődés, a közösségi részvétel és az egymás iránti kíváncsiság kap benne helyet.',
   heroImage: null,
   heroImageSlot: 'hatarhid',
-  heroImageCaption: 'Fotó helye: közösségi találkozás vagy asztali beszélgetés',
+  heroImageCaption: 'Találkozások határokon át',
   heroImageAlt:
     'Határhíd közösségi találkozás fotójának helye',
   values: [
     {
       title: 'Kölcsönös találkozás',
-      desc: 'Nem „központ és perem” viszony, hanem egyenrangú párbeszéd: mindkét oldal mást tapasztal, és mindkettő tanulhat a másiktól.'
+      desc: 'Egyenrangú párbeszéd, amelyben mindkét fél megoszthatja a tapasztalatait és tanulhat a másiktól.'
     },
     {
       title: 'Többes kötődés',
-      desc: 'Lehetőség arra, hogy valaki egyszerre kötődjön több nyelvhez, országhoz, közösséghez és kultúrához — bűntudat és leegyszerűsítés nélkül.'
+      desc: 'A többes kötődés teret adhat a különböző nyelvekhez, országokhoz, közösségekhez és kultúrákhoz fűződő kapcsolatoknak.'
     },
     {
       title: 'Közös élmények',
-      desc: 'Beszélgetések, zene, történetek, nyelvi játékok és Szóbokor-alkalmak, ahol az élő nyelv és a személyes élmény köt össze.'
+      desc: 'Beszélgetések, zene, történetek, nyelvi játékok, amit az élő nyelv és a személyes élmény köt össze.'
     },
     {
       title: 'Ideológiamentes tér',
@@ -93,16 +93,16 @@ export const hatarhidData = {
     {
       tag: 'Személyes',
       title: 'Helyszíni közösségi alkalmak',
-      desc: 'Meghívásra vagy együttműködésben szervezett Esték, Népkörök vagy élményműhelyek külhoni közösségi terekben.',
+      desc: 'Meghívásra vagy együttműködésben szervezett tematikus esték, Népkörök vagy élményműhelyek külhoni közösségi terekben.',
       status: 'Nyitott megkeresésre'
     },
     {
       tag: 'Közös tartalom',
-      title: 'Történetek és Szóbokor-párbeszédek',
-      desc: 'Beszélgetések és rövid videós/hangzó anyagok arról, hogyan éljük meg ugyanazokat a szavakat — otthon, határ, vendégség, visszatérés — különböző helyeken.',
+      title: 'Történetek és párbeszédek',
+      desc: 'Beszélgetések és rövid hangzó vagy videós anyagok arról, hogyan élnek velünk az olyan szavak, mint az otthon, a határ, a vendégség és a visszatérés.',
       status: 'Tervezés alatt'
     }
   ],
   ctaNote:
-    'Külhoni közösségben szervezel programot, vagy szívesen részt vennél az első online Határhíd-körben? Írj bátran — szívesen egyeztetek egy kötetlen előbeszélgetést.'
+    'Külhoni közösségben szervezel programot, vagy szívesen részt vennél az első online Határhíd-körben? Írj bátran, és egyeztessünk egy kötetlen beszélgetést.'
 };

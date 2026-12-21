@@ -1,57 +1,45 @@
 export const ethicsSections = [
   {
     id: 'kompetencia',
-    title: 'Mit jelent az önismereti kísérés — és mit nem?',
+    title: 'Szakmai keretek',
     lead:
-      'A Teljeskép keretében zajló Egyéni útitárs, Népkör, Esték és Élményműhelyek nem klinikai, nem orvosi és nem pszichoterápiás szolgáltatások.',
+      'Az Egyéni útitárs, a Népkör, a tematikus esték és az Élményműhelyek önismereti kísérést és közösségi programokat kínálnak.',
     points: [
-      'Integrál szemléletű önismereti kísérőként és közösségi körvezetőként olyan felnőttekkel dolgozom, akik saját felelősségük tudatában szeretnének ránézni élethelyzeteikre, kapcsolataikra és tapasztalataikra.',
-      'Nem végzek pszichoterápiát, nem állítok fel diagnózist, nem rendelek el kezelést és nem ígérek gyógyulást.',
-      'Klinikai állapotok (például súlyos depresszió, pszichózis, bipoláris zavar, aktív szerfüggőség, akut trauma vagy önveszélyeztetés) esetén megfelelő orvosi, pszichiátriai vagy klinikai szakpszichológusi ellátás szükséges.',
-      'Ha a beszélgetések során kiderül, hogy más jellegű szakmai támogatás szolgálna jobban, ezt nyíltan jelzem és segítek továbbirányítani.'
+      'Integrál szemléletű önismereti kísérőként és közösségi körvezetőként felnőttekkel dolgozom élethelyzetek, kapcsolatok és személyes tapasztalatok feltárásán.',
+      'Munkám a beszélgetésre, önreflexióra, közös tapasztalásra és világos keretekre épül.',
+      'Súlyos depresszió, pszichózis, bipoláris zavar, aktív szerfüggőség, akut trauma vagy önveszélyeztetés esetén orvosi, pszichiátriai vagy klinikai szakpszichológusi ellátás szükséges.',
+      'Ha más jellegű támogatás szolgálná jobban a helyzetedet, ezt nyíltan jelzem, és segítek a megfelelő szakember felé fordulni.'
     ]
   },
   {
     id: 'biztonsag',
     title: 'Résztvevők biztonsága és beleegyezése',
     lead:
-      'A csoportos és egyéni alkalmakon minden gyakorlat és megosztás önkéntes.',
+      'Minden gyakorlatban és megosztásban te döntöd el, miben veszel részt.',
     points: [
-      'Bármikor mondhatsz nemet egy kérdésre, gyakorlatra vagy megosztásra — magyarázkodás nélkül.',
-      'Az egyéni beszélgetésekben és a körökben elhangzott személyes megosztásokra titoktartás vonatkozik (kivéve, ha törvényi kötelezettség vagy közvetlen életveszély tesz mást szükségessé).',
-      'Közösségi fotó vagy videó kizárólag előzetes, kifejezett hozzájárulással készülhet; hozzájárulás nélkül senkiről nem kerül fel kép a weboldalra vagy közösségi oldalakra.'
+      'Bármikor kihagyhatsz egy kérdést, gyakorlatot vagy megosztást.',
+      'Az egyéni beszélgetések tartalmát bizalmasan kezelem. A kör résztvevőit közös titoktartásra kérem, és arra, hogy mások személyes élményeit ne adják tovább; a csoporttagok vállalását teljes körűen nem tudom garantálni.',
+      'Közösségi fotó vagy videó előzetes, kifejezett hozzájárulással készülhet és jelenhet meg.'
     ]
   },
   {
     id: 'adatvedelem',
     title: 'Adatvédelem és digitális eszközök',
     lead:
-      'A weboldal nem gyűjt rejtett felhasználói profilokat és nem használ hirdetési követőkódokat.',
+      'A weboldal hirdetési követőkódokat nem használ. A betűtípusokat a Google Fonts szolgáltatásából tölti be, ezért a böngésző kapcsolatba lép a Google kiszolgálóival.',
     points: [
-      'A weboldal a témaválasztást (világos/sötét mód) kizárólag a saját böngésződ helyi tárhelyében (localStorage) menti.',
-      'A kapcsolati űrlap nem küld adatot harmadik félhez rejtett szerveren keresztül: közvetlenül a saját levelezőprogramodat nyitja meg (mailto) vagy vágólapra másolja az üzenetedet.',
-      'Ha egy jövőbeli programra jelentkezel, a megadott elérhetőségedet kizárólag az adott megkeresés megválaszolására használom, és kérésedre bármikor törlöm.'
-    ]
-  },
-  {
-    id: 'bioszenzorok',
-    title: 'Bioszenzoros és élettani adatok',
-    lead:
-      'Az okosórák vagy más viselhető eszközök adatai (pl. HRV, alvásidő) soha nem diagnosztikai eszközök.',
-    points: [
-      'A weboldalon korábban szereplő fiktív értékekkel ellátott HRV-/alvás-műszerfalat eltávolítottuk, hogy ne keltsen orvosi vagy mérési szolgáltatás benyomást.',
-      'Ha bárhol megjelenik élettani vagy ritmus-ábra (például a Digitális műhelyben), az kizárólag szemléltető, illusztratív jellegű, és nem valós vagy mérési szolgáltatásként kínált adat.',
-      'Egészségügyi panaszok esetén minden esetben orvoshoz kell fordulni.'
+      'A megjelenési mód (világos vagy sötét) választását a weboldal a böngésződ helyi tárhelyében (localStorage) menti.',
+      'A kapcsolatfelvétel a saját levelezőprogramodat nyitja meg (mailto), vagy az üzenetet a vágólapra másolja.',
+      'Ha egy jövőbeli programra jelentkezel, az elérhetőségedet az adott megkeresés megválaszolására használom; kérésedre törlöm.'
     ]
   },
   {
     id: 'utazas',
-    title: 'Utazás és közösségi programok elkülönítése',
+    title: 'Utazás és közösségi programok',
     lead:
-      'Az Úton–otthon és a Határhíd programok nem minősülnek utazásszervezésnek.',
+      'Az utazáshoz kapcsolódó alkalmak feltételeit és részleteit mindig az adott meghirdetés tartalmazza.',
     points: [
-      'Sem a weboldal, sem Darázs Áron nem működik kereskedelmi utazásszervezőként.',
-      'A saját utazási jegyzetek, fotók, kulturális tartalmak és a meghívásos vagy helyszíni közösségi találkozások élesen elkülönülnek minden utazásszervezési tevékenységtől.'
+      'Az utazás, a szállás, a program és a díjazás összeállítása alkalmonként változhat. A pontos részleteket a meghirdetéskor közlöm; a jogi megfogalmazás külön ellenőrzést igényel.'
     ]
   }
 ];

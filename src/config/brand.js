@@ -1,6 +1,6 @@
 /**
  * Központi márkakonfiguráció.
- * A TELJESKÉP jelenleg munkacím — a domain és védjegy ellenőrzése után
+ * A TELJESKÉP jelenleg munkacím; a domain és védjegy ellenőrzése után
  * a márkanév, alcím, kapcsolati adatok és közösségi hivatkozások egyetlen
  * helyről módosíthatók.
  */
@@ -17,7 +17,7 @@ export const brandConfig = {
   // Megjegyzés: véglegesítés előtt ellenőrizd a valós kapcsolati e-mail-címet
   email: 'darazs.aron@integralhagyomany.hu',
   podcastWorkingTitle: 'Szóköz',
-  podcastSegmentTitle: 'Szóbokor',
+
   copyrightYear: 2026,
   siteUrl: 'https://arondarazs.github.io/'
 };
@@ -25,11 +25,11 @@ export const brandConfig = {
 export const serviceNames = {
   individual: 'Egyéni útitárs',
   group: 'Népkör',
-  evenings: 'Esték',
+  evenings: 'Tematikus esték',
   workshops: 'Élményműhelyek',
   retreats: 'Elvonulások',
   travel: 'Úton–otthon',
-  diaspora: 'Határhíd',
+
   podcast: 'Szóköz',
   digital: 'Digitális műhely'
 };
@@ -43,13 +43,14 @@ export const navItems = [
     hash: '#/programok',
     children: [
       { id: 'programok', label: 'Népkör', filter: 'nepkor', hash: '#/programok?tipus=nepkor' },
-      { id: 'programok', label: 'Esték', filter: 'estek', hash: '#/programok?tipus=estek' },
+      { id: 'programok', label: 'Tematikus esték', filter: 'estek', hash: '#/programok?tipus=estek' },
       { id: 'programok', label: 'Élményműhelyek', filter: 'elmenymuhelyek', hash: '#/programok?tipus=elmenymuhelyek' },
       { id: 'programok', label: 'Elvonulások', filter: 'elvonulasok', hash: '#/programok?tipus=elvonulasok' }
     ]
   },
   { id: 'uton-otthon', label: 'Úton–otthon', hash: '#/uton-otthon' },
-  { id: 'hatarhid', label: 'Határhíd', hash: '#/hatarhid' },
+
   { id: 'podcast', label: brandConfig.podcastWorkingTitle, hash: '#/podcast' },
+  { id: 'tudastar', label: 'Tudástár', hash: '#/tudastar' },
   { id: 'rolam', label: 'Rólam', hash: '#/rolam' }
 ];

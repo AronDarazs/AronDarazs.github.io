@@ -16,7 +16,7 @@ export const journeyData = [
     title: "A moldvai táncház, a furulya és a közösségi rítus",
     paragraphs: [
       "Hazaköltözésem után meghívtak egy moldvai táncházba, ahol egy teljesen új világ tárult fel előttem. Annyira magával ragadott az élmény, hogy népi hangszereken kezdtem tanulni: az Óbudai Népzenei Iskolába négy évig jártam, ahol erdélyi furulyán és moldvai kavalon tanultam, mellette somogyi hosszúfurulyán, dorombon játszottam, és egy közösségi rituálé keretében elkészítettem a saját sámándobomat is.",
-      "Részt vettem a Kurultáj és az Everness fesztiválokon, valamint az Egyszólam népzenei táborban. Itt értettem meg, hogy a zene, a tánc, a nyelv, a mese, a rítus és a megtartó közösség nem elszigetelt szokások, hanem ugyanannak az organikus belső világnak az egymást éltető rétegei."
+      "Részt vettem a Kurultáj és az Everness fesztiválokon, valamint az Egyszólam népzenei táborban. Itt értettem meg, hogy a zene, a tánc, a nyelv, a mese, a rítus és a megtartó közösség egymást éltető rétegek, amelyek együtt formálják a belső világunkat."
     ],
     points: [
       "4 év az Óbudai Népzenei Iskolában (erdélyi furulya, moldvai kaval)",
@@ -31,7 +31,7 @@ export const journeyData = [
     title: "Integrál Akadémia: a darabok összeállnak egy rendszerré",
     paragraphs: [
       "Hazatérésem után hamarosan rátaláltam Ken Wilber integrál elméletére, amely összekapcsolta bennem a racionális rendszerszemléletet, a testi tapasztalást és a kulturális-közösségi kérdéseket. Az Integrál Akadémián végeztem, diplomamunkám címe: „Magyar népi hagyományok integrál rendszerben”.",
-      "Munkám célja nem egy elméleti tétel bizonyítása volt, hanem egy gyakorlati keretrendszer megfogalmazása: hogyan kapcsolódhatnak a magyar nyelvi rétegek (szóbokrok), a történetek, a testtudat és a közösségi körök a mai ember mindennapi önismeretéhez és nézőpontváltásához."
+      "Munkám célja egy gyakorlati keretrendszer megfogalmazása volt: hogyan kapcsolódhatnak a magyar nyelv és kultúra, a történetek, a testtudat és a közösségi körök a mai ember mindennapi önismeretéhez és nézőpontváltásához."
     ],
     thesisHighlight: "Diplomamunka (2026, Integrál Akadémia): Magyar népi hagyományok integrál rendszerben"
   }

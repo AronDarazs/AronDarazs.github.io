@@ -12,7 +12,7 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
             <span>Podcast ({podcastData.workingTitle})</span>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', alignItems: 'center', marginBottom: '0.85rem' }}>
-            <span className="eyebrow" style={{ margin: 0 }}>Podcast · munkacím</span>
+            <span className="eyebrow" style={{ margin: 0 }}>Podcast</span>
             <span className="status-pill">
               <span className="status-dot" aria-hidden="true" />
               {podcastData.status}
@@ -25,32 +25,16 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
 
       <section className="section">
         <div className="container">
-          <div className="grid-2" style={{ alignItems: 'start' }}>
+          <div className="grid-2" style={{ alignItems: 'stretch' }}>
             <div className="podcast-frame">
               <span className="eyebrow">Státusz</span>
               <h3>Első évad előkészületben</h3>
               <p>{podcastData.description}</p>
 
-              {/* Honest disabled preview player bar */}
-              <div className="player-mock-bar" aria-label="Lejátszó hamarosan elérhető">
-                <button
-                  type="button"
-                  className="player-play-disabled"
-                  disabled
-                  aria-label="Még nincs megjelent epizód"
-                >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <polygon points="6 4 20 12 6 20 6 4" />
-                  </svg>
-                </button>
-                <div style={{ flex: 1 }}>
-                  <div style={{ fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.35rem', color: 'var(--color-ink)' }}>
-                    Első epizód hamarosan
-                  </div>
-                  <div className="player-track" aria-hidden="true" />
-                </div>
-                <span style={{ fontSize: '0.8rem', color: 'var(--color-ink-soft)' }}>--:--</span>
-              </div>
+              <p className="section-lead">
+                A Szóköz első adásai előkészületben vannak. A beszélgetésekben az önismeret, a nyelv,
+                a kultúra, az utazás és az emberi tapasztalat kerül majd közös látótérbe.
+              </p>
             </div>
 
             <div className="card-sand">
@@ -94,31 +78,32 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* Szóbokor rovat */}
+      {/* Nyelvi jegyzetek */}
       <section className="section section-alt">
         <div className="container">
           <div className="feature-split">
             <div>
-              <span className="eyebrow">{podcastData.szobokorSegment.status}</span>
-              <h2>{podcastData.szobokorSegment.title}</h2>
-              <p className="section-lead">{podcastData.szobokorSegment.desc}</p>
+              <span className="eyebrow">{podcastData.languageSegment.status}</span>
+              <h2>{podcastData.languageSegment.title}</h2>
+              <p className="section-lead">{podcastData.languageSegment.desc}</p>
               <div style={{ marginTop: '1.25rem' }}>
                 <button
                   type="button"
                   className="btn btn-secondary btn-sm"
-                  onClick={() => onNavigate('szemlelet')}
+                  onClick={() => onNavigate('tudastar')}
                 >
-                  Az összes szógyök megtekintése →
+                  A nyelvi háttérről a Tudástárban →
                 </button>
               </div>
             </div>
-            <div className="grid-2" style={{ gap: '0.85rem' }}>
-              {podcastData.szobokorSegment.sampleRoots.map((r) => (
-                <div className="root-card" key={r.root}>
-                  <div className="root-label">{r.root}</div>
-                  <div className="root-words">{r.words}</div>
-                </div>
-              ))}
+            <div className="card-sand">
+              <p>
+                A rovat a hétköznapi magyar szavak jelentésrétegeiből indul ki, és azt keresi,
+                milyen új kérdéseket nyitnak meg a saját tapasztalatainkról.
+              </p>
+              <p style={{ marginTop: '0.85rem' }}>
+                A szakdolgozatban használt szimbolikus keretről a Tudástárban olvashatsz.
+              </p>
             </div>
           </div>
         </div>
@@ -137,7 +122,7 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
               <div className="card" key={ch.id} style={{ display: 'flex', flexDirection: 'column' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
                   <h3 style={{ margin: 0, fontSize: '1.15rem' }}>{ch.name}</h3>
-                  {!ch.available && <span className="status-pill">Hamarosan</span>}
+                  {!ch.available && <span className="status-pill">{ch.status || 'Hamarosan'}</span>}
                 </div>
                 <p style={{ fontSize: '0.88rem', marginBottom: '1rem' }}>{ch.desc}</p>
                 {ch.available ? (

@@ -6,7 +6,6 @@ import { HomePage } from './components/pages/HomePage';
 import { IndividualPage } from './components/pages/IndividualPage';
 import { ProgramsPage } from './components/pages/ProgramsPage';
 import { UtonOtthonPage } from './components/pages/UtonOtthonPage';
-import { HatarhidPage } from './components/pages/HatarhidPage';
 import { PodcastPage } from './components/pages/PodcastPage';
 import { AboutPage } from './components/pages/AboutPage';
 import { ApproachPage } from './components/pages/ApproachPage';
@@ -20,7 +19,6 @@ const validRoutes = new Set([
   'egyeni-utitars',
   'programok',
   'uton-otthon',
-  'hatarhid',
   'podcast',
   'rolam',
   'szemlelet',
@@ -35,8 +33,7 @@ const routeTitles = {
   'egyeni-utitars': `Egyéni útitárs – ${brandConfig.name}`,
   programok: `Programok – ${brandConfig.name}`,
   'uton-otthon': `Úton–otthon – ${brandConfig.name}`,
-  hatarhid: `Határhíd – ${brandConfig.name}`,
-  podcast: `${brandConfig.podcastWorkingTitle} (Podcast) – ${brandConfig.name}`,
+  podcast: `${brandConfig.podcastWorkingTitle} Podcast – ${brandConfig.name}`,
   rolam: `Rólam – ${brandConfig.founderName} | ${brandConfig.name}`,
   szemlelet: `Szemlélet és AQAL – ${brandConfig.name}`,
   tudastar: `Tudástár – ${brandConfig.name}`,

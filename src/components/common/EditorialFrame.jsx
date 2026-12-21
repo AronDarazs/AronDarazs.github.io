@@ -30,18 +30,24 @@ export function EditorialFrame({
     <figure className={`tk-media-frame tk-media-placeholder tk-slot-${slot} ${className}`}>
       <div className="tk-media-ratio" style={{ aspectRatio: ratio }} role="img" aria-label={alt}>
         <EditorialComposition slot={slot} />
-        {showHint && caption && (
-          <div className="tk-placeholder-chip">
-            <span className="tk-chip-dot" aria-hidden="true" />
-            <span>{caption}</span>
-          </div>
-        )}
       </div>
+      {showHint && caption && <figcaption className="tk-media-caption">{caption}</figcaption>}
     </figure>
   );
 }
 
 function EditorialComposition({ slot }) {
+  const centerX = 320;
+  const centerY = 240;
+  const radius = 108;
+  const points = Array.from({ length: 5 }, (_, i) => {
+    const angle = (-90 + i * 72) * Math.PI / 180;
+    return {
+      x: centerX + radius * Math.cos(angle),
+      y: centerY + radius * Math.sin(angle)
+    };
+  });
+
   switch (slot) {
     case 'hero':
       return (
@@ -54,7 +60,7 @@ function EditorialComposition({ slot }) {
           <circle cx="300" cy="280" r="108" fill="#F4F1E8" fillOpacity="0.58" />
           <circle cx="240" cy="280" r="78" fill="none" stroke="#2A7771" strokeWidth="1.4" strokeOpacity="0.45" />
           <circle cx="360" cy="280" r="78" fill="none" stroke="#B86F52" strokeWidth="1.4" strokeOpacity="0.45" />
-          <path d="M300 232 C317 248 326 263 326 280 C326 297 317 312 300 328 C283 312 274 297 274 280 C274 263 283 248 300 232 Z" fill="#C69643" fillOpacity="0.65" />
+          <path d="M300 230.15A78 78 0 0 1 300 329.85A78 78 0 0 1 300 230.15Z" fill="#C69643" fillOpacity="0.65" />
           <line x1="300" y1="88" x2="300" y2="540" stroke="#26352F" strokeWidth="0.9" strokeOpacity="0.16" />
           <circle cx="458" cy="148" r="24" fill="#C69643" fillOpacity="0.34" />
         </svg>
@@ -64,11 +70,11 @@ function EditorialComposition({ slot }) {
       return (
         <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" className="tk-comp-svg" aria-hidden="true">
           <rect width="640" height="480" fill="#E8E1D2" />
-          <circle cx="255" cy="240" r="128" fill="#2E5948" fillOpacity="0.16" />
-          <circle cx="385" cy="240" r="128" fill="#2A7771" fillOpacity="0.18" />
-          <path d="M320 132 C355 162 383 199 383 240 C383 281 355 318 320 348 C285 318 257 281 257 240 C257 199 285 162 320 132 Z" fill="#F4F1E8" fillOpacity="0.62" />
-          <circle cx="255" cy="240" r="76" fill="none" stroke="#2E5948" strokeWidth="1.4" strokeOpacity="0.4" />
-          <circle cx="385" cy="240" r="76" fill="none" stroke="#2A7771" strokeWidth="1.4" strokeOpacity="0.45" />
+          <circle cx="256" cy="240" r="128" fill="#2E5948" fillOpacity="0.16" />
+          <circle cx="384" cy="240" r="128" fill="#2A7771" fillOpacity="0.18" />
+          <path d="M320 129.149A128 128 0 0 1 320 350.851A128 128 0 0 1 320 129.149Z" fill="#F4F1E8" fillOpacity="0.62" />
+          <circle cx="256" cy="240" r="76" fill="none" stroke="#2E5948" strokeWidth="1.4" strokeOpacity="0.4" />
+          <circle cx="384" cy="240" r="76" fill="none" stroke="#2A7771" strokeWidth="1.4" strokeOpacity="0.45" />
           <circle cx="320" cy="240" r="6" fill="#C69643" />
           <line x1="90" y1="390" x2="550" y2="390" stroke="#66503F" strokeWidth="1" strokeOpacity="0.22" />
         </svg>
@@ -80,11 +86,20 @@ function EditorialComposition({ slot }) {
           <rect width="640" height="480" fill="#EAE4D7" />
           <circle cx="320" cy="240" r="158" fill="none" stroke="#2E5948" strokeWidth="1.3" strokeOpacity="0.24" />
           <circle cx="320" cy="240" r="108" fill="none" stroke="#B86F52" strokeWidth="1.3" strokeOpacity="0.32" strokeDasharray="5 7" />
-          <circle cx="320" cy="132" r="22" fill="#2E5948" fillOpacity="0.72" />
-          <circle cx="422" cy="196" r="19" fill="#2A7771" fillOpacity="0.68" />
-          <circle cx="386" cy="316" r="23" fill="#B86F52" fillOpacity="0.64" />
-          <circle cx="254" cy="316" r="20" fill="#C69643" fillOpacity="0.72" />
-          <circle cx="218" cy="196" r="18" fill="#8FBDB4" fillOpacity="0.82" />
+          {points.map((point, index) => {
+            const fills = ['#2E5948', '#2A7771', '#B86F52', '#C69643', '#8FBDB4'];
+            const opacities = [0.72, 0.68, 0.64, 0.72, 0.82];
+            return (
+              <circle
+                key={index}
+                cx={point.x}
+                cy={point.y}
+                r="20"
+                fill={fills[index]}
+                fillOpacity={opacities[index]}
+              />
+            );
+          })}
           <circle cx="320" cy="240" r="40" fill="#F4F1E8" fillOpacity="0.72" stroke="#66503F" strokeWidth="1" strokeOpacity="0.2" />
         </svg>
       );

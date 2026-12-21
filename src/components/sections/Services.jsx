@@ -39,7 +39,7 @@ export function Services({ onSelectService, selectedService }) {
           <span className="section-tag">Együttműködés</span>
           <h2 className="section-title">Személyes Szolgáltatások</h2>
           <p className="section-lead">
-            Az önismereti kísérés nálam nem előre gyártott sémák követése, hanem személyre szabott, biztonságos és megtartó folyamat.
+            Az önismereti kísérés nálam személyre szabott, biztonságos és megtartó folyamat.
           </p>
         </div>
 

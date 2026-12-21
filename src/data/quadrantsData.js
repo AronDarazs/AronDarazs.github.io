@@ -32,7 +32,7 @@ export const quadrantsData = {
       },
       {
         label: "Testérzet és ritmus:",
-        text: "A légzés, a fáradtság és a pihenés mindennapi jelzéseinek megfigyelése — nem orvosi mérésként, hanem önismereti figyelemként."
+        text: "A légzés, a fáradtság és a pihenés mindennapi jelzéseinek önismereti megfigyelése."
       },
     ],
     badge: "Testtudat • Idegrendszeri Egyensúly"

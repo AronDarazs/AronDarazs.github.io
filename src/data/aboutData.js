@@ -6,7 +6,7 @@ export const integralBasicsData = [
     tag: "Átfogó Térkép és Szintézis",
     icon: "aqal",
     lead: "Összeköti a nyugati fejlődéslélektan szakaszait a keleti bölcselettel és a mérhető testi valósággal.",
-    desc: "A tanácsadói munkám gerincét az a felismerés adja, hogy egyetlen emberi elakadás sem érthető meg kizárólag egyetlen szemszögből. Nem elegendő pusztán a gondolatainkat boncolgatni: a testünk élettani jelzéseit, a kapcsolataink mintázatait, a transzgenerációs örökségünket és a természeti-társadalmi környezetünket egyszerre kell figyelembe vennünk. Ez a modell nem korlátozó skatulya, hanem egy tágas térkép, amely megmutatja, hol akadt el az életerőnk, és melyik dimenzió szorul táplálásra.",
+    desc: "Az integrál szemlélet több nézőpontból tekint az emberi tapasztalatra. A belső élmények mellett figyelembe veszi a testet, a kapcsolatokat és a tágabb környezetet is. Számomra ez tájékozódási térkép: segít kérdéseket feltenni, és észrevenni, mely területekre érdemes még ránézni.",
     quote: "„Ahol a személyiség minden dimenziója, a test, az elme, az árnyék és a szellem a saját természetes ritmusában kap teret és figyelmet.”",
     benefits: [
       {
@@ -17,7 +17,7 @@ export const integralBasicsData = [
       {
         icon: "personality",
         title: "Tudatszintek és típustan",
-        desc: "Személyre szabott kísérés az MBTI és az Enneagram egyedi kognitív szűrőinek figyelembevételével."
+        desc: "Az egyéni tapasztalatok és a különböző fejlődési szempontok közös áttekintése."
       },
       {
         icon: "sprout",
@@ -37,8 +37,8 @@ export const integralBasicsData = [
     tag: "Kapcsolati Művészet",
     icon: "speech",
     lead: "A rejtett elvárásoktól, játszmáktól és felesleges bántásoktól mentes, tiszta kapcsolódás gyakorlata.",
-    desc: "A mindennapi konfliktusaink és belső magányunk zöme abból ered, hogy nem tudjuk tisztán kimondani, mi zajlik bennünk, vagy kéretlen tanácsokkal, védekező reflexekkel reagálunk másokra. A Tiszta Kommunikáció segít élesen elválasztani a konkrét valóságot a saját belső vetítéseinktől és feltételezéseinktől. Megtanít arra, hogyan fogalmazzuk meg szükségleteinket higgadtan és határozottan, miközben valódi, értő figyelmet adunk a másik embernek.",
-    quote: "„Nem a konfliktusok távolítanak el minket egymástól, hanem a ki nem mondott szükségletek és a tisztázatlan játszmák.”",
+    desc: "A Tiszta Kommunikáció szemlélete segít megkülönböztetni a megfigyelhető helyzetet a saját értelmezéseinktől. A beszélgetésekben figyelmet fordítunk arra, hogyan lehet a szükségleteket világosan megfogalmazni, és közben meghallani a másik embert is.",
+    quote: "„A konfliktusokban sokszor a ki nem mondott szükségletek és a tisztázatlan elvárások nehezítik a kapcsolódást.”",
     benefits: [
       {
         icon: "target",
@@ -64,11 +64,11 @@ export const integralBasicsData = [
   {
     id: "circle",
     tabTitle: "Integrál Körvezetés",
-    title: "A Kör Ereje: Egyenrangú, Megtartó Tér",
+    title: "A körben: figyelem és közös jelenlét",
     tag: "Közösségi Tükör és Mélység",
     icon: "circle",
     lead: "Az emberi közösségek ősi, beavató formája: mély meghallgatás, kéretlen tanácsok nélküli biztonság.",
-    desc: "Körvezetőként olyan teret teremtek és tartok fenn, ahol nincsenek alá-fölérendelt szerepek, nincs ítélkezés vagy gyors megoldások erőltetése. A megosztókör mágikus hatása abban rejlik, hogy amikor valaki felvállalja a legmélyebb belső bizonytalanságát, a többiek ráismernek a saját elfeledett részeikre. A kör megtanít az éber, csendes jelenlétre, feloldja a modern ember elszigeteltségét, és rávilágít: nem vagyunk egyedül.",
+    desc: "Körvezetőként olyan keretekre törekszem, ahol mindenki a saját nevében szólalhat meg, és figyelmes meghallgatást kap. A megosztókörben az egyik ember története másoknak is új felismerést adhat. A közös figyelem segíthet abban, hogy kevésbé maradjunk egyedül a kérdéseinkkel.",
     quote: "„A körben mindenki egyszerre tanító és tanuló; az igazi megkönnyebbülés a kimondott szó és az elfogadó csend találkozásában születik.”",
     benefits: [
       {

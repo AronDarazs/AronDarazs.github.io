@@ -72,9 +72,7 @@ export function HatarhidPage({ onNavigate, onSelectTopic }) {
           <div className="callout-box" style={{ marginTop: '2.25rem' }}>
             <h4>Külhoni programok és utazás</h4>
             <p>
-              A Határhíd nem politikai, nem asszimilációs és nem identitásideológiai kezdeményezés,
-              valamint nem minősül kereskedelmi utazásszervezésnek. A közös munka középpontjában
-              a kölcsönös kulturális tanulás és az emberi találkozás áll.
+              A Határhíd a kölcsönös kulturális tanulásnak és az emberi találkozásnak ad teret. Az esetleges utazások és programok részletes feltételeit mindig az adott meghirdetés tartalmazza.
             </p>
           </div>
         </div>

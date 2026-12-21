@@ -9,9 +9,9 @@ export const heroContent = {
   secondaryCta: { label: 'Közelgő programok', route: 'programok' },
   image: null,
   imageSlot: 'hero',
-  imageCaption: 'Fotó helye: természetes fényű portré vagy helyszíni kép (public/images/teljeskep/hero.jpg)',
+  imageCaption: '',
   imageAlt:
-    'Természetes fényű szerkesztőségi fotó helye a Teljeskép nyitóképéhez'
+    'Természetközeli, geometrikus ábra az élményből születő rálátásról'
 };
 
 export const introStory = {
@@ -49,29 +49,29 @@ export const entryPaths = [
     route: 'egyeni-utitars',
     image: null,
     imageSlot: 'egyeni',
-    imageCaption: 'Fotó helye: beszélgetés természetes környezetben',
+    imageCaption: 'Egyéni beszélgetés és közös figyelem',
     imageAlt:
-      'Világos, nyugodt beszélgetőtér fotójának helye'
+      'Egymásba kapcsolódó köröket ábrázoló geometrikus illusztráció az egyéni beszélgetéshez'
   },
   {
     id: 'kozos',
     eyebrow: 'Együtt töltött idő',
     title: 'Közös élmények',
     desc:
-      'Népkör, kötetlen Esték és gyakorlati Élményműhelyek: olyan alkalmak, ahol a beszélgetés mellett a történetek, a zene, a mozgás és a közös figyelem teremtenek új nézőpontokat.',
-    meta: 'Népkör · Esték · Élményműhelyek · Elvonulások',
+      'Népkör, tematikus esték és gyakorlati Élményműhelyek: olyan alkalmak, ahol a beszélgetés mellett a történetek, a zene, a mozgás és a közös figyelem teremtenek új nézőpontokat.',
+    meta: 'Népkör · Tematikus esték · Élményműhelyek · Elvonulások',
     points: [
       'Egyenrangú, kéretlen tanácsok nélküli közösségi figyelem',
-      'Nem előadás és nem tanfolyam — részvételi, élő tapasztalás',
+      'A tematikus estéken történetek, zene, beszélgetés és közös tapasztalás kap helyet.',
       'Külhoni és utazós formátumok a Határhíd és Úton–otthon keretében'
     ],
     ctaLabel: 'Programok és formátumok',
     route: 'programok',
     image: null,
     imageSlot: 'kozos',
-    imageCaption: 'Fotó helye: hangszerek, jegyzetek vagy közösségi tér',
+    imageCaption: 'Történetek, zene és közös tapasztalás',
     imageAlt:
-      'Közösségi élmények és műhelyek fotójának helye'
+      'Öt egyenlő távolságra elhelyezett pontot körbefogó közösségi ábra'
   }
 ];
 
@@ -79,7 +79,6 @@ export const fourPerspectives = [
   {
     id: 'belso',
     tag: '01 · Én / belső',
-    root: 'LÁT · ÉRZ',
     title: 'Belső élmények',
     desc:
       'Gondolatok, érzések, belső kérdések, képek és történetek. Hogyan élem meg belül ugyanazt a helyzetet, amely kívülről egyértelműnek tűnik?'
@@ -87,7 +86,6 @@ export const fourPerspectives = [
   {
     id: 'testi',
     tag: '02 · Test / egyéni',
-    root: 'ÉL · MÉR',
     title: 'Testi tapasztalat',
     desc:
       'Légzés, ritmus, mozgás, fáradtság és jelenlét. Mit jelez a test a terhelésről, a nyugalomról vagy arról, amikor valami nincs a helyén?'
@@ -95,7 +93,6 @@ export const fourPerspectives = [
   {
     id: 'kozosseg',
     tag: '03 · Mi / kapcsolatok',
-    root: 'SZER · SZÓ',
     title: 'Közösség és emberi kapcsolatok',
     desc:
       'Közös történetek, határok, kimondott és kimondatlan elvárások. Hogyan alakulunk egymás figyelmében és visszajelzéseiben?'
@@ -103,68 +100,9 @@ export const fourPerspectives = [
   {
     id: 'kornyezet',
     tag: '04 · Rendszer / környezet',
-    root: 'FÖLD · ŰR',
     title: 'Környezet és életrendszerek',
     desc:
       'Munkaritmus, lakókörnyezet, évszakok, digitális szokások és kulturális háttér. Milyen keretek támogatnak vagy merítenek ki a mindennapokban?'
-  }
-];
-
-export const wordRoots = [
-  {
-    root: 'LÁT',
-    words: 'lát · átlát · rálátás · belátás · látókör · látásmód',
-    meaning: 'A nézőpontváltás és az összefüggések tisztább észrevétele.'
-  },
-  {
-    root: 'ÉP / EGY',
-    words: 'ép · épség · épít · egész · egészség · egység · kiegészít',
-    meaning: 'A különálló részek összetartozása és egymást kiegészítő rendje.'
-  },
-  {
-    root: 'ÉL',
-    words: 'él · élet · életerő · élmény · élő · átél',
-    meaning: 'Az elmélet helyett a közvetlenül megélt, jelenlévő tapasztalat.'
-  },
-  {
-    root: 'SZER',
-    words: 'szeretet · szertartás · szerkezet · szerves · szerződés · szerep',
-    meaning: 'Kapcsolódás, belső és közös rend, világos keretek.'
-  },
-  {
-    root: 'SZÓ',
-    words: 'szó · szól · szólás · szóbeli · szótár · szószóló',
-    meaning: 'Őszinte kimondás, meghallgatás és jelentést adó nyelv.'
-  },
-  {
-    root: 'MÉR',
-    words: 'mér · mérték · mérleg · mérlegel',
-    meaning: 'Arányérzék, tájékozódás és józan mérlegelés a döntésekben.'
-  },
-  {
-    root: 'ŐS / MAG / FÖLD',
-    words: 'eredet · alap · otthonosság · gyökerek',
-    meaning: 'Stabil kiindulópont, ahonnan el lehet indulni és ahová vissza lehet térni.'
-  },
-  {
-    root: 'BŐ / ÁR / VÉR',
-    words: 'áramlás · érzéki és érzelmi tapasztalat',
-    meaning: 'Mozgás, intenzitás és az élő érzelmi valóság.'
-  },
-  {
-    root: 'RÉV / ÉRZ / SEJT',
-    words: 'érzékelés · ráhangolódás · átmenet · megfigyelés',
-    meaning: 'Finom észlelés az ismerős és az új közötti átmenetekben.'
-  },
-  {
-    root: 'ŰR / CSEND',
-    words: 'figyelem · szünet · elcsendesedés',
-    meaning: 'Tér két gondolat, két szó vagy két életszakasz között.'
-  },
-  {
-    root: 'TEL / MIND',
-    words: 'teljesség · minden · összefüggő egész',
-    meaning: 'A részletek együttes képe, anélkül hogy bármit kizárnánk.'
   }
 ];
 

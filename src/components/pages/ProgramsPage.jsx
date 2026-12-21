@@ -24,7 +24,7 @@ export function ProgramsPage({ initialFilter = 'mind', onNavigate, onSelectTopic
           <span className="eyebrow">Közös élmények</span>
           <h1>Programok és találkozási formátumok</h1>
           <p className="section-lead">
-            Népkör, kötetlen Esték, gyakorlati Élményműhelyek, Elvonulások és külhoni programok.
+            Népkör, Tematikus esték és gyakorlati Élményműhelyek, Elvonulások és külhoni programok.
             Mindegyik részvételi, emberi léptékű és ideológiamentes találkozásra épül.
           </p>
         </div>

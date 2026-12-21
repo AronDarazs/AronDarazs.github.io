@@ -3,7 +3,7 @@ export const socialLinks = {
     name: "Instagram",
     handle: "arondarazs.integral",
     url: "https://www.instagram.com/arondarazs.integral",
-    label: "@arondarazs.integral"
+    label: ""
   },
   spotify: {
     name: "Spotify Podcast",
@@ -18,7 +18,7 @@ export const socialLinks = {
   tiktok: {
     name: "TikTok",
     url: "https://www.tiktok.com/@arondarazs.integral",
-    label: "@arondarazs.integral"
+    label: ""
   },
   facebook: {
     name: "Facebook",
@@ -44,9 +44,9 @@ export const podcastEpisodes = [
   },
   {
     id: 2,
-    title: "A 7 Magyar Vezérgyök mint Belső Térkép",
+    title: "Magyar nyelv és önismeret",
     duration: "52 perc",
-    desc: "Ős, Bő, Íz, Szer, Szó, Lát, Ten: a magyar nyelvbe kódolt bölcsesség és a szóbokrok használata a gondolataink tisztázásában.",
+    desc: "A magyar szavak jelentésrétegei új kérdéseket nyithatnak meg a tapasztalatainkról.",
     badge: "Nyelv és Tudat",
     spotifyUrl: "https://open.spotify.com",
     appleUrl: "https://podcasts.apple.com"
