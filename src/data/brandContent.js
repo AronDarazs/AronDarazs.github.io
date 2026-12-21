@@ -26,7 +26,7 @@ export const introStory = {
   highlights: [
     { label: 'Háttér', value: 'Szoftverfejlesztés és rendszerszemlélet (Dánia)' },
     { label: 'Tapasztalat', value: 'Népzene, furulya, kaval és közösségi körök' },
-    { label: 'Képzés', value: 'Integrál Akadémia — integrál tanácsadó és körvezető' }
+    { label: 'Képzés', value: 'Integrál Akadémia, integrál tanácsadó és körvezető' }
   ],
   ctaLabel: 'A teljes történetem',
   ctaRoute: 'rolam'
@@ -129,7 +129,7 @@ export const photoGuidelines = [
       'Természetes beszélgetés világos szobában vagy kültéri asztalnál',
       'Séta természetben, könyvek, jegyzetek, hangszerek (furulya, kaval)',
       'Program előkészítése: székek körbe rendezése, tea, jegyzetfüzet',
-      'Valódi közös pillanatok — kizárólag a résztvevők hozzájárulásával'
+      'Közös pillanatok megörökítése a résztvevők hozzájárulásával'
     ],
     avoidList: [
       'Steril tárgyalótermi stockfotók vagy laptopra mutogatás',
@@ -147,7 +147,7 @@ export const photoGuidelines = [
     ],
     avoidList: [
       'Képeslapszerű, túlszaturált turistafotók',
-      'Minden kép rólad szóljon — a helyek és a történetek legalább ilyen fontosak'
+      'A képeken kapjanak helyet az emberek mellett a helyek és a történetek is'
     ]
   }
 ];

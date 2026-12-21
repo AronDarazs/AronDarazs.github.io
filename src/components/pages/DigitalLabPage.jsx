@@ -15,7 +15,7 @@ export function DigitalLabPage({ onNavigate, onSelectTopic }) {
           <h1>Digitális műhely</h1>
           <p className="section-lead">
             Szoftverfejlesztői háttérből hozott, korai szakaszban lévő digitális eszközötletek.
-            Egyik sem kész alkalmazás vagy aktív előfizetéses szolgáltatás — őszintén,
+            Ezek jelenleg fejlesztési ötletek; a megvalósításukról később döntök.
             kísérleti státuszban mutatjuk be őket.
           </p>
         </div>

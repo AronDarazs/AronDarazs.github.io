@@ -18,7 +18,7 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow">Rólam</span>
               <h1>{brandConfig.founderName}</h1>
               <p className="section-lead" style={{ marginBottom: '1rem' }}>
-                {brandConfig.founderRole}. A {brandConfig.name} alapítója — ahol a rendszerszemlélet,
+                {brandConfig.founderRole}. A {brandConfig.name} olyan műhely, ahol a rendszerszemlélet,
                 a külföldi tapasztalat, a közösségi kultúra és az önismereti kísérés találkozik.
               </p>
               <p>

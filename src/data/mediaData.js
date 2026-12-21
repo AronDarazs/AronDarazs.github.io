@@ -10,7 +10,7 @@ export const podcastData = {
     'Önismeret és mindennapi nézőpontváltás',
     'Kultúra, hagyomány és kortárs élet',
     'Utazás, távolság és visszatérés',
-    'Többes kötődés és közösségi tapasztalat',
+    'Külföldi évek és hazatérés',
     'Nyelv, gondolkodás és jelentésrétegek'
   ],
   languageSegment: {
@@ -23,7 +23,7 @@ export const podcastData = {
     {
       number: '01',
       status: 'Előkészületben',
-      title: 'Miért éppen Teljeskép? — élmény, távolság, visszatérés',
+      title: 'Miért éppen Teljeskép? Élmény, távolság, visszatérés',
       desc: 'Bevezető epizód a műhely gondolati hátteréről, a dániai évekről és arról, hogyan áll össze a kép több nézőpontból.'
     },
     {
@@ -35,8 +35,8 @@ export const podcastData = {
     {
       number: '03',
       status: 'Tervezett vendégbeszélgetés',
-      title: 'Úton–otthon és többes kötődés',
-      desc: 'Kötetlen beszélgetés a külföldi létről, a hazatérésről és a többes kötődés hétköznapi tapasztalatairól.'
+      title: 'Külföldi évek és hazatérés',
+      desc: 'Kötetlen beszélgetés a külföldi évek élményeiről, a hazatérésről és arról, hogyan találjuk meg a helyünket két otthon között.'
     }
   ]
 };
@@ -64,7 +64,7 @@ export const socialChannels = [
     handle: 'Hamarosan',
     url: null,
     available: false,
-    desc: 'A Szóköz hosszabb beszélgetései és helyszíni videói — előkészületben.'
+    desc: 'A Szóköz hosszabb beszélgetései és helyszíni videói előkészületben vannak.'
   },
   {
     id: 'spotify',
@@ -83,7 +83,7 @@ export const shortVideoPillars = [
   },
   {
     title: 'Élmények és nézőpontváltás',
-    desc: 'Hogyan változik egy helyzet képe, ha másik szögből — testből, kapcsolatból vagy környezetből — nézünk rá.'
+    desc: 'Hogyan változik egy helyzet képe, ha a test, a kapcsolatok vagy a környezet felől nézünk rá.'
   },
   {
     title: 'Kulturális és nyelvi érdekességek',

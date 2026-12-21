@@ -155,7 +155,7 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
           <div className="cta-band">
             <div>
               <h2>Kérdeznél, vagy egyeztetnél egy első alkalmat?</h2>
-              <p>Írj röviden arról, mi foglalkoztat most — 1–2 munkanapon belül személyesen válaszolok.</p>
+              <p>Írj röviden arról, mi foglalkoztat most. 1–2 munkanapon belül személyesen válaszolok.</p>
             </div>
             <button
               type="button"

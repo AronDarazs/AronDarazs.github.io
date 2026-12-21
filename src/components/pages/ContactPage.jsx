@@ -36,7 +36,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
   };
 
   const buildMailText = () => {
-    const subject = `[${brandConfig.name}] ${form.topic} — ${form.name || 'Érdeklődő'}`;
+    const subject = `[${brandConfig.name}] ${form.topic}, ${form.name || 'Érdeklődő'}`;
     const body = [
       `Név: ${form.name || '-'}`,
       `Válasz e-mail: ${form.email || '-'}`,
@@ -61,7 +61,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
       setCopied(label);
       setTimeout(() => setCopied(''), 2500);
     } catch {
-      setCopied('A másolás nem sikerült — jelöld ki manuálisan.');
+      setCopied('A másolás nem sikerült, jelöld ki kézzel.');
     }
   };
 
@@ -95,7 +95,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
               <p>
                 A statikus GitHub Pages oldal nem tárol űrlapadatokat külső szerveren.
                 Az űrlap kitöltése után a saját levelezőprogramod nyílik meg az előre kitöltött
-                levéllel — vagy egy kattintással kimásolhatod az e-mail-címet.
+                levéllel. Az e-mail-címet egy kattintással is kimásolhatod.
               </p>
 
               <div className="contact-meta-list">
@@ -165,7 +165,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
             <div className="form-card">
               <h3 style={{ marginBottom: '0.35rem' }}>Üzenet előkészítése</h3>
               <p style={{ fontSize: '0.9rem', marginBottom: '1.5rem' }}>
-                Nem kell mindent részletesen megírnod: elég pár sor arról, mivel kapcsolatban keresel.
+                Elég pár sort írnod arról, mivel kapcsolatban keresel.
                 Az oldal nem küldi el automatikusan az üzenetet. A levelezőprogramodban még a Küldésre kell kattintanod.
               </p>
 

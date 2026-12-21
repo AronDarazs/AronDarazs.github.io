@@ -59,7 +59,7 @@ export const hatarhidData = {
   eyebrow: 'Határhíd',
   title: 'Kölcsönös találkozások határokon át.',
   lead:
-    'A Határhíd a külhoni magyar közösségekkel és a világ különböző pontjain élő magyarokkal való találkozások kerete. A többes kötődés, a közösségi részvétel és az egymás iránti kíváncsiság kap benne helyet.',
+    'A Határhíd a külhoni magyar közösségekkel és a világ különböző pontjain élő magyarokkal való találkozások kerete. A különböző országokhoz és közösségekhez fűződő kapcsolatok, a közös részvétel és az egymás iránti kíváncsiság kap benne helyet.',
   heroImage: null,
   heroImageSlot: 'hatarhid',
   heroImageCaption: 'Találkozások határokon át',
@@ -71,8 +71,8 @@ export const hatarhidData = {
       desc: 'Egyenrangú párbeszéd, amelyben mindkét fél megoszthatja a tapasztalatait és tanulhat a másiktól.'
     },
     {
-      title: 'Többes kötődés',
-      desc: 'A többes kötődés teret adhat a különböző nyelvekhez, országokhoz, közösségekhez és kultúrákhoz fűződő kapcsolatoknak.'
+      title: 'Kapcsolódás több helyhez',
+      desc: 'Az életünkben egyszerre több nyelvhez, országhoz, közösséghez és kultúrához is kötődhetünk.'
     },
     {
       title: 'Közös élmények',
@@ -87,7 +87,7 @@ export const hatarhidData = {
     {
       tag: 'Online',
       title: 'Online Határhíd-körök',
-      desc: 'Különböző országokban és időzónákban élő magyarok találkozása vezetett beszélgetésben a többes kötődésről, a nyelvhasználatról és a mindennapi életről.',
+      desc: 'Különböző országokban és időzónákban élő magyarok találkozása vezetett beszélgetésben arról, milyen több ország között élni, hogyan alakul a nyelvhasználat és a hétköznapi élet.',
       status: 'Előkészítés alatt'
     },
     {

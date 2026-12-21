@@ -248,7 +248,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center' }}>
             <button type="button" className="btn btn-secondary" onClick={() => go('szemlelet')}>
-              Hogyan dolgozom? — részletes szemlélet és AQAL
+              Hogyan dolgozom? Részletes szemlélet és AQAL
             </button>
             <button type="button" className="btn btn-ghost" onClick={() => go('tudastar')}>
               Tudástár →
@@ -354,7 +354,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
           <div className="cta-band">
             <div>
               <span className="eyebrow" style={{ color: '#9BD0BC' }}>Kapcsolat és első találkozás</span>
-              <h2>Írj pár sort — nézzük meg együtt a következő lépést.</h2>
+              <h2>Írj pár sort, és megnézzük együtt, mi lehet a következő lépés.</h2>
               <p>
                 Nincs elköteleződési kényszer: egy rövid bemutatkozó levél után 1–2 munkanapon belül
                 válaszolok, és átláthatóan egyeztetjük a kereteket.

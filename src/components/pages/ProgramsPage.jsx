@@ -41,8 +41,8 @@ export function ProgramsPage({ initialFilter = 'mind', onNavigate, onSelectTopic
               <h4>Jelenleg nincs meghirdetett nyitott időpont</h4>
               <p>
                 Nem tüntetünk fel fiktív dátumokat, helyszíneket vagy árakat. Az alábbiakban
-                megismerheted a készülő formátumokat, és jelezheted, melyik érdekel — amint
-                véglegesedik az első alkalom, értesítünk.
+                megismerheted a készülő formátumokat, és jelezheted, melyik érdekel. Az első időpont
+                véglegesítése után értesítünk.
               </p>
             </div>
           )}

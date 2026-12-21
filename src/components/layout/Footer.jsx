@@ -28,7 +28,7 @@ export function Footer({ onNavigate }) {
             <p className="footer-tagline">„{brandConfig.tagline}”</p>
             <p className="footer-desc">
               {brandConfig.subtitle}. Egyéni kísérés, közösségi élmények, kulturális találkozások és
-              nyitott gondolkodás — {brandConfig.founderName}.
+              nyitott gondolkodás. Alapítója {brandConfig.founderName}.
             </p>
           </div>
 

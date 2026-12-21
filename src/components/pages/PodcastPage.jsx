@@ -58,7 +58,7 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
             <span className="eyebrow">Tervezett adásmenet</span>
             <h2>Előkészületben lévő epizódok</h2>
             <p className="section-lead">
-              Ezek a témák tervezés alatt állnak — még nem jelentek meg.
+              Ezek a tervezett témák még nem megjelent adások.
             </p>
           </div>
           <div className="grid-3">

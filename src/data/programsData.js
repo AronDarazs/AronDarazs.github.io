@@ -171,7 +171,7 @@ export const programFormats = [
     status: 'Előkészítés alatt',
     statusDetail: 'Online és személyes találkozási formátumok kialakítás alatt.',
     summary:
-      'Nyitott találkozási tér, ahol kölcsönös kíváncsisággal beszélgethetünk a többes kötődésről, a közös nyelvről, a távolságról és az otthonosság élményéről.',
+      'Nyitott találkozási tér, ahol kölcsönös kíváncsisággal beszélgethetünk arról, hogyan élünk különböző országokban, mit jelent a közös nyelv, és hol érezzük magunkat otthon.',
     whoFor:
       'Külhoni magyar közösségeknek, külföldön élő magyaroknak és azoknak, akik számára fontos a határon átívelő emberi kapcsolódás.',
     situations:
@@ -180,7 +180,7 @@ export const programFormats = [
       'Online körök, vendégprogramok, közös beszélgetések, történetek, zenei és nyelvi műhelyek.',
     durationFormat: 'Online (90–120 perc) vagy helyszíni meghívásos alkalom',
     frames:
-      'Nem politikai, nem asszimilációs és nem identitásideológiai program — kizárólag kölcsönös emberi találkozás.',
+      'A program kölcsönös emberi találkozásra és közösségi kapcsolódásra épül.',
     notFor:
       'A részvétel, az utazás és az esetleges szállás pontos kereteit az adott alkalom meghirdetésekor tisztázzuk.',
     howToApply: 'Részletek a Határhíd oldalon vagy közvetlen megkeresés a kapcsolat űrlapon.'
