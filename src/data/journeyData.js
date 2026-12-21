@@ -30,8 +30,8 @@ export const journeyData = [
     badge: "Az Integrál Szintézis",
     title: "Integrál Akadémia: a darabok összeállnak egy rendszerré",
     paragraphs: [
-      "Hazatérésem után hamarosan rátaláltam Ken Wilber integrál elméletére, amely feloldotta a fejemben lévő látszólagos ellentmondásokat, és összekapcsolta a hiányzó láncszemeket a racionális rendszerszemlélet, a testi tapasztalás és a spirituális mélység között.",
-      "Az Integrál Akadémián diplomáztam 'Magyar népi hagyományok integrál rendszerben' címmel. Munkám célja nem egy rideg tudományos tétel bizonyítása volt, hanem egy saját integrál munkamodell megalkotása: hogyan válhatnak a magyar néphagyományok kiválasztott elemei (a 7 vezérgyök, a népmesék próbatételei, a testtudat és a közösségi körök) a mai ember mindennapi önismereti és életvezetési támaszává."
+      "Hazatérésem után hamarosan rátaláltam Ken Wilber integrál elméletére, amely összekapcsolta bennem a racionális rendszerszemléletet, a testi tapasztalást és a kulturális-közösségi kérdéseket. Az Integrál Akadémián végeztem, diplomamunkám címe: „Magyar népi hagyományok integrál rendszerben”.",
+      "Munkám célja nem egy elméleti tétel bizonyítása volt, hanem egy gyakorlati keretrendszer megfogalmazása: hogyan kapcsolódhatnak a magyar nyelvi rétegek (szóbokrok), a történetek, a testtudat és a közösségi körök a mai ember mindennapi önismeretéhez és nézőpontváltásához."
     ],
     thesisHighlight: "Diplomamunka (2026, Integrál Akadémia): Magyar népi hagyományok integrál rendszerben"
   }

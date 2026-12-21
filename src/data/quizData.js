@@ -98,32 +98,32 @@ export const quizQuestions = [
     question: "Milyen megközelítés vagy szemléletmód áll hozzád a legközelebb?",
     options: [
       {
-        approachId: "tech",
-        preference: { tech: true, folklore: false },
-        icon: "pulse",
-        title: "Adatalapú és mérhető megközelítés:",
-        desc: "A beszélgetések mellett nyitott vagyok az okoseszközök (HRV, alváselemzés, biofeedback) objektív adataira is."
+        approachId: "experience",
+        preference: { tech: false, folklore: false },
+        icon: "body",
+        title: "Élmény- és gyakorlatközpontú:",
+        desc: "A beszélgetés mellett szívesen kapcsolódom mozgáshoz, ritmushoz, történetekhez vagy közös műhelygyakorlatokhoz."
       },
       {
-        approachId: "folklore",
+        approachId: "language",
         preference: { tech: false, folklore: true },
         icon: "sprout",
-        title: "Ősi hagyományok és archetípusok:",
-        desc: "Megszólít a népmesék szimbolikája, a magyar nyelv ősi logikája és a kulturális gyökerek gyógyító ereje."
+        title: "Kultúra, nyelv és szimbólumok:",
+        desc: "Megszólítanak a történetek, a magyar szóbokrok jelentésrétegei és a kulturális gyökerek önismereti nézőpontjai."
       },
       {
-        approachId: "synthesis",
-        preference: { tech: true, folklore: true },
-        icon: "compass",
-        title: "Hagyomány és korszerűség ötvözése:",
-        desc: "Szeretném, ha a mindennapi élettani adatok mérése és a népi hagyományok mélyebb bölcsessége egymást erősítve lenne jelen a folyamatban."
+        approachId: "community",
+        preference: { tech: false, folklore: false },
+        icon: "circle",
+        title: "Közösségi élmény és párbeszéd:",
+        desc: "Szívesen találkoznék másokkal egy egyenrangú, megtartó körben vagy kötetlen tematikus estén."
       },
       {
-        approachId: "classic",
+        approachId: "individual",
         preference: { tech: false, folklore: false },
         icon: "speech",
-        title: "Klasszikus integrál kísérés:",
-        desc: "A tiszta integrál térképére és a Tiszta Kommunikációra épülő, sallangmentes egyéni folyamatot keresem."
+        title: "Személyes, egyéni beszélgetés:",
+        desc: "Nyugodt, kétszemközti kísérést keresek egy konkrét helyzet vagy visszatérő kérdés tisztázására."
       }
     ]
   }
@@ -169,33 +169,33 @@ export const pillarResults = {
 };
 
 export const approachRecommendations = {
-  tech: {
-    badge: "Élettani Mérések Fókusza",
-    name: "Biofeedback és HRV Adatelemzés",
-    serviceName: "Biofeedback és HRV Adatelemzés",
-    desc: "A te utadban a beszélgetéseket hatékonyan támogatja az okoseszközök (szívritmus-variabilitás / HRV, alvásritmus) objektív visszajelzése. Ez segít tisztán látni, hogyan reagál a tested és az idegrendszered a mindennapi terhelésre és a belső munkára.",
-    actionText: "Jelentkezem élettani mérésre és tanácsadásra"
+  experience: {
+    badge: "Gyakorlati tapasztalás",
+    name: "Élményműhelyek",
+    serviceName: "Élményműhelyek",
+    desc: "Számodra a részvételi, testet és érzékelést is bevonó alkalmak lehetnek a legközelebbiek, ahol a nézőpontváltás közvetlen tapasztalatból születik.",
+    actionText: "Érdeklődöm az Élményműhelyekről"
   },
-  folklore: {
-    badge: "Hagyomány és Jelképek Fókusza",
-    name: "Archetípusok és Hagyományos Műveltség",
-    serviceName: "Archetípusok és Hagyományos Műveltség",
-    desc: "A te utadban az ésszerű beszélgetések mellett kitüntetett szerepet kap az ősi jelképrendszer: a magyar népmesék beavatási útjai, nyelvünk kifejezőereje és a természeti ritmusok, amelyek mély lelki kapaszkodót adnak.",
-    actionText: "Jelentkezem archetipikus kísérésre"
+  language: {
+    badge: "Nyelv és történetek",
+    name: "Tudástár és Esték",
+    serviceName: "Esték",
+    desc: "Érdemes belenézned a Tudástár és a Szóbokor-tartalmak világába, vagy figyelni a kötetlen, történetekre és nyelvi reflexióra épülő Estéket.",
+    actionText: "Érdeklődöm az Esték iránt"
   },
-  synthesis: {
-    badge: "Hagyomány és Korszerűség",
-    name: "Integrál Tanácsadás és Önismeret",
-    serviceName: "Integrál Tanácsadás és Önismeret",
-    desc: "Számodra az átfogó kép a legvonzóbb: ahol a népi hagyományok lélekemelő szimbolikája és a modern okoseszközök élettani mérései egyetlen integrált keretben segítik a belső fejlődést.",
-    actionText: "Jelentkezem integrál tanácsadásra"
+  community: {
+    badge: "Közös tér",
+    name: "Népkör",
+    serviceName: "Népkör",
+    desc: "A közös figyelem és az egyenrangú beszélgetés sokat adhat: a Népkör olyan hely, ahol szerepek és kéretlen tanácsok nélkül találkozhatsz másokkal.",
+    actionText: "Érdeklődöm a Népkör iránt"
   },
-  classic: {
-    badge: "Integrál Kísérés",
-    name: "Integrál Tanácsadás és Önismeret",
-    serviceName: "Integrál Tanácsadás és Önismeret",
-    desc: "Számodra a klasszikus integrál szemléletű kísérés és a Tiszta Kommunikáció nyújtja a legtisztább közeget. Biztonságos, személyre szabott egyéni folyamat, felesleges sallangok nélkül.",
-    actionText: "Jelentkezem egyéni tanácsadásra"
+  individual: {
+    badge: "Személyes kísérés",
+    name: "Egyéni útitárs",
+    serviceName: "Egyéni útitárs",
+    desc: "A kétszemközti, nyugodt keretek közötti beszélgetés segíthet letisztázni a jelenlegi kérdésedet és megtalálni a következő lépést.",
+    actionText: "Kapcsolatfelvétel: Egyéni útitárs"
   }
 };
 

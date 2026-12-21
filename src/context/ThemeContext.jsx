@@ -4,24 +4,27 @@ const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {
-    const saved = localStorage.getItem('site-theme');
-    return saved === 'light' ? 'light' : 'dark';
+    try {
+      const saved = localStorage.getItem('teljeskep-theme');
+      return saved === 'dark' ? 'dark' : 'light';
+    } catch {
+      return 'light';
+    }
   });
 
   useEffect(() => {
     const rootBody = document.body;
-    if (theme === 'light') {
-      rootBody.classList.remove('dark-mode');
-      rootBody.classList.add('light-mode');
-    } else {
-      rootBody.classList.remove('light-mode');
-      rootBody.classList.add('dark-mode');
+    rootBody.classList.remove('dark-mode', 'light-mode');
+    rootBody.classList.add(theme === 'dark' ? 'dark-mode' : 'light-mode');
+    try {
+      localStorage.setItem('teljeskep-theme', theme);
+    } catch {
+      // ignore storage errors
     }
-    localStorage.setItem('site-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme(prev => (prev === 'dark' ? 'light' : 'dark'));
+    setTheme((prev) => (prev === 'light' ? 'dark' : 'light'));
   };
 
   return (

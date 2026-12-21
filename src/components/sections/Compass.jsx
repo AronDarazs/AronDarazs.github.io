@@ -41,9 +41,9 @@ export function Compass({ onSelectService }) {
         }
       }
 
-      const approachId = option.approachId || 'classic';
+      const approachId = option.approachId || 'individual';
       const pillarData = pillarResults[dominant] || pillarResults[1];
-      const approachData = approachRecommendations[approachId] || approachRecommendations.classic;
+      const approachData = approachRecommendations[approachId] || approachRecommendations.individual;
 
       setResult({
         pillar: pillarData,
@@ -59,7 +59,8 @@ export function Compass({ onSelectService }) {
     setResult(null);
   };
 
-  const handleConsultClick = () => {
+  const handleConsultClick = (e) => {
+    if (e) e.preventDefault();
     if (result && result.approach && onSelectService) {
       onSelectService(result.approach.serviceName);
     }
@@ -134,7 +135,7 @@ export function Compass({ onSelectService }) {
 
                 <div className="result-actions">
                   <a
-                    href="#kapcsolat"
+                    href="#/kapcsolat"
                     className="btn btn-primary"
                     onClick={handleConsultClick}
                   >

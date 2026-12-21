@@ -37,7 +37,7 @@ export const knowledgeArticles = [
     summary: "A Tejút a pásztor- és lovas népek hagyományában az égi folyó, a lelkek országútja és a belső átlényegülés szakrális iránya.",
     content: [
       "Amikor eleink felnéztek a csillagos égre, a Tejút nem fényes porszemek sokasága volt, hanem a 'Hadak Útja' és az égi Tündérösvény. A néphit szerint a földi születés és az eltávozás ezen a fénylő hídon keresztül történik.",
-      "A szakdolgozatomban bemutatott integrál értelmezésben a Tejút a tudat éjszakai, szubtilis (W8) és kauzális (W9) tapasztalását jelképezi. A hétköznapi, nappali béta-tudat lecsendesedése után ez az égi folyó mutat utat a belső csendhez.",
+      "A szakdolgozatomban bemutatott integrál értelmezésben a Tejút a tudat éjszakai, elcsendesedő és szemlélődő oldalát jelképezi. A hétköznapi rohanás lecsendesedése után ez a kép segíthet új nézőpontból ránézni arra, merre tartunk.",
       "A Csodaszarvas legendája ugyancsak ehhez a képhez kapcsolódik: Hunor és Magor nem egy fizikai vadat űz, hanem a csillagok közé emelkedő égi szarvast követi, amely új hazába, a tudat egy tágasabb, érettebb állapotába vezeti őket."
     ],
     tags: ["Tejút", "Csodaszarvas", "Hadak Útja", "Transzperszonális"]
@@ -57,7 +57,7 @@ export const knowledgeArticles = [
       "A Mágus és a Főpapnő: a cselekvő férfierő és a mély intuitív befogadás egyensúlyának megtalálása.",
       "A Próbák (Remete, Akasztott, Halál): az elkerülhetetlen krízisek és lemondások, ahol az ego kénytelen átadni a vezetést a mélyebb Önvalónak. Ez a sárkánnyal való küzdelem a sötét rengetegben.",
       "A Csillag, a Nap és a Világ (XXI): a belső integráció, az árnyékrészek elfogadása és a kiteljesedett, autonóm személyiség megszületése.",
-      "A tanácsadói munkámban a Tarot archetípusait vetítőfelületként és megértési keretként használjuk, amely segít felismerni: az életed éppen melyik nagy beavatási fázisban jár."
+      "A tanácsadói munkámban nem jóslásra, hanem gondolatébresztő, szimbolikus tükörként tekintünk az archetípusokra: segíthetnek más nézőpontból ránézni egy élethelyzetre vagy döntésre."
     ],
     tags: ["Tarot", "Hős Útja", "Nagy Arkánum", "Individuáció"]
   },

@@ -1,144 +1,147 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useTheme } from '../../context/ThemeContext';
-import { usePreferences } from '../../context/PreferencesContext';
+import { brandConfig, navItems } from '../../config/brand';
+import { BrandLogo } from '../common/BrandMark';
 
-export function Navbar({ currentView, onNavigate }) {
+export function Navbar({ currentRoute, onNavigate }) {
   const { isDark, toggleTheme } = useTheme();
-  const { preferences } = usePreferences();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const dropdownRef = useRef(null);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 40);
-    };
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    const onScroll = () => setIsScrolled(window.scrollY > 24);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const closeMobile = () => setMobileOpen(false);
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setDropdownOpen(false);
+        setMobileOpen(false);
+      }
+    };
+    const onClickOutside = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setDropdownOpen(false);
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    document.addEventListener('mousedown', onClickOutside);
+    return () => {
+      document.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('mousedown', onClickOutside);
+    };
+  }, []);
 
-  const handleNavClick = (e, view, targetHash) => {
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileOpen]);
+
+  const handleLink = (e, route, params) => {
     e.preventDefault();
-    closeMobile();
-    if (onNavigate) {
-      onNavigate(view, targetHash);
-    }
+    setDropdownOpen(false);
+    setMobileOpen(false);
+    onNavigate(route, params);
   };
 
   return (
     <header className={`site-header ${isScrolled ? 'scrolled' : ''}`} id="header">
+      <a href="#main-content" className="skip-link">
+        Ugrás a fő tartalomhoz
+      </a>
+
       <div className="nav-container">
         <a
-          href="#hero"
-          className="brand-logo"
-          aria-label="Darázs Áron Főoldal"
-          onClick={(e) => handleNavClick(e, 'home', '#hero')}
+          href="#/"
+          className="brand-link"
+          aria-label={`${brandConfig.name} – Kezdőlap`}
+          onClick={(e) => handleLink(e, 'home')}
         >
-          <span className="logo-symbol">
-            <svg viewBox="0 0 40 40" className="folk-tulip-icon" aria-hidden="true">
-              <path d="M20 5 C23 15, 33 16, 33 25 C33 32, 27 36, 20 36 C13 36, 7 32, 7 25 C7 16, 17 15, 20 5 Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
-              <path d="M20 12 C20 22, 28 24, 28 29 C28 33, 24 35, 20 35 C16 35, 12 33, 12 29 C12 24, 20 22, 20 12 Z" fill="currentColor" opacity="0.25" />
-              <path d="M20 5 L20 36" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-              <circle cx="20" cy="5" r="2.5" fill="currentColor" />
-            </svg>
-          </span>
-          <span className="logo-text">
-            <strong className="name">Darázs Áron</strong>
-            <span className="tagline">Integrál Tanácsadó</span>
-          </span>
+          <BrandLogo size={32} showSubtitle />
         </a>
 
-        <nav className={`main-nav ${mobileOpen ? 'open' : ''}`} id="mainNav" aria-label="Fő navigáció">
+        <nav className="main-nav" aria-label="Fő navigáció">
           <ul className="nav-list">
-            <li>
-              <a
-                href="#integral-alapok"
-                className={`nav-link ${currentView === 'home' ? '' : ''}`}
-                onClick={(e) => handleNavClick(e, 'home', '#integral-alapok')}
-              >
-                Szemlélet
-              </a>
-            </li>
-            <li>
-              <a
-                href="#kvadransok"
-                className="nav-link"
-                onClick={(e) => handleNavClick(e, 'home', '#kvadransok')}
-              >
-                4 Kvadráns
-              </a>
-            </li>
-            <li>
-              <a
-                href="#biofeedback"
-                className="nav-link"
-                onClick={(e) => handleNavClick(e, 'home', '#biofeedback')}
-              >
-                Élettani Mérések
-              </a>
-            </li>
-            <li>
-              <a
-                href="#szolgaltatasok"
-                className="nav-link"
-                onClick={(e) => handleNavClick(e, 'home', '#szolgaltatasok')}
-              >
-                Szolgáltatások
-              </a>
-            </li>
-            <li>
-              <a
-                href="#/tudastar"
-                className={`nav-link nav-highlight ${currentView === 'tudastar' ? 'active' : ''}`}
-                onClick={(e) => handleNavClick(e, 'tudastar')}
-              >
-                Tudástár
-              </a>
-            </li>
-            <li>
-              <a
-                href="#/galeria"
-                className={`nav-link nav-highlight ${currentView === 'galeria' ? 'active' : ''}`}
-                onClick={(e) => handleNavClick(e, 'galeria')}
-              >
-                Galéria
-              </a>
-            </li>
+            {navItems.map((item) => {
+              const isActive = currentRoute === item.id;
+              if (item.children) {
+                return (
+                  <li className="nav-item" key={item.id} ref={dropdownRef}>
+                    <button
+                      type="button"
+                      className={`nav-dropdown-btn ${isActive ? 'active' : ''}`}
+                      aria-expanded={dropdownOpen}
+                      aria-haspopup="menu"
+                      onClick={() => setDropdownOpen((prev) => !prev)}
+                    >
+                      <span>{item.label}</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9" />
+                      </svg>
+                    </button>
+                    {dropdownOpen && (
+                      <ul className="nav-dropdown-menu" role="menu">
+                        <li role="none">
+                          <a
+                            href="#/programok"
+                            role="menuitem"
+                            className="nav-dropdown-link"
+                            onClick={(e) => handleLink(e, 'programok', { tipus: 'mind' })}
+                          >
+                            Minden programformátum
+                          </a>
+                        </li>
+                        <li className="nav-dropdown-divider" role="separator" />
+                        {item.children.map((child) => (
+                          <li key={child.label} role="none">
+                            <a
+                              href={child.hash}
+                              role="menuitem"
+                              className="nav-dropdown-link"
+                              onClick={(e) => handleLink(e, child.id, { tipus: child.filter })}
+                            >
+                              {child.label}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                );
+              }
+
+              return (
+                <li className="nav-item" key={item.id}>
+                  <a
+                    href={item.hash}
+                    className={`nav-link ${isActive ? 'active' : ''}`}
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={(e) => handleLink(e, item.id)}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
         <div className="nav-actions">
-          {/* Instagram link */}
-          <a
-            href="https://www.instagram.com/arondarazs.integral"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="theme-btn nav-social-btn"
-            title="Instagram: @arondarazs.integral"
-            aria-label="Instagram profil megnyitása"
-          >
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </a>
-
-          {/* Theme Toggle */}
           <button
-            id="themeToggle"
-            className="theme-btn"
+            type="button"
+            className="icon-btn"
             onClick={toggleTheme}
-            aria-label="Téma váltása"
-            title={isDark ? "Váltás világos témára" : "Váltás sötét témára"}
+            aria-label={isDark ? 'Váltás világos módra' : 'Váltás sötét módra'}
+            title={isDark ? 'Világos megjelenés' : 'Sötét megjelenés'}
           >
             {isDark ? (
-              <svg className="moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              </svg>
-            ) : (
-              <svg className="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                 <circle cx="12" cy="12" r="5" />
                 <line x1="12" y1="1" x2="12" y2="3" />
                 <line x1="12" y1="21" x2="12" y2="23" />
@@ -149,23 +152,28 @@ export function Navbar({ currentView, onNavigate }) {
                 <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
                 <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
               </svg>
+            ) : (
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
             )}
           </button>
 
           <a
-            href="#kapcsolat"
-            className="btn btn-nav-cta"
-            onClick={(e) => handleNavClick(e, 'home', '#kapcsolat')}
+            href="#/kapcsolat"
+            className="btn btn-primary btn-sm btn-nav-cta"
+            onClick={(e) => handleLink(e, 'kapcsolat')}
           >
-            Kapcsolódás
+            Kapcsolat
           </a>
 
           <button
-            className="mobile-toggle"
-            id="mobileToggle"
-            aria-label="Menü megnyitása"
+            type="button"
+            className={`mobile-toggle ${mobileOpen ? 'open' : ''}`}
+            aria-label={mobileOpen ? 'Menü bezárása' : 'Menü megnyitása'}
             aria-expanded={mobileOpen}
-            onClick={() => setMobileOpen(prev => !prev)}
+            aria-controls="mobile-menu"
+            onClick={() => setMobileOpen((prev) => !prev)}
           >
             <span />
             <span />
@@ -173,6 +181,90 @@ export function Navbar({ currentView, onNavigate }) {
           </button>
         </div>
       </div>
+
+      {mobileOpen && (
+        <div className="mobile-nav-backdrop" onClick={() => setMobileOpen(false)}>
+          <nav
+            id="mobile-menu"
+            className="mobile-nav-panel"
+            aria-label="Mobil navigáció"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <ul className="mobile-nav-list">
+              {navItems.map((item) => (
+                <li key={item.id}>
+                  <a
+                    href={item.hash}
+                    className={`mobile-nav-link ${currentRoute === item.id ? 'active' : ''}`}
+                    onClick={(e) => handleLink(e, item.id)}
+                  >
+                    {item.label}
+                  </a>
+                  {item.children && (
+                    <ul className="mobile-sublist">
+                      {item.children.map((child) => (
+                        <li key={child.label}>
+                          <a
+                            href={child.hash}
+                            className="mobile-sublink"
+                            onClick={(e) => handleLink(e, child.id, { tipus: child.filter })}
+                          >
+                            {child.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+              <li>
+                <a
+                  href="#/szemlelet"
+                  className={`mobile-nav-link ${currentRoute === 'szemlelet' ? 'active' : ''}`}
+                  onClick={(e) => handleLink(e, 'szemlelet')}
+                >
+                  Szemlélet és AQAL
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/tudastar"
+                  className={`mobile-nav-link ${currentRoute === 'tudastar' ? 'active' : ''}`}
+                  onClick={(e) => handleLink(e, 'tudastar')}
+                >
+                  Tudástár
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/digitalis-muhely"
+                  className={`mobile-nav-link ${currentRoute === 'digitalis-muhely' ? 'active' : ''}`}
+                  onClick={(e) => handleLink(e, 'digitalis-muhely')}
+                >
+                  Digitális műhely
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/etika"
+                  className={`mobile-nav-link ${currentRoute === 'etika' ? 'active' : ''}`}
+                  onClick={(e) => handleLink(e, 'etika')}
+                >
+                  Etika és keretek
+                </a>
+              </li>
+            </ul>
+
+            <a
+              href="#/kapcsolat"
+              className="btn btn-primary btn-block"
+              onClick={(e) => handleLink(e, 'kapcsolat')}
+            >
+              Kapcsolatfelvétel
+            </a>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }

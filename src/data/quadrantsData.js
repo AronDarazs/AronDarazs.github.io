@@ -4,8 +4,8 @@ export const quadrantsData = {
     cornerTag: "BELSŐ • EGYÉNI (ÉN)",
     title: "Belső Megélés: Képek, Gondolatok, Érzelmek",
     subtitle: "Gondolatok, belső érzések, önismeret és jelképek",
-    bgImage: "/images/quadrants/quadrant-ul.jpg",
-    accentColor: "#d4af37",
+    bgImage: null,
+    accentColor: "#C69643",
     aspects: [
       {
         label: "Mesék szimbolikája:",
@@ -23,16 +23,16 @@ export const quadrantsData = {
     cornerTag: "KÜLSŐ • EGYÉNI (AZ)",
     title: "Test, Mozgás és Tánc",
     subtitle: "Idegrendszeri működés, két agyfélteke, testi jelenlét",
-    bgImage: "/images/quadrants/quadrant-ur.jpg",
-    accentColor: "#4caf50",
+    bgImage: null,
+    accentColor: "#2E5948",
     aspects: [
       {
         label: "Tánc és Ritmus:",
         text: "Két agyfélteke összehangolása, keresztmozgások és természetes szomatikus feszültségoldás."
       },
       {
-        label: "Élettani ritmus (HRV):",
-        text: "A szívritmus-variabilitás, a vegetatív idegrendszer és a légzés valós testi adatai."
+        label: "Testérzet és ritmus:",
+        text: "A légzés, a fáradtság és a pihenés mindennapi jelzéseinek megfigyelése — nem orvosi mérésként, hanem önismereti figyelemként."
       },
     ],
     badge: "Testtudat • Idegrendszeri Egyensúly"
@@ -42,8 +42,8 @@ export const quadrantsData = {
     cornerTag: "BELSŐ • KOLLEKTÍV (MI)",
     title: "Közösség és Hagyomány",
     subtitle: "Közös értékek, összetartozás, élő népszokások",
-    bgImage: "/images/quadrants/quadrant-ll.jpg",
-    accentColor: "#e07a5f",
+    bgImage: null,
+    accentColor: "#B86F52",
     aspects: [
       {
         label: "Integrál közösségi élmény:",
@@ -61,8 +61,8 @@ export const quadrantsData = {
     cornerTag: "KÜLSŐ • KOLLEKTÍV (ŐK / RENDSZER)",
     title: "Évkör és Természeti Rendszerek",
     subtitle: "Ünnepek, szezonális ritmusok, kiegyensúlyozott életrend",
-    bgImage: "/images/quadrants/quadrant-lr.jpg",
-    accentColor: "#3d85c6",
+    bgImage: null,
+    accentColor: "#2A7771",
     aspects: [
       {
         label: "Az Évkör ritmusa:",

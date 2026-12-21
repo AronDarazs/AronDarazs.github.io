@@ -1,173 +1,147 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { knowledgeCategories, knowledgeArticles } from '../../data/knowledgeData';
-import {
-  TreeIcon,
-  StarIcon,
-  TarotIcon,
-  SproutIcon,
-  MindIcon,
-  ShieldIcon,
-  BookIcon,
-  CloseIcon
-} from '../common/Icons';
 
-export function KnowledgePage({ onNavigateHome }) {
-  const [selectedCategory, setSelectedCategory] = useState("Mind");
+export function KnowledgePage({ onNavigate }) {
+  const [selectedCategory, setSelectedCategory] = useState('Mind');
   const [activeArticle, setActiveArticle] = useState(null);
 
-  const filteredArticles = selectedCategory === "Mind"
+  const filtered = selectedCategory === 'Mind'
     ? knowledgeArticles
-    : knowledgeArticles.filter(a => a.category === selectedCategory);
+    : knowledgeArticles.filter((a) => a.category === selectedCategory);
 
-  const renderKnowledgeIcon = (id, isLarge = false) => {
-    const size = isLarge ? 28 : 20;
-    switch (id) {
-      case 'vilagfa':
-        return <TreeIcon width={size} height={size} />;
-      case 'tejut':
-        return <StarIcon width={size} height={size} />;
-      case 'tarot':
-        return <TarotIcon width={size} height={size} />;
-      case 'vezergyokok':
-        return <SproutIcon width={size} height={size} />;
-      case 'tipustanok':
-        return <MindIcon width={size} height={size} />;
-      case 'sarkany-es-taltos':
-        return <ShieldIcon width={size} height={size} />;
-      default:
-        return <BookIcon width={size} height={size} />;
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setActiveArticle(null);
+    };
+    if (activeArticle) {
+      document.addEventListener('keydown', onKeyDown);
+      document.body.style.overflow = 'hidden';
     }
-  };
+    return () => {
+      document.removeEventListener('keydown', onKeyDown);
+      document.body.style.overflow = '';
+    };
+  }, [activeArticle]);
 
   return (
-    <div className="subpage-wrapper knowledge-page">
-      <div className="container subpage-container">
-        {/* Back navigation */}
-        <div className="subpage-nav-bar">
-          <button
-            type="button"
-            className="btn btn-secondary btn-sm subpage-back-btn"
-            onClick={onNavigateHome}
-          >
-            ← Vissza a Főoldalra
-          </button>
-          <span className="subpage-crumb">Főoldal / Tudástár és Archetípusok</span>
-        </div>
-
-        {/* Header */}
-        <div className="subpage-header text-center">
-          <span className="section-tag">Önismereti és Szimbolikus Tudástár</span>
-          <h1 className="subpage-title">Archetípusok és Bölcselet</h1>
-          <p className="subpage-lead">
-            Írások és mélyebb összefüggések a Világfa kozmológiájáról, a Tejút szakrális útjáról, 
-            a Tarot lélektanáról, a 7 magyar vezérgyökről és a személyiségtípusokról (MBTI, Enneagram).
+    <div className="tk-page">
+      <section className="page-hero">
+        <div className="container page-hero-narrow">
+          <div className="breadcrumb">
+            <button type="button" onClick={() => onNavigate('home')}>Kezdőlap</button>
+            <span>/</span>
+            <span>Tudástár</span>
+          </div>
+          <span className="eyebrow">Magazin és háttérírások</span>
+          <h1>Tudástár és archetípusok</h1>
+          <p className="section-lead">
+            Szerkesztett esszék a magyar szógyökökről, népmesék szimbolikájáról, a Világfa és a
+            Tejút gondolati képeiről, valamint a személyiségtípusokról (MBTI, Enneagram).
           </p>
         </div>
+      </section>
 
-        {/* Category Filters */}
-        <div className="knowledge-filter-bar">
-          {knowledgeCategories.map((cat) => (
-            <button
-              key={cat}
-              type="button"
-              className={`k-filter-btn ${selectedCategory === cat ? 'active' : ''}`}
-              onClick={() => setSelectedCategory(cat)}
-            >
-              {cat}
-            </button>
-          ))}
-        </div>
+      <section className="section">
+        <div className="container">
+          <div className="filter-bar" role="tablist" aria-label="Tudástár kategóriák">
+            {knowledgeCategories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                role="tab"
+                aria-selected={selectedCategory === cat}
+                className={`filter-pill ${selectedCategory === cat ? 'active' : ''}`}
+                onClick={() => setSelectedCategory(cat)}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
 
-        {/* Articles Grid */}
-        <div className="knowledge-grid">
-          {filteredArticles.map((article) => (
-            <article className="knowledge-card" key={article.id}>
-              <div className="k-card-head">
-                <span className="k-icon">{renderKnowledgeIcon(article.id)}</span>
-                <span className="k-category">{article.category}</span>
-                <span className="k-read-time">{article.readTime}</span>
-              </div>
-
-              <div className="k-card-body">
-                <h2 className="k-title">{article.title}</h2>
-                <p className="k-subtitle">{article.subtitle}</p>
-                <p className="k-summary">{article.summary}</p>
-
-                <div className="k-tags-row">
-                  {article.tags.map((tag, tIdx) => (
-                    <span className="k-tag" key={tIdx}>#{tag}</span>
+          <div className="grid-3">
+            {filtered.map((article) => (
+              <article className="article-card" key={article.id}>
+                <div className="article-meta-row">
+                  <span className="eyebrow" style={{ margin: 0 }}>{article.category}</span>
+                  <span>{article.readTime}</span>
+                </div>
+                <h2 style={{ fontSize: '1.35rem', marginBottom: '0.25rem' }}>{article.title}</h2>
+                <p style={{ fontSize: '0.88rem', color: 'var(--color-teal)', fontWeight: 500, marginBottom: '0.4rem' }}>
+                  {article.subtitle}
+                </p>
+                <p style={{ fontSize: '0.93rem' }}>{article.summary}</p>
+                <div className="article-tags">
+                  {article.tags.map((tag) => (
+                    <span className="tag-chip" key={tag}>#{tag}</span>
                   ))}
                 </div>
-              </div>
-
-              <div className="k-card-footer">
-                <button
-                  type="button"
-                  className="btn btn-sm btn-secondary k-read-btn"
-                  onClick={() => setActiveArticle(article)}
-                >
-                  Elolvasom a teljes cikket &rarr;
-                </button>
-              </div>
-            </article>
-          ))}
-        </div>
-
-        {/* Full Article Modal */}
-        {activeArticle && (
-          <div className="article-modal-backdrop" onClick={() => setActiveArticle(null)}>
-            <div
-              className="article-modal-card"
-              onClick={(e) => e.stopPropagation()}
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="modal-title"
-            >
-              <button
-                type="button"
-                className="modal-close-btn"
-                onClick={() => setActiveArticle(null)}
-                aria-label="Bezárás"
-              >
-                <CloseIcon width={16} height={16} />
-              </button>
-
-              <div className="modal-header">
-                <div className="modal-meta-row">
-                  <span className="k-icon-large">{renderKnowledgeIcon(activeArticle.id, true)}</span>
-                  <div>
-                    <span className="k-category">{activeArticle.category}</span>
-                    <span className="k-read-time"> • {activeArticle.readTime}</span>
-                  </div>
+                <div style={{ paddingTop: '0.75rem' }}>
+                  <button
+                    type="button"
+                    className="btn btn-secondary btn-sm"
+                    onClick={() => setActiveArticle(article)}
+                  >
+                    Teljes cikk olvasása →
+                  </button>
                 </div>
-                <h2 id="modal-title" className="modal-title">{activeArticle.title}</h2>
-                <p className="modal-subtitle">{activeArticle.subtitle}</p>
-              </div>
+              </article>
+            ))}
+          </div>
 
-              <div className="modal-body-content">
-                {activeArticle.content.map((p, pIdx) => (
-                  <p key={pIdx}>{p}</p>
+          <div className="callout-box" style={{ marginTop: '2.5rem' }}>
+            <h4>Szerkesztőségi megjegyzés</h4>
+            <p>
+              A Tudástár írásai önismereti és kulturális gondolatébresztők — nem minősülnek
+              pszichológiai vagy orvosi szakmai tájékoztatónak.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {activeArticle && (
+        <div className="modal-backdrop" onClick={() => setActiveArticle(null)}>
+          <div
+            className="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-article-title"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="modal-close-btn"
+              onClick={() => setActiveArticle(null)}
+              aria-label="Cikk bezárása"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+
+            <span className="eyebrow">{activeArticle.category} · {activeArticle.readTime}</span>
+            <h2 id="modal-article-title">{activeArticle.title}</h2>
+            <p className="section-lead" style={{ marginBottom: '1.5rem' }}>{activeArticle.subtitle}</p>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.75rem' }}>
+              {activeArticle.content.map((p, idx) => (
+                <p key={idx} style={{ color: 'var(--color-ink)', lineHeight: 1.75 }}>{p}</p>
+              ))}
+            </div>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', paddingTop: '1.25rem', borderTop: '1px solid var(--border-subtle)' }}>
+              <div className="article-tags" style={{ marginTop: 0, paddingTop: 0 }}>
+                {activeArticle.tags.map((tag) => (
+                  <span className="tag-chip" key={tag}>#{tag}</span>
                 ))}
               </div>
-
-              <div className="modal-footer">
-                <div className="k-tags-row">
-                  {activeArticle.tags.map((tag, tIdx) => (
-                    <span className="k-tag" key={tIdx}>#{tag}</span>
-                  ))}
-                </div>
-                <button
-                  type="button"
-                  className="btn btn-primary btn-sm"
-                  onClick={() => setActiveArticle(null)}
-                >
-                  Bezárás
-                </button>
-              </div>
+              <button type="button" className="btn btn-primary btn-sm" onClick={() => setActiveArticle(null)}>
+                Bezárás
+              </button>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </div>
   );
 }
