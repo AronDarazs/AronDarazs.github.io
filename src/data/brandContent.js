@@ -2,9 +2,9 @@ export const heroContent = {
   eyebrow: 'TÖBB NÉZŐPONT, SZEMÉLYES FIGYELEM',
   title: 'Teljesebb kép önmagadról.',
   subtitle:
-    'A világ ritkán fér bele egyetlen nézőpontba. Ami bennünk zajlik, amit a testünk jelez, ahogyan egymáshoz kapcsolódunk és amilyen közegben élünk – mind része a történetnek.',
+    'Sok minden hat ránk egyszerre: a gondolataink és érzéseink, a testünk jelzései, a kapcsolataink és a mindennapjaink. Néha csak egy kis megállás kell ahhoz, hogy észrevegyük, hogyan függnek össze.',
   body:
-    'A Teljeskép azt a kíváncsiságot jelenti számomra, hogy mi történik, ha nem választjuk szét ezeket a tapasztalatokat. Szeretek együtt gondolkodni, kérdezni, történeteket és élményeket meghallgatni – és hagyni, hogy a kép fokozatosan álljon össze.',
+    'A Teljesképben ezekre a szálakra szeretnék figyelni. Jó kérdésekkel, kíváncsisággal, történetekkel és személyes tapasztalatokkal közelítünk ahhoz, ami fontos – anélkül, hogy mindenre rögtön kész választ kellene adnunk.',
   primaryCta: { label: 'Egyéni útitárs', route: 'egyeni-utitars' },
   secondaryCta: { label: 'A szemléletről', route: 'szemlelet' },
   image: null,
@@ -37,10 +37,10 @@ export const introStory = {
   eyebrow: 'Röviden rólam',
   title: 'Egy kicsit kerülő úton',
   lead:
-    'A mai munkámhoz többféle élmény vezetett. A technológia, a mítoszok, a népzene és a közös alkalmak mind másért váltak fontossá, de idővel egyre több közös pontot találtam bennük.',
+    'A technológia, a mítoszok, a népzene és a táncházak elsőre távolinak tűnhetnek egymástól. Nekem mégis mindegyik adott valamit ahhoz, ahogyan ma az emberekre és a világra figyelek.',
   paragraphs: [
     'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Közben mítoszokat olvastam, és egyre jobban érdekelt a filozófia, a pszichológia is. Később hazaköltöztem, és a táncházak, a népzene meg a közös zenélés nyitottak számomra új világot.',
-    'Az Integrál Akadémián kezdtem el tudatosabban összekapcsolni ezeket az élményeket. Ma is azt keresem, hogyan férhet meg egymás mellett a pontos gondolkodás, a személyes tapasztalat és a közös történetek ereje.'
+    'Az Integrál Akadémián találtam egy olyan szemléletre, amelyben ezeket a különböző élményeket együtt tudtam továbbgondolni. Ma mindegyikből viszek magammal valamit az egyéni beszélgetésekbe és a közösségi körökbe.'
   ],
   highlights: [
     { label: 'Tanulmányok', value: 'Rendszerszemléletű szoftverfejlesztés Dániában' },
