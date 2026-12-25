@@ -1,5 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { brandConfig } from '../../config/brand';
+import { socialChannels } from '../../data/mediaData';
+import { InstagramIcon, TikTokIcon } from '../common/Icons';
+
+const socialIcons = {
+  instagram: InstagramIcon,
+  tiktok: TikTokIcon
+};
 
 const topicOptions = [
   'Egyéni útitárs',
@@ -62,6 +69,10 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
     ? topicOptions
     : [form.topic, ...topicOptions];
 
+  const activeSocialChannels = socialChannels.filter(
+    (channel) => channel.available && channel.url && socialIcons[channel.id]
+  );
+
   return (
     <div className="tk-page">
       <section className="page-hero">
@@ -112,6 +123,20 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                   </div>
                 </div>
 
+                {brandConfig.phone && (
+                  <div className="contact-meta-row">
+                    <span className="contact-meta-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.05 8.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Telefon</strong>
+                      <a href={`tel:${brandConfig.phone.replace(/[^\\d+]/g, '')}`}>{brandConfig.phone}</a>
+                    </div>
+                  </div>
+                )}
+
                 <div className="contact-meta-row">
                   <span className="contact-meta-icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -127,17 +152,28 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
 
                 <div className="contact-meta-row">
                   <span className="contact-meta-icon" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
-                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                    </svg>
+                    <InstagramIcon width={18} height={18} />
                   </span>
                   <div>
                     <strong>Közösségi profilok</strong>
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
-                      <span>Instagram</span>
-                      <span>TikTok</span>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', marginTop: '0.35rem' }}>
+                      {activeSocialChannels.map((channel) => {
+                        const Icon = socialIcons[channel.id];
+                        return (
+                          <a
+                            key={channel.id}
+                            href={channel.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`${channel.name} profil megnyitása új lapon`}
+                            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
+                          >
+                            <Icon width={18} height={18} />
+                            <span>{channel.name}</span>
+                            <span>{channel.handle}</span>
+                          </a>
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
