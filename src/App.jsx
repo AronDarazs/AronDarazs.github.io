@@ -83,7 +83,7 @@ function buildHash(route, params) {
 
 export function App() {
   const [locationState, setLocationState] = useState(() =>
-    parseHashRoute(window.location.hash)
+    parseHashRoute(typeof window === 'undefined' ? '#/' : window.location.hash)
   );
   const [selectedTopic, setSelectedTopic] = useState('Egyéni útitárs');
 

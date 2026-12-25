@@ -3,14 +3,17 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState(() => {
+  const [theme, setTheme] = useState('light');
+
+  useEffect(() => {
     try {
-      const saved = localStorage.getItem('teljeskep-theme');
-      return saved === 'dark' ? 'dark' : 'light';
+      if (localStorage.getItem('teljeskep-theme') === 'dark') {
+        setTheme('dark');
+      }
     } catch {
-      return 'light';
+      // ignore storage errors
     }
-  });
+  }, []);
 
   useEffect(() => {
     const rootBody = document.body;
