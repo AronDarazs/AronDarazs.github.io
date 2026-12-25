@@ -30,9 +30,13 @@ export function BrandSymbol({ size = 32, className = '' }) {
 
 export function BrandLogo({ showSubtitle = true, size = 32, compact = false }) {
   return (
-    <span className={`tk-brand-logo ${compact ? 'tk-brand-compact' : ''}`}>
+    <span
+      className={`tk-brand-logo ${compact ? 'tk-brand-compact' : ''}`}
+      role="img"
+      aria-label={showSubtitle ? `${brandConfig.name}, ${brandConfig.founderName}` : brandConfig.name}
+    >
       <BrandSymbol size={size} className="tk-brand-symbol" />
-      <span className="tk-brand-text">
+      <span className="tk-brand-text" aria-hidden="true">
         <span className="tk-brand-wordmark">{brandConfig.name}</span>
         {showSubtitle && (
           <span className="tk-brand-subtitle">{brandConfig.founderName}</span>

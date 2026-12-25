@@ -22,7 +22,7 @@ export function Footer({ onNavigate }) {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <a href="#/" onClick={(e) => go(e, 'home')} aria-label={`${brandConfig.name} – Kezdőlap`}>
+            <a href="#/" className="brand-link" onClick={(e) => go(e, 'home')} aria-label={`${brandConfig.name} – Kezdőlap`}>
               <BrandLogo size={34} showSubtitle />
             </a>
             <p className="footer-tagline">„{brandConfig.tagline}”</p>
