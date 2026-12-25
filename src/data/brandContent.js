@@ -35,12 +35,12 @@ export const helpTopics = [
 
 export const introStory = {
   eyebrow: 'Röviden rólam',
-  title: 'Egy kanyargós út, sokféle érdeklődés',
+  title: 'Egy kicsit kerülő úton',
   lead:
-    'A technológia világa, a mítoszok és a népzene elsőre távolinak tűnhetnek egymástól. Az én történetemben mégis szépen lassan összekapcsolódtak.',
+    'A mai munkámhoz többféle élmény vezetett. A technológia, a mítoszok, a népzene és a közös alkalmak mind másért váltak fontossá, de idővel egyre több közös pontot találtam bennük.',
   paragraphs: [
-    'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Szabadidőmben mítoszokkal, filozófiával és pszichológiával foglalkoztam; sokat kérdezgettem magamtól, hogyan működünk, és mi minden formál bennünket.',
-    'Hazatérésem után a táncházak, a népzene és a közösségi alkalmak kerültek közel hozzám. Később az Integrál Akadémián találtam olyan szemléletre, amelyben ezek a különböző tapasztalatok párbeszédbe kerülhettek.'
+    'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Közben mítoszokat olvastam, és egyre jobban érdekelt a filozófia, a pszichológia is. Később hazaköltöztem, és a táncházak, a népzene meg a közös zenélés nyitottak számomra új világot.',
+    'Az Integrál Akadémián kezdtem el tudatosabban összekapcsolni ezeket az élményeket. Ma is azt keresem, hogyan férhet meg egymás mellett a pontos gondolkodás, a személyes tapasztalat és a közös történetek ereje.'
   ],
   highlights: [
     { label: 'Tanulmányok', value: 'Rendszerszemléletű szoftverfejlesztés Dániában' },
