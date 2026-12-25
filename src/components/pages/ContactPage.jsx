@@ -132,7 +132,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                     </span>
                     <div>
                       <strong>Telefon</strong>
-                      <a href={`tel:${brandConfig.phone.replace(/[^\\d+]/g, '')}`}>{brandConfig.phone}</a>
+                      <a href={`tel:${brandConfig.phone.replace(/[^0-9+]/g, '')}`}>{brandConfig.phone}</a>
                     </div>
                   </div>
                 )}
