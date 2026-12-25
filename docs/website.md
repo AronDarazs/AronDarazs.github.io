@@ -12,11 +12,9 @@ A szövegek legyenek közérthetők, visszafogottak és konkrétak. A módszerta
 - **Egyéni útitárs:** egyéni önismereti kísérés, 50 perces alkalmak Budapesten vagy online. Lehetséges az 1–3 alkalmas fókuszált munka vagy hosszabb folyamat. A díjazást az időpont véglegesítése előtt kell egyeztetni.
 - **Programok:** közösségi formátumok. A programlista csak valós, visszaigazolt eseményeket jeleníthet meg; jelenleg nincs meghirdetett időpont.
 - **Úton–otthon:** kulturális találkozásokhoz, utazáshoz és az otthonosság tapasztalatához kapcsolódó tartalmi oldal.
-- **Szóköz:** előkészületben lévő podcast- és beszélgetésötlet. A tervezett témákat meg kell különböztetni a már megjelent epizódoktól.
 - **Rólam:** személyes és szakmai háttér. A magyar kultúrához, közösséghez, zenéhez és tánchoz való kapcsolódás összefoglalóan jelenik meg; nem szükséges részletes hangszer- vagy eseménylista.
 - **Szemlélet:** az integrál szemlélet, az AQAL modell, a Tiszta Kommunikáció és a közösségi körvezetés bemutatása.
 - **Tudástár:** saját írások a kultúra, nyelv, népmesei szimbólumok és önismereti tipológiák témáiról. Kötelező szerzősor nincs. Az egyéni szimbolikus értelmezéseket külön kell választani a történeti, nyelvészeti vagy pszichológiai tényállításoktól.
-- **Digitális műhely:** korai koncepciók és prototípusötletek; ezeket nem szabad kész szolgáltatásként bemutatni.
 - **Etika és keretek:** egyszerű tájékoztatás az önismereti kísérés természetéről (nem terápia), a közös munka kereteiről, a résztvevők biztonságáról és az adatkezelésről.
 - **Kapcsolat:** közvetlen e-mail-elérhetőség, valamint telefonszám, amint az bekerül a központi konfigurációba. Nincs beágyazott kapcsolatfelvételi űrlap.
 
@@ -33,6 +31,6 @@ A szövegek legyenek közérthetők, visszafogottak és konkrétak. A módszerta
 - React 18 + Vite 5 + pnpm.
 - A navigáció a src/App.jsx fájlban kezelt hash-alapú SPA routingra épül.
 - A kezdőlapot a scripts/prerender.mjs statikusan előrendereli; az aloldalak kliensoldalon renderelődnek.
-- A Tudástár cikkei a #/tudastar?cikk=<slug> útvonalon nyithatók meg. Az alkalmazás a kiválasztott cikkhez igazítja az oldalcímet és a meta leírást.
+- A Tudástár cikkei a Tudástár oldalon, kategóriák szerint rendezve és a beépített modalos olvasóban érhetők el.
 - A központi kapcsolati és márkaadatok a src/config/brand.js fájlban találhatók. Telefonszámot csak ellenőrzött, tényleges elérhetőségként szabad megadni.
 - A GitHub Pages telepítési workflow a main branchre pusholáskor indul.
