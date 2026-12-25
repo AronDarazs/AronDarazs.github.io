@@ -19,8 +19,9 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
               <h1>{brandConfig.founderName}</h1>
               <p className="section-lead" style={{ marginBottom: '1rem' }}>
                 Mindig is vonzottak a különböző világok: a technológia és a mítoszok, a zene, a történetek, az emberek.
-                Nem gondoltam, hogy ezek egyszer összeérnek, de az évek során egyre több kapcsolatot találtam közöttük.
-                Ma már ez a kíváncsiság a munkámban is jelen van.
+                Sokáig egyszerűen csak követtem, ami kíváncsivá tett. Később vettem észre, hogy ezek az érdeklődések
+                gyakran ugyanazokhoz a kérdésekhez vezetnek: hogyan kapcsolódunk egymáshoz, mi formál bennünket,
+                és mitől lesz otthonos egy hely vagy egy közösség.
               </p>
               <p>
                 Gimnázium után Dániába mentem, ahol rendszerszemléletű szoftverfejlesztést tanultam. Hazatérésem után
