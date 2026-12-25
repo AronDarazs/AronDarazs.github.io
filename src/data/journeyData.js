@@ -14,7 +14,7 @@ export const journeyData = [
     title: "Egy táncház, amely új világot nyitott",
     paragraphs: [
       "Hazatérésem után eljutottam egy moldvai táncházba. Nagyon megfogott az élő zene, a tánc és az, ahogyan a közös ritmus összehozza az embereket. Ebből aztán komolyabb kaland lett: négy évig jártam az Óbudai Népzenei Iskolába, ahol erdélyi furulyán és moldvai kavalon tanultam. Később somogyi hosszúfurulyával és dorombbal is foglalkoztam, és saját sámándobot is készítettem.",
-      "A Kurultáj, az Everness és az Egyszólam népzenei tábor élményei tovább erősítették bennem, hogy a zene, a mese, a tánc és a közösségi együttlét mennyi mindent tud adni. Ezek nemcsak érdeklődési területek maradtak: ma is fontos részei annak, ahogyan a világhoz kapcsolódom."
+      "Jártam a Kurultájon és az Evernessen, és részt vettem az Egyszólam népzenei táborban is. Ezeken az alkalmakon nemcsak zenét tanultam: megtapasztaltam, milyen jó, amikor emberek együtt énekelnek, táncolnak, mesélnek, és figyelnek egymásra. Ez az élmény azóta is velem van."
     ],
     points: [
       "Négy év az Óbudai Népzenei Iskolában",
