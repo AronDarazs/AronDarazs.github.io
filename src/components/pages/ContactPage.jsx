@@ -16,8 +16,8 @@ export function ContactPage({ onNavigate }) {
           <span className="eyebrow">Kapcsolat és első találkozás</span>
           <h1>Kapcsolat</h1>
           <p className="section-lead">
-            Egyéni önismereti kísérés vagy közösségi programok kapcsán {phone ? 'e-mailben és telefonon is elérsz.' : 'e-mailben kereshetsz.'}
-            Általában 1–2 munkanapon belül válaszolok.
+            Egyéni önismereti kísérés vagy közösségi programok kapcsán {phone ? 'e-mailben és telefonon is elérsz.' : 'e-mailben kereshetsz. Általában 1–2 munkanapon belül válaszolok.'}
+
           </p>
         </div>
       </section>

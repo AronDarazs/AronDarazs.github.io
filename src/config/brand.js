@@ -15,7 +15,8 @@ export const brandConfig = {
   // Publikálás előtt ellenőrizd, hogy ez a cím aktív és rendszeresen figyelt.
   email: 'darazs.aron@integralhagyomany.hu',
   // Telefonszám csak akkor jelenik meg a kapcsolat oldalon, ha a tényleges számot itt megadod.
-  phone: '',
+  phone: '+36 20 621 1515',
+  podcastWorkingTitle: 'Szóköz',
 
   copyrightYear: 2026,
   siteUrl: 'https://arondarazs.github.io/'
