@@ -39,9 +39,10 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
             </div>
             <div className="feature-split-media">
               <EditorialFrame
+                src="https://images.unsplash.com/photo-1758273240360-76b908e7582a?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000"
+                alt="Két nő beszélget egy világos, modern térben; egyikük figyelmesen hallgatja a másikat."
                 slot="egyeni"
-                alt="Világos, nyugodt egyéni beszélgetőtér fotójának helye"
-                caption="Fotó helye: egyéni beszélgetőtér természetes fényben"
+                caption="Fotó: Vitaly Gariev / Unsplash"
                 ratio="4 / 3"
               />
             </div>
