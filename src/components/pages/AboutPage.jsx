@@ -18,15 +18,15 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow">Rólam</span>
               <h1>{brandConfig.founderName}</h1>
               <p className="section-lead" style={{ marginBottom: '1rem' }}>
-                Integrál tanácsadóként és közösségi körvezetőként dolgozom. Mindig is érdekelt, hogyan kapcsolódnak össze
-                az emberi tapasztalatok, és hogyan formálják a gondolkodásunkat a személyes élmények, a kapcsolataink
-                és a tágabb kulturális környezetünk.
+                Darázs Áron vagyok. Mindig sok minden érdekelt egyszerre: a technológia és a mítoszok, az emberek
+                történetei, a zene, a természet és a közösségi élmények. Sokáig külön utakon jártak ezek az érdeklődések,
+                aztán lassan egyre több kapcsolódást találtam közöttük.
               </p>
               <p>
-                Dániában rendszerszemléletű szoftverfejlesztést tanultam. Hazatérésem után közelebb kerültem a magyar
-                kultúrához, a közösségi élményekhez, a zenéhez és a tánchoz. Később az Integrál Akadémián találtam olyan
-                szemléleti keretet, amely segített ezeket a tapasztalatokat több nézőpontból összekapcsolni.
-              </p>
+                Gimnázium után Dániában tanultam rendszerszemléletű szoftverfejlesztést. Később hazaköltöztem, és
+                magával ragadott a táncházak, a népzene és a közös zenélés világa. Az Integrál Akadémián végül olyan
+                szemlélettel találkoztam, amely segített összekapcsolni a rendszerek iránti kíváncsiságomat a személyes
+                tapasztalatokkal. Ma integrál tanácsadóként és közösségi körvezetőként dolgozom.
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
                 <button type="button" className="btn btn-primary" onClick={() => onSelectTopic('Egyéni útitárs')}>
                   Kapcsolatfelvétel
