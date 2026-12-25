@@ -1,21 +1,21 @@
 /**
  * Központi márkakonfiguráció.
- * A TELJESKÉP jelenleg munkacím; a domain és védjegy ellenőrzése után
- * a márkanév, alcím, kapcsolati adatok és közösségi hivatkozások egyetlen
- * helyről módosíthatók.
+ * A márkanév, a kapcsolati adatok és a közösségi hivatkozások egy helyen kezelhetők.
  */
 export const brandConfig = {
   name: 'TELJESKÉP',
   wordmarkLower: 'Teljeskép',
   isWorkingTitle: true,
-  subtitle: 'Élményalapú önismereti és közösségi műhely',
+  subtitle: 'Integrál szemléletű önismereti kísérés és közösségi programok',
   tagline: 'A tapasztalatból rálátás lesz.',
-  altTagline: 'Élményekből új nézőpontok. Egyénileg és közösen.',
+  altTagline: 'Több nézőpont, személyes figyelem.',
   founderName: 'Darázs Áron',
-  founderRole: 'Integrál tanácsadó és körvezető · szoftverfejlesztő',
+  founderRole: 'Integrál tanácsadó és körvezető',
   location: 'Budapest (személyesen) és online',
-  // Megjegyzés: véglegesítés előtt ellenőrizd a valós kapcsolati e-mail-címet
+  // Publikálás előtt ellenőrizd, hogy ez a cím aktív és rendszeresen figyelt.
   email: 'darazs.aron@integralhagyomany.hu',
+  // Telefonszám csak akkor jelenik meg a kapcsolat oldalon, ha a tényleges számot itt megadod.
+  phone: '',
   podcastWorkingTitle: 'Szóköz',
 
   copyrightYear: 2026,
@@ -29,7 +29,6 @@ export const serviceNames = {
   workshops: 'Élményműhelyek',
   retreats: 'Elvonulások',
   travel: 'Úton–otthon',
-
   podcast: 'Szóköz',
   digital: 'Digitális műhely'
 };
@@ -37,9 +36,6 @@ export const serviceNames = {
 export const navItems = [
   { id: 'home', label: 'Kezdőlap', hash: '#/' },
   { id: 'egyeni-utitars', label: 'Egyéni útitárs', hash: '#/egyeni-utitars' },
-  // { id: 'programok', label: 'Programok', hash: '#/programok' },
-  // { id: 'uton-otthon', label: 'Úton–otthon', hash: '#/uton-otthon' },
-
   { id: 'podcast', label: brandConfig.podcastWorkingTitle, hash: '#/podcast' },
   { id: 'tudastar', label: 'Tudástár', hash: '#/tudastar' },
   { id: 'rolam', label: 'Rólam', hash: '#/rolam' }

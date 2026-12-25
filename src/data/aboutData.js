@@ -5,9 +5,9 @@ export const integralBasicsData = [
     title: "Ken Wilber Integrál Modellje (AQAL)",
     tag: "Átfogó Térkép és Szintézis",
     icon: "aqal",
-    lead: "Összeköti a nyugati fejlődéslélektan szakaszait a keleti bölcselettel és a mérhető testi valósággal.",
-    desc: "Az integrál szemlélet több nézőpontból tekint az emberi tapasztalatra. A belső élmények mellett figyelembe veszi a testet, a kapcsolatokat és a tágabb környezetet is. Számomra ez tájékozódási térkép: segít kérdéseket feltenni, és észrevenni, mely területekre érdemes még ránézni.",
-    quote: "„Ahol a személyiség minden dimenziója, a test, az elme, az árnyék és a szellem a saját természetes ritmusában kap teret és figyelmet.”",
+    lead: "Az integrál szemlélet különböző tudásterületeket és nézőpontokat helyez egymás mellé, hogy árnyaltabban tekinthessünk az emberi tapasztalatra.",
+    desc: "Az integrál szemlélet több nézőpontból tekint az emberi tapasztalatra. A belső élmények mellett figyelembe veszi a testet, a kapcsolatokat és a tágabb környezetet is. Számomra ez tájékozódási térkép: segít kérdéseket feltenni, és észrevenni, mely területekről lehet még érdemes beszélgetni.",
+    quote: "A szemlélet számomra olyan térkép, amelyben a test, a gondolatok, az érzések és a tágabb összefüggések egyaránt figyelmet kaphatnak.",
     benefits: [
       {
         icon: "compass",
@@ -21,8 +21,8 @@ export const integralBasicsData = [
       },
       {
         icon: "sprout",
-        title: "Árnyékintegráció",
-        desc: "A lehasított részeink felkutatása és belső életerővé formálása az archetípusok segítségével."
+        title: "Belső minták megfigyelése",
+        desc: "Nehezen vállalt érzések, visszatérő reakciók és személyes történetek kíváncsi vizsgálata."
       }
     ],
     cta: {
@@ -38,7 +38,7 @@ export const integralBasicsData = [
     icon: "speech",
     lead: "A rejtett elvárásoktól, játszmáktól és felesleges bántásoktól mentes, tiszta kapcsolódás gyakorlata.",
     desc: "A Tiszta Kommunikáció szemlélete segít megkülönböztetni a megfigyelhető helyzetet a saját értelmezéseinktől. A beszélgetésekben figyelmet fordítunk arra, hogyan lehet a szükségleteket világosan megfogalmazni, és közben meghallani a másik embert is.",
-    quote: "„A konfliktusokban sokszor a ki nem mondott szükségletek és a tisztázatlan elvárások nehezítik a kapcsolódást.”",
+    quote: "A konfliktusokban sokszor a ki nem mondott szükségletek és a tisztázatlan elvárások nehezítik a kapcsolódást.",
     benefits: [
       {
         icon: "target",
@@ -67,9 +67,9 @@ export const integralBasicsData = [
     title: "A körben: figyelem és közös jelenlét",
     tag: "Közösségi Tükör és Mélység",
     icon: "circle",
-    lead: "Az emberi közösségek ősi, beavató formája: mély meghallgatás, kéretlen tanácsok nélküli biztonság.",
+    lead: "Figyelmes közös tér, ahol mindenki a saját nevében szólalhat meg, és kéretlen tanácsok nélkül hallgathatjuk meg egymást.",
     desc: "Körvezetőként olyan keretekre törekszem, ahol mindenki a saját nevében szólalhat meg, és figyelmes meghallgatást kap. A megosztókörben az egyik ember története másoknak is új felismerést adhat. A közös figyelem segíthet abban, hogy kevésbé maradjunk egyedül a kérdéseinkkel.",
-    quote: "„A körben mindenki egyszerre tanító és tanuló; az igazi megkönnyebbülés a kimondott szó és az elfogadó csend találkozásában születik.”",
+    quote: "A körben mindenki hoz saját tapasztalatot, és figyelmesen meghallgathat másokat is. A kimondott szó és az elfogadó csend egyaránt része lehet a közös jelenlétnek.",
     benefits: [
       {
         icon: "users",

@@ -2,77 +2,77 @@ export const quadrantsData = {
   ul: {
     id: "ul",
     cornerTag: "BELSŐ • EGYÉNI (ÉN)",
-    title: "Belső Megélés: Képek, Gondolatok, Érzelmek",
-    subtitle: "Gondolatok, belső érzések, önismeret és jelképek",
+    title: "Belső megélés: gondolatok és érzések",
+    subtitle: "Személyes élmények, értelmezések és belső történetek",
     bgImage: null,
     accentColor: "#C69643",
     aspects: [
       {
-        label: "Történetek és szereplők:",
-        text: "A hős, a segítő, az útra kelő vándor vagy a sárkány olyan emberi tapasztalatokat idézhet fel, mint a bátorság, az elakadás, a kitartás és az önmagunkra találás."
+        label: "Belső történetek:",
+        text: "Milyen gondolatok, emlékek és személyes jelentések kapcsolódnak ahhoz, amit most átélsz?"
       },
       {
-        label: "Érzelmi tudatosság:",
-        text: "Az alapvető érzelmek felismerése, belső rendezése és a csendes éber jelenlét megélése."
-      },
+        label: "Érzelmi tapasztalat:",
+        text: "Milyen érzések vannak jelen, és hogyan tudod őket észrevenni, megnevezni?"
+      }
     ],
-    badge: "Belső Figyelem • Érzelmi Tisztulás"
+    badge: "Belső figyelem • Érzelmi tudatosság"
   },
   ur: {
     id: "ur",
     cornerTag: "KÜLSŐ • EGYÉNI (AZ)",
-    title: "Test, Mozgás és Tánc",
-    subtitle: "Idegrendszeri működés, két agyfélteke, testi jelenlét",
+    title: "Test és megfigyelhető viselkedés",
+    subtitle: "Testi érzetek, szokások és mindennapi cselekvések",
     bgImage: null,
     accentColor: "#2E5948",
     aspects: [
       {
-        label: "Tánc és Ritmus:",
-        text: "Két agyfélteke összehangolása, keresztmozgások és természetes szomatikus feszültségoldás."
+        label: "Testi tapasztalat:",
+        text: "Mit veszel észre a légzésedben, a fáradtságodban, a feszültségben vagy a komfortérzetedben?"
       },
       {
-        label: "Testérzet és ritmus:",
-        text: "A légzés, a fáradtság és a pihenés mindennapi jelzéseinek önismereti megfigyelése."
-      },
+        label: "Mindennapi szokások:",
+        text: "Milyen visszatérő cselekvések és rutinok befolyásolják a helyzetedet?"
+      }
     ],
-    badge: "Testtudat • Idegrendszeri Egyensúly"
+    badge: "Testtudat • Mindennapi működés"
   },
   ll: {
     id: "ll",
     cornerTag: "BELSŐ • KOLLEKTÍV (MI)",
-    title: "Közösség és Hagyomány",
-    subtitle: "Közös értékek, összetartozás, élő népszokások",
+    title: "Kapcsolatok és közös jelentések",
+    subtitle: "Közös értékek, kulturális háttér és összetartozás",
     bgImage: null,
     accentColor: "#B86F52",
     aspects: [
       {
-        label: "Integrál közösségi élmény:",
-        text: "Közösségi kapcsolódás: éneklés, tánc, mesék, rítusok, egyenrangú és megtartó együttlét."
+        label: "Kapcsolati tapasztalat:",
+        text: "Hogyan hatnak rád a fontos kapcsolataid, és milyen elvárások, értékek vagy kimondatlan szabályok vannak jelen?"
       },
       {
-        label: "Közös gyökereink:",
-        text: "Közös terhek letétele, transzgenerációs megbékélés és megtartó kollektív önazonosság."
-      },
+        label: "Kulturális háttér:",
+        text: "Milyen történetek, szokások és közösségi tapasztalatok formálják azt, ahogyan egy helyzetet értelmezel?"
+      }
     ],
-    badge: "Kultúra • Közösségi Tér"
+    badge: "Kapcsolatok • Közös jelentések"
   },
   lr: {
     id: "lr",
     cornerTag: "KÜLSŐ • KOLLEKTÍV (ŐK / RENDSZER)",
-    title: "Évkör és Természeti Rendszerek",
-    subtitle: "Ünnepek, szezonális ritmusok, kiegyensúlyozott életrend",
+    title: "Környezet és rendszerek",
+    subtitle: "Munka, otthon, társadalmi és természeti környezet",
     bgImage: null,
     accentColor: "#2A7771",
     aspects: [
       {
-        label: "Az Évkör ritmusa:",
-        text: "Napfordulók, kikelet, betakarítás és a téli befelé fordulás természetes ciklikus ritmusa."
+        label: "Életkörülmények:",
+        text: "Milyen hatással van rád a munkád, az otthonod, az anyagi és a társas környezeted?"
       },
       {
-        label: "Életmód és környezet:",
-        text: "A természettel összehangolt alvás, regeneráció és a fenntartható, kiegyensúlyozott életvitel."
-      },
+        label: "Rendszerek és ritmusok:",
+        text: "Milyen külső feltételek, napi rutinok és intézményi keretek alakítják a lehetőségeidet?"
+      }
     ],
-    badge: "Környezet • Szezonális Ritmus"
+    badge: "Környezet • Rendszerszemlélet"
   }
 };

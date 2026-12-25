@@ -1,27 +1,55 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { knowledgeCategories, knowledgeArticles } from '../../data/knowledgeData';
 
-export function KnowledgePage({ onNavigate }) {
+export function KnowledgePage({ onNavigate, selectedArticleSlug }) {
   const [selectedCategory, setSelectedCategory] = useState('Összes');
-  const [activeArticle, setActiveArticle] = useState(null);
+  const modalRef = useRef(null);
+  const closeButtonRef = useRef(null);
+  const activeArticle = knowledgeArticles.find((article) => article.slug === selectedArticleSlug) || null;
 
   const filtered = selectedCategory === 'Összes'
     ? knowledgeArticles
-    : knowledgeArticles.filter((a) => a.category === selectedCategory);
+    : knowledgeArticles.filter((article) => article.category === selectedCategory);
 
   useEffect(() => {
-    const onKeyDown = (e) => {
-      if (e.key === 'Escape') setActiveArticle(null);
+    if (!activeArticle) return undefined;
+
+    const previouslyFocused = document.activeElement;
+    const previousOverflow = document.body.style.overflow;
+    closeButtonRef.current?.focus();
+    document.body.style.overflow = 'hidden';
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        onNavigate('tudastar');
+        return;
+      }
+
+      if (event.key === 'Tab') {
+        const focusable = modalRef.current?.querySelectorAll(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        );
+        if (!focusable?.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
     };
-    if (activeArticle) {
-      document.addEventListener('keydown', onKeyDown);
-      document.body.style.overflow = 'hidden';
-    }
+
+    document.addEventListener('keydown', onKeyDown);
     return () => {
       document.removeEventListener('keydown', onKeyDown);
-      document.body.style.overflow = '';
+      document.body.style.overflow = previousOverflow;
+      previouslyFocused?.focus?.();
     };
-  }, [activeArticle]);
+  }, [activeArticle?.slug, onNavigate]);
 
   return (
     <div className="tk-page tk-knowledge-page">
@@ -35,8 +63,8 @@ export function KnowledgePage({ onNavigate }) {
           <span className="eyebrow">Magazin és háttérírások</span>
           <h1>Tudástár és archetípusok</h1>
           <p className="section-lead">
-            Szerkesztett írások a magyar nyelv és tapasztalat kapcsolatáról, népmesék szimbolikájáról,
-            a Világfa és a Tejút gondolati képeiről, valamint a személyiségtípusokról (MBTI, Enneagram).
+            Írások a magyar kultúra és nyelv szimbolikus rétegeiről, a népmesék képeiről,
+            valamint az önismerethez kapcsolódó különböző szemléletekről és tipológiákról.
           </p>
         </div>
       </section>
@@ -76,34 +104,34 @@ export function KnowledgePage({ onNavigate }) {
                   ))}
                 </div>
                 <div style={{ paddingTop: '0.75rem' }}>
-                  <button
-                    type="button"
+                  <a
                     className="btn btn-secondary btn-sm"
-                    onClick={() => setActiveArticle(article)}
+                    href={`/tudastar/${article.slug}/`}
                   >
                     Teljes cikk olvasása →
-                  </button>
+                  </a>
                 </div>
               </article>
             ))}
           </div>
-
         </div>
       </section>
 
       {activeArticle && (
-        <div className="modal-backdrop" onClick={() => setActiveArticle(null)}>
+        <div className="modal-backdrop" onClick={() => onNavigate('tudastar')}>
           <div
             className="modal-card"
+            ref={modalRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="modal-article-title"
-            onClick={(e) => e.stopPropagation()}
+            onClick={(event) => event.stopPropagation()}
           >
             <button
+              ref={closeButtonRef}
               type="button"
               className="modal-close-btn"
-              onClick={() => setActiveArticle(null)}
+              onClick={() => onNavigate('tudastar')}
               aria-label="Cikk bezárása"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
@@ -116,9 +144,15 @@ export function KnowledgePage({ onNavigate }) {
             <h2 id="modal-article-title">{activeArticle.title}</h2>
             <p className="section-lead" style={{ marginBottom: '1.5rem' }}>{activeArticle.subtitle}</p>
 
+            {activeArticle.editorialNote && (
+              <div className="callout-box" style={{ marginBottom: '1.5rem' }}>
+                <p>{activeArticle.editorialNote}</p>
+              </div>
+            )}
+
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.75rem' }}>
-              {activeArticle.content.map((p, idx) => (
-                <p key={idx} style={{ color: 'var(--color-ink)', lineHeight: 1.75 }}>{p}</p>
+              {activeArticle.content.map((paragraph, index) => (
+                <p key={index} style={{ color: 'var(--color-ink)', lineHeight: 1.75 }}>{paragraph}</p>
               ))}
             </div>
 
@@ -128,7 +162,7 @@ export function KnowledgePage({ onNavigate }) {
                   <span className="tag-chip" key={tag}>#{tag}</span>
                 ))}
               </div>
-              <button type="button" className="btn btn-primary btn-sm" onClick={() => setActiveArticle(null)}>
+              <button type="button" className="btn btn-primary btn-sm" onClick={() => onNavigate('tudastar')}>
                 Bezárás
               </button>
             </div>

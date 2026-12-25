@@ -3,12 +3,11 @@ export const ethicsSections = [
     id: 'kompetencia',
     title: 'Szakmai keretek',
     lead:
-      'Az Egyéni útitárs, a Népkör, a tematikus esték és az Élményműhelyek önismereti kísérést és közösségi programokat kínálnak.',
+      'Az egyéni alkalmak önismereti beszélgetést és kísérést jelentenek, nem terápiát.',
     points: [
       'Integrál szemléletű önismereti kísérőként és közösségi körvezetőként felnőttekkel dolgozom élethelyzetek, kapcsolatok és személyes tapasztalatok feltárásán.',
-      'Munkám a beszélgetésre, önreflexióra, közös tapasztalásra és világos keretekre épül.',
-      'Súlyos depresszió, pszichózis, bipoláris zavar, aktív szerfüggőség, akut trauma vagy önveszélyeztetés esetén orvosi, pszichiátriai vagy klinikai szakpszichológusi ellátás szükséges.',
-      'Ha más jellegű támogatás szolgálná jobban a helyzetedet, ezt nyíltan jelzem, és segítek a megfelelő szakember felé fordulni.'
+      'A közös munka beszélgetésre, önreflexióra, közös tapasztalásra és előre egyeztetett keretekre épül.',
+      'Az első beszélgetésen kölcsönösen áttekintjük, hogy a hozott téma és az igényelt támogatás illeszkedik-e ahhoz, amiben kísérést tudok nyújtani.'
     ]
   },
   {
@@ -29,8 +28,8 @@ export const ethicsSections = [
       'A weboldal hirdetési követőkódokat nem használ. A betűtípusokat a Google Fonts szolgáltatásából tölti be, ezért a böngésző kapcsolatba lép a Google kiszolgálóival.',
     points: [
       'A megjelenési mód (világos vagy sötét) választását a weboldal a böngésződ helyi tárhelyében (localStorage) menti.',
-      'A kapcsolatfelvétel a saját levelezőprogramodat nyitja meg (mailto), vagy az üzenetet a vágólapra másolja.',
-      'Ha egy jövőbeli programra jelentkezel, az elérhetőségedet az adott megkeresés megválaszolására használom; kérésedre törlöm.'
+      'A kapcsolatfelvétel e-mailben történik; a weboldal nem küld és nem tárol kapcsolatfelvételi űrlapadatokat.',
+      'Az e-mailben megadott személyes adatokat a megkeresés megválaszolásához használom.'
     ]
   },
   {
@@ -39,7 +38,7 @@ export const ethicsSections = [
     lead:
       'Az utazáshoz kapcsolódó alkalmak feltételeit és részleteit mindig az adott meghirdetés tartalmazza.',
     points: [
-      'Az utazás, a szállás, a program és a díjazás összeállítása alkalmonként változhat. A pontos részleteket a meghirdetéskor közlöm; a jogi megfogalmazás külön ellenőrzést igényel.'
+      'Az utazás, a szállás, a program és a díjazás összeállítása alkalmonként változhat. A pontos részleteket az adott program meghirdetésekor közlöm.'
     ]
   }
 ];

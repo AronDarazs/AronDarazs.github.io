@@ -4,9 +4,9 @@ export const pillarsData = [
     tabLabel: "Test-pillér",
     category: "Testtudat és mozgáskincs",
     title: "Test-pillér: Testtudat és mozgáskincs",
-    lead: "A fizikai test, az energiák és a belső csend összehangolása a hagyományos mozgáskultúra elemeivel.",
-    dimensionTitle: "Integrál Szemlélet és Eszköztár",
-    dimensionDesc: "A két agyfélteke összehangolása, a testi leföldelődés és az idegrendszer megnyugtatása. Eszköztár: Földelő mozdulatok, egyenletes légzés, éneklés, ritmus és a csend megtapasztalása.",
+    lead: "A testi tapasztalat, a mozgás és a mindennapi szokások megfigyelése, a hagyományos mozgáskultúra inspirációjával.",
+    dimensionTitle: "Testtudat és mindennapi gyakorlat",
+    dimensionDesc: "A légzés, a mozgás, a ritmus és a pihenés személyes megtapasztalása. A gyakorlatok célja nem élettani hatás ígérete, hanem a saját testérzetek és komfort jelzéseinek tudatosabb megfigyelése.",
     tags: [
       "Testtudat",
       "Idegrendszeri egyensúly",
@@ -17,7 +17,7 @@ export const pillarsData = [
     practices: [
       {
         title: "Otthoni gyakorlat:",
-        desc: "Reggeli földelő rutin: a talpak és a gerinc belső tengelyének tudatosítása, lassú parlando dúdolás a rekeszizom ellazítására, majd ritmikus testébresztés."
+        desc: "Rövid reggeli megérkezés: figyeld meg a talpak érintkezését a talajjal, a légzésed ritmusát és azt, hogyan esik néhány könnyű, kényelmes mozdulat."
       }
     ],
     quote: "„Ép testben ép lélek!”"
@@ -27,9 +27,9 @@ export const pillarsData = [
     tabLabel: "Elme-pillér",
     category: "Összefüggések és nyelvi átkeretezés",
     title: "Elme-pillér: Összefüggések és nyelvi átkeretezés",
-    lead: "A test és a belső csend közötti híd, amely segít tisztán látni a valóság összefüggéseit a magyar nyelv és a népi bölcsesség logikájával.",
+    lead: "A gondolatok, a nyelv és a személyes értelmezések vizsgálata, magyar szavakhoz és népi történetekhez kapcsolódó asszociációkkal.",
     dimensionTitle: "Integrál Szemlélet és Eszköztár",
-    dimensionDesc: "A 4 kvadráns szemlélete, az élethelyzetek tiszta megértése és a Tiszta Kommunikáció. Eszköztár: A magyar nyelv gyökrendszere, népi szólások mélyebb rétegei és a belső minták feltárása.",
+    dimensionDesc: "A négy nézőpont áttekintése, a helyzetek pontosabb megfogalmazása és a Tiszta Kommunikáció gyakorlata. A magyar szóalakokhoz és népi szólásokhoz kapcsolódó gyökrendszer itt saját szimbolikus értelmezési keretként jelenik meg, nem nyelvészeti etimológiaként.",
     tags: [
       "Tiszta gondolkodás",
       "Nyelvi átkeretezés",
@@ -54,9 +54,9 @@ export const pillarsData = [
     tabLabel: "Árnyék-pillér",
     category: "Népmesék és mélylélektan",
     title: "Árnyék-pillér: Népmesei beavatás és érzelmi integráció",
-    lead: "A háttérbe szorított érzések és nehezen vállalt belső részeink integrálása a magyar népmesék szimbolikus útmutatásával és Ken Wilber 3-2-1 módszerével.",
+    lead: "A nehezen vállalt érzések és visszatérő belső reakciók megfigyelése, a magyar népmesék szimbolikus képeivel és az integrál szemlélet árnyékmunkára vonatkozó kérdéseivel.",
     dimensionTitle: "Integrál Szemlélet és Belső Árnyékmunka",
-    dimensionDesc: "A népmese a lélek térképe: a próbák és a sárkány a tudattalanba szorult életerőt jelenítik meg, amelyet a táltos paripa (tiszta, éber tudat) segítségével szelídítünk értékes belső erőforrássá. Az 5 alapérzelem (düh, félelem, szomorúság, öröm, szeretet) biztonságos megélése.",
+    dimensionDesc: "A népmesék szereplői és próbatételei egy lehetséges szimbolikus olvasatban kapcsolódhatnak a félelemhez, a bátorsághoz, a dühhöz vagy a változáshoz. A történetek kiindulópontot adhatnak a saját érzések és reakciók átgondolásához.",
     tags: [
       "Népmesei archetípusok",
       "Árnyékmunka",
@@ -67,7 +67,7 @@ export const pillarsData = [
     practices: [
       {
         title: "Otthoni gyakorlat:",
-        desc: "Árnyéknaplózás: a külvilágban bosszantó helyzetek belső üzenetének feltárása és a bent rekedt érzések kiírása vagy kiéneklése."
+        desc: "Árnyéknaplózás: írj le egy helyzetet, amely erős reakciót váltott ki belőled, majd jegyezd fel, milyen érzések, gondolatok és szükségletek kapcsolódnak hozzá."
       }
     ],
     quote: "„A mesében a hős sosem kerüli ki a sötét rengeteget: belép, megküzd a sárkánnyal, és királyként tér vissza.”"
@@ -77,9 +77,9 @@ export const pillarsData = [
     tabLabel: "Szellem-pillér",
     category: "Csend és elmélyülés",
     title: "Szellem-pillér: Csend, archaikus kontempláció és belső jelenlét",
-    lead: "A hétköznapi zajokon túli belső béke, közvetlen megtapasztalása, a figyelem elmélyítése és a megtartó csenddel való kapcsolódás.",
-    dimensionTitle: "Integrál Szemlélet és Szakrális Kapcsolódás",
-    dimensionDesc: "A tiszta tudatosság, a csend és a jelenlét megélése. Archaikus népi imádságok és a természet ritmusára hangolódás olyan megtartó közeget adnak, amelyben a személyiség megpihenhet és összhangba kerülhet a létezés mélyebb rendjével.",
+    lead: "A lelassulás, a csend és a figyelem elmélyítése, személyes vagy kulturális jelentéssel bíró szövegek és természeti tapasztalatok segítségével.",
+    dimensionTitle: "Csend és elmélyülés",
+    dimensionDesc: "A csend, a jelenlét és a figyelem gyakorlása. Egy imádság, vers vagy a természet megfigyelése személyes jelentést hordozhat, és teret adhat az elcsendesedésnek.",
     tags: [
       "Belső csend",
       "Jelenlét",

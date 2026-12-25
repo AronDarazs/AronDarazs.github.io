@@ -18,16 +18,14 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow">Rólam</span>
               <h1>{brandConfig.founderName}</h1>
               <p className="section-lead" style={{ marginBottom: '1rem' }}>
-                Integrál tanácsadóként és körvezetőként dolgozom, de a kíváncsiságom sok másfelé is elvisz.
-                Szeretek zenélni, közel állnak hozzám a művészetek, és érdekelnek az emberek, a természet és az állatok.
-                A mesék és történetek különösen vonzanak: visszatérő szereplőikben és archetípusaikban gyakran
-                ismerős emberi tapasztalatokra találok.
+                Integrál tanácsadóként és közösségi körvezetőként dolgozom. Mindig is érdekelt, hogyan kapcsolódnak össze
+                az emberi tapasztalatok, és hogyan formálják a gondolkodásunkat a személyes élmények, a kapcsolataink
+                és a tágabb kulturális környezetünk.
               </p>
               <p>
-                A mozgás és a sport mindig fontos része volt az életemnek, ezért az utazásban is szeretem az úton levést,
-                az új tájakat és a közvetlen tapasztalást. Mindezekben azt keresem, hogyan érthetem meg jobban önmagamat
-                és a világot. Számomra a Teljeskép abból áll össze, ahogyan ezek az élmények és jelentések kapcsolatba
-                kerülnek egymással.
+                Dániában rendszerszemléletű szoftverfejlesztést tanultam. Hazatérésem után közelebb kerültem a magyar
+                kultúrához, a közösségi élményekhez, a zenéhez és a tánchoz. Később az Integrál Akadémián találtam olyan
+                szemléleti keretet, amely segített ezeket a tapasztalatokat több nézőpontból összekapcsolni.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
                 <button type="button" className="btn btn-primary" onClick={() => onSelectTopic('Egyéni útitárs')}>

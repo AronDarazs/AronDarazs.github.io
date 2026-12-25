@@ -11,31 +11,31 @@ export const individualService = {
   id: 'egyeni-utitars',
   name: 'Egyéni útitárs',
   eyebrow: 'Személyes önismereti kísérés',
-  tagline: 'Ha egy döntés, visszatérő konfliktus vagy élethelyzeti váltás foglalkoztat, együtt nézünk rá arra, mi történik benned.',
+  tagline: 'Egyéni önismereti beszélgetések, ha döntés előtt állsz, visszatérő kapcsolati helyzetek foglalkoztatnak, vagy szeretnéd jobban érteni a saját működésedet.',
   intro:
-    'Az Egyéni útitárs személyes beszélgetés, amelyben együtt rendezzük a gondolataidat, érzéseidet és a helyzet körülményeit. Így könnyebb lehet megérteni, mi ismétlődik, mire van szükséged, és milyen lépést szeretnél kipróbálni.',
+    'Az Egyéni útitárs személyes beszélgetés, amelyben időt és figyelmet adunk annak, ami most foglalkoztat. Közösen pontosítjuk a kérdésedet, megvizsgáljuk a helyzet különböző oldalait, és keressük, milyen következő lépés illik hozzád. Nem szükséges előre pontosan megfogalmaznod a problémádat: elég, ha van valami, amire szeretnél jobban rálátni.',
   formatSummary: [
     { label: 'Forma', value: 'Személyesen Budapesten vagy online videohívásban' },
     { label: 'Időtartam', value: '50 perc / alkalom' },
     { label: 'Ritmus', value: '1–3 fókuszált alkalom vagy rendszeres (heti/kétheti) folyamat' },
-    { label: 'Díjazás', value: 'Az első találkozás előtt egyeztetjük és tisztázzuk' }
+    { label: 'Díjazás', value: 'Az aktuális díjról az időpont véglegesítése előtt tájékoztatlak' }
   ],
   whoFor: [
     'Akik döntés, költözés, hazatérés vagy más élethelyzeti váltás előtt szeretnének tisztábban látni.',
-    'Akik szeretnének tisztábban látni a kapcsolataikban, határaikban és kommunikációjukban.',
-    'Akiket érdekel az önismeret úgy, hogy a gondolatok mellett a test jelzéseire és a környezetükre is figyelnek.',
-    'Akik nyitottak a személyes felelősségvállalásra, és nem kész recepteket keresnek.'
+    'Akik szeretnék jobban érteni a kapcsolataikban visszatérő helyzeteket, saját reakcióikat és határaikat.',
+    'Akik kíváncsiak arra, hogyan hatnak rájuk a gondolataik, érzéseik, testi tapasztalataik és életkörülményeik.',
+    'Akik nyitottak arra, hogy saját szempontjaikat is kíváncsian megvizsgálják.'
   ],
   situations: [
-    'Döntési bizonytalanság munka, lakhely, külföldről hazatérés vagy életvitel terén.',
-    'Akik visszatérő konfliktusokat, félreértéseket vagy nehezen képviselhető határokat tapasztalnak a kapcsolataikban.',
-    'Akik nehezen rendezik a gondolataikat, és úgy érzik, egyszerre túl sok minden nehezedik rájuk.',
-    'Akik szeretnék jobban érteni a saját működésüket, szerepeiket és azt, mi fontos nekik.'
+    'Döntés munka, lakóhely vagy egy új életszakasz előtt.',
+    'Visszatérő konfliktusok, félreértések és ki nem mondott elvárások a kapcsolatokban.',
+    'Olyan időszak, amikor egyszerre sok gondolat, érzés vagy feladat van jelen.',
+    'Kérdések arról, mi fontos neked, és milyen irányban szeretnél továbbhaladni.'
   ],
   whatWeDo: [
     'Az első alkalommal meghallgatom, mi foglalkoztat, és együtt pontosítjuk, min szeretnél dolgozni.',
-    'A gondolataid, a tested jelzései, a kapcsolataid és a környezeted felől is ránézünk a helyzetre, hogy jobban lásd, mi hat rád.',
-    'Ha illik a témához, önreflexiós, történet- vagy mesealapú gyakorlatokkal is dolgozhatunk.',
+    'A gondolataid, érzéseid, testi tapasztalataid, kapcsolataid és életkörülményeid felől is megvizsgáljuk a helyzetet.',
+    'Ha illik a témához, önreflexiós kérdésekkel, történetekkel vagy mesei képekkel is dolgozhatunk.',
     'A beszélgetések ritmusát és az alkalmazott gyakorlatokat ahhoz igazítjuk, amivel érkezel.'
   ],
   frames: [
@@ -53,7 +53,7 @@ export const individualService = {
     {
       step: '02',
       title: 'Időpont és keretek',
-      desc: '1–2 munkanapon belül válaszolok, és egyeztetünk egy alkalmat, a díjazási és lemondási kereteket átláthatóan tisztázva.'
+      desc: 'Válaszomban egyeztetünk egy alkalmat, és még az időpont véglegesítése előtt tisztázzuk a díjazást és a lemondási feltételeket.'
     },
     {
       step: '03',

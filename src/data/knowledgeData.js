@@ -16,12 +16,13 @@ export const knowledgeArticles = [
     subtitle: "A hármas tagozódás és a lélek vertikális fejlődési tengelye",
     readTime: "6 perc olvasás",
     icon: "tree",
-    summary: "A magyar mitológia központi tengelye a Világfa: a gyökerek mélyébe nyúló alsó világ, az emberi cselekvés középső tere és a csillagokba érő felső világ organikus egysége.",
+    summary: "A magyar népmesék Égig érő fája olyan szimbolikus kép, amely az alsó, középső és felső világot kapcsolja össze. Az írás ezt a motívumot önismereti térképként értelmezi.",
+    editorialNote: "Ez az írás a Világfa-motívum személyes, integrál szemléletű szimbolikus értelmezését mutatja be. A szókapcsolatok és a Wilber-modellhez rendelt párhuzamok saját gondolati társítások, nem történeti vagy nyelvészeti állítások.",
     content: [
-      "A Világfa, vagyis népmeséink Égig Érő Fája mitológiai kép és az emberi tudat fejlődéséről szóló szimbolikus térkép. Ken Wilber modelljében ez a preperszonális (ösztönös), perszonális (egyéni) és transzperszonális (szellemi) szintek egymásra épülésével állítható párhuzamba.",
-      "Az Alsó Világ (gyökerek): az ösztönök, a testi leföldelődés, a tudattalan rétegei. A magyar nyelvben ezt az ŐS gyökcsalád (ős, őr, rög, al) hordozza. Itt nyugszik a vitalitás forrása.",
-      "A Középső Világ (törzs): a mindennapi emberi kapcsolatok, a társadalom, az éber jelenlét és a cselekvés világa. A SZER (szeretet, rend, szertartás) és a SZÓ világa.",
-      "A Felső Világ (korona): a tiszta szellemi megvilágosodás, a fény és a transzcendens tapasztalás tere. A TEN és IS-TEN gyökcsalád közege, ahol az aranyalmák érnek.",
+      "A népmesék Égig érő fája olyan képi motívum, amely az alsó, középső és felső világot kapcsolhatja össze. Ebben az írásban személyes, szimbolikus térképként tekintek rá, nem egyetlen, minden hagyományra érvényes világmagyarázatként.",
+      "Az Alsó Világ (gyökerek) számomra a testi tapasztalat, az alapok és az otthonosság képeit idézi. Az ŐS szóalakhoz társított kifejezések ebben az értelmezésben asszociációk, nem etimológiai rokonság megállapításai.",
+      "A Középső Világ (törzs) a mindennapi kapcsolatok, a közös élet és a cselekvés tere. A SZER és a SZÓ ebben a gondolati keretben a kapcsolódás és a megfogalmazás képeiként jelennek meg.",
+      "A Felső Világ (korona) a tágabb összefüggések, a jelentéskeresés és a szellemi kérdések felé nyit. A TEN és az IS-TEN alakok itt jelképes társítások, nem nyelvészeti állítások.",
       "A belső munka a fa teljes tengelyének átjárhatóságát keresi: stabil alapot a testben, tiszta kapcsolódást a kapcsolatainkban és nyitottságot a szellemi dimenzióra."
     ],
     tags: ["Világfa", "Kozmológia", "Integrál Tengely", "Archetípus"]
@@ -30,15 +31,16 @@ export const knowledgeArticles = [
     id: "tejut",
     slug: "tejut-hadak-utja",
     category: "Kozmológia és Mítosz",
-    title: "A Tejút és a Hadak Útja a Lélek Fejlődésében",
-    subtitle: "A csillagos égbolt mint beavatási ösvény",
+    title: "A Tejút és a Hadak útja mint szimbolikus kép",
+    subtitle: "A csillagos égbolt és a néphagyomány képei",
     readTime: "5 perc olvasás",
     icon: "star",
-    summary: "A Tejút a pásztor- és lovas népek hagyományában az égi folyó, a lelkek országútja és a belső átlényegülés szakrális iránya.",
+    summary: "A Tejút és a Hadak útja képe a csillagos égbolt szemlélésén túl történeteket, emlékeket és személyes jelentéseket is felidézhet.",
+    editorialNote: "A cikk a Tejút-motívum szimbolikus olvasatát kínálja. A néphitbeli és néprajzi állítások dokumentált tényként való közléséhez konkrét gyűjtési vagy szakirodalmi forrás megadása szükséges.",
     content: [
-      "A csillagos ég látványa a néphagyományban a „Hadak Útja” és az égi Tündérösvény képét idézte fel. A néphit szerint a földi születés és az eltávozás ezen a fénylő hídon keresztül történik.",
-      "A Tejút az elcsendesedés és a szemlélődés képeként is olvasható. A hétköznapi rohanás lelassulása után ez a kép segíthet új nézőpontból ránézni arra, merre tartunk.",
-      "A Csodaszarvas legendájában Hunor és Magor az égi szarvast követi. A történet az új haza és a tágasabb látókör képével kapcsolódik a Tejút-motívumhoz."
+      "A Tejút magyar elnevezései között a „Hadak útja” is ismert. Az égbolt látványa különböző történetek és képzetek kiindulópontja lehet; a hozzá kapcsolódó hagyományokat érdemes mindig konkrét tájegységhez és forráshoz kötni.",
+      "Szimbolikus olvasatban a Tejút az úton levés, az átmenet és a tájékozódás képe is lehet. Ez az értelmezés a saját reflexióm, nem néprajzi tényállítás.",
+      "A Csodaszarvas történetét ebben az összefüggésben az útra kelés és a keresés szimbolikus képeként olvasom. A Tejút-motívummal való összekapcsolás itt értelmezési lehetőség."
     ],
     tags: ["Tejút", "Csodaszarvas", "Hadak Útja", "Transzperszonális"]
   },
@@ -47,16 +49,17 @@ export const knowledgeArticles = [
     slug: "tarot-es-a-hos-utja",
     category: "Egyetemes Archetípusok",
     title: "A Tarot Nagy Arkánumai és a Belső Hős Útja",
-    subtitle: "Az emberi lélek 22 fejlődési állomása a Bolondtól a Világig",
+    subtitle: "Szimbolikus párhuzamok a 22 lap és a hős útja között",
     readTime: "7 perc olvasás",
     icon: "tarot",
-    summary: "A Tarot 22 Nagy Arkánuma szimbolikus képeken keresztül jeleníti meg a belső fejlődés útját, párhuzamban a népmesék próbatételeivel.",
+    summary: "A Tarot Nagy Arkánumai egy lehetséges értelmezésben párbeszédbe állíthatók a népmesék próbatételeivel és a hős útjának motívumaival.",
+    editorialNote: "A Nagy Arkánumok és a hős útja közötti párhuzam az írás saját szimbolikus olvasata. Nem tekinthető egységes pszichológiai modellnek vagy bizonyított, minden lapra érvényes fejlődési sornak.",
     content: [
-      "Carl Gustav Jung és az integrál pszichológia felismerése, hogy a Tarot Nagy Arkánumai az emberi lélek archetípusos fejlődési stációit kódolják. Joseph Campbell 'hős útja' és Ken Wilber tudatszintjei pontos párhuzamot mutatnak ezekkel az állomásokkal.",
-      "A Bolond (0) a tiszta ártatlanság és a nyitott szívvel való elindulás szimbóluma, pontosan olyan, mint a legkisebb királyfi, aki útra kel egyetlen hamuban sült pogácsával.",
-      "A Mágus és a Főpapnő: a cselekvő férfierő és a mély intuitív befogadás egyensúlyának megtalálása.",
-      "A Próbák (Remete, Akasztott, Halál): az elkerülhetetlen krízisek és lemondások, ahol az ego kénytelen átadni a vezetést a mélyebb Önvalónak. Ez a sárkánnyal való küzdelem a sötét rengetegben.",
-      "A Csillag, a Nap és a Világ (XXI): a belső integráció, az árnyékrészek elfogadása és a kiteljesedett, autonóm személyiség megszületése.",
+      "Ebben az írásban a Tarot Nagy Arkánumait szimbolikus képsorként olvasom, és párhuzamokat keresek közöttük, a népmesék próbatételei és a hős útjának motívumai között. Ez a párhuzam az én értelmezési keretem; nem állítom, hogy a lapok egyetlen, általánosan elfogadott pszichológiai fejlődési sort kódolnának.",
+      "A Bolond (0) ebben az olvasatban az indulás, a kíváncsiság és a nyitottság képét idézi. A legkisebb királyfi útra kelése ehhez kínálhat népmesei párhuzamot.",
+      "A Mágus és a Főpapnő képei a cselekvés, a figyelem, a kezdeményezés és a befogadás különböző hangsúlyait vethetik fel.",
+      "A Remete, az Akasztott és a Halál lapjai a visszavonulás, a nézőpontváltás és az átalakulás képeiként is értelmezhetők. A sárkánnyal való küzdelem itt egy lehetséges mesei párhuzam.",
+      "A Csillag, a Nap és a Világ a remény, a tisztánlátás és a lezáruló ciklus képeit idézheti fel. Hogy ezek miként kapcsolódnak egy személyes életúthoz, azt mindenki másként értelmezheti.",
       "A tanácsadói munkámban az archetípusokra gondolatébresztő szimbólumként tekintünk, amelyek segíthetnek más nézőpontból ránézni egy élethelyzetre vagy döntésre."
     ],
     tags: ["Tarot", "Hős Útja", "Nagy Arkánum", "Individuáció"]
@@ -69,7 +72,8 @@ export const knowledgeArticles = [
     subtitle: "Egy szimbolikus térkép a nyelv és a tapasztalat kapcsolatáról",
     readTime: "7 perc olvasás",
     icon: "sprout",
-    summary: "A kiemelt gyökök egymásra épülő sora az eredettől és az érzékeléstől a kapcsolódáson és megértésen át a tágabb összefüggésekig vezet.",
+    summary: "A saját szimbolikus rendszer a magyar szóalakokhoz társított jelentésképeken keresztül kínál önreflexiós kérdéseket.",
+    editorialNote: "A vezérgyökök itt egy saját, szimbolikus értelmezési rendszer részei. A felsorolt szókapcsolatok nem történeti nyelvészeti etimológiák, és nem a magyar nyelv tudományosan igazolt gyökrendszerét írják le.",
     content: [
       "A vezérgyökök egy sajátos gondolati térkép alapjai. Rövid magyar szóalakokból indulnak ki, és olyan jelentésköröket rendeznek egymás mellé, mint az eredet, az érzékelés, a kapcsolódás, a kimondás vagy az önismeret. A hozzájuk társított szavak így egy-egy témát idéznek fel. A „gyök” ebben a rendszerben jelképes kiindulópontot jelent.",
       "A térkép úgy alakult ki, hogy az integrál szemlélet fejlődési íve magyar népi képekkel és szókapcsolatokkal került párbeszédbe. A hét kiemelt állomás az ŐS, a BŐ, az ÍZ / IS, a SZER, a SZÓ, a LÁT és a TEN. Ez a sorrend az alapélményektől a cselekvőerőn és az emberi kapcsolatokon át a megértés és a tágabb szellemi összefüggések felé halad. A hozzájuk kapcsolódó további alakok ezt az ívet árnyalják.",
@@ -79,7 +83,7 @@ export const knowledgeArticles = [
       "A TEN a tágabb szellemi összefüggések felé fordul. A FÉNY, az ÁG, az ÉG, az ÁLD és a SZENT ebben a gondolati körben a transzcendens távlat képei. Az IS–TEN kapcsolat a rendszerben az emberi tapasztalat és e tágabb távlat összekapcsolását fejezi ki. Az ŰR, a CSEND és a REJT az elcsendesedéshez, a szünethez és az elmélyülő figyelemhez ad további képeket. Az EGY, a MIND és a TEL pedig az összkép és a teljesség felé vezeti vissza a gondolatot.",
       "A térképet önreflexióra lehet használni. Egy helyzeten végighaladva megkérdezheted magadtól, mi ad most biztonságot és talajt, mi mozog benned, mi indít cselekvésre, hogyan vagy jelen a kapcsolataidban, és milyen szavakkal tudod megnevezni a tapasztalatodat. Ezután ránézhetsz arra is, mit értesz meg belőle, és milyen tágabb összefüggésben látod az egészet. A test jelzései, az érzések, a beszéd és a gondolkodás így egyazon önismereti folyamat különböző bejáratai lehetnek.",
       "A gyökök gyakorlati használata nem igényel előzetes nyelvészeti tudást. Kiindulhatsz egy szóból, egy történetből vagy egy testi benyomásból, majd megfigyelheted, milyen emlékeket és kérdéseket hív elő benned. A kapcsolódások személyes értelmezési lehetőséget adnak, és segíthetnek más szempontból ránézni egy élethelyzetre.",
-      "A cikkben bemutatott szimbolikus értelmezési keretet a szakdolgozatomban dolgoztam ki. A szókapcsolatok gondolati társítások; számomra a test, a beszéd és a gondolkodás közötti kapcsolatok megfigyeléséhez adnak támpontokat."
+      "A cikkben bemutatott szimbolikus értelmezési keretet a szakdolgozatomban dolgoztam ki. A szókapcsolatok gondolati társítások, amelyek a test, a beszéd és a gondolkodás közötti kapcsolatok személyes megfigyeléséhez adnak támpontokat."
     ],
     tags: ["Nyelv és tapasztalat", "Szimbolikus értelmezés"]
   },
@@ -87,15 +91,16 @@ export const knowledgeArticles = [
     id: "tipustanok",
     slug: "szemelyisegtipusok-enneagram-mbti",
     category: "Típustan és Személyiség",
-    title: "Személyiségtípusok az Integrál Szemléletben (MBTI és Enneagram)",
-    subtitle: "A Wilber-i tudattípusok szerepe a személyre szabott kísérésben",
+    title: "MBTI és Enneagram mint önreflexiós eszközök",
+    subtitle: "Két eltérő személyiségtipológia az integrál szemlélet nézőpontjából",
+    editorialNote: "Az MBTI és az Enneagram különböző eredetű tipológiai rendszerek. Önismereti beszélgetésekben gondolatébresztő támpontként használhatók, de nem diagnosztikai eszközök, nem írják le teljesen az embert, és a típusbesorolás nem tekinthető megváltoztathatatlan személyiségrajznak.",
     readTime: "8 perc olvasás",
     icon: "mind",
-    summary: "Nem vagyunk egyformák: az Enneagram 9 karaktere és az MBTI 16 kognitív típusa megmutatja a belső működésünk egyedi huzalozását és fejlődési irányait.",
+    summary: "Az MBTI és az Enneagram különböző szempontok szerint csoportosít személyiségjellemzőket. Az írás arra keresi a választ, hogyan lehet ezeket óvatos önreflexiós keretként használni.",
     content: [
-      "Ken Wilber integrál modelljében az 5 alapelem egyike a 'Típusok' (Types). Bármely tudatszinten is élünk, a személyiségünk egyedi szűrőkön és preferenciákon keresztül tapasztalja a világot.",
-      "Az Enneagram a lélek motivációs térképe. Három központra épül: Ösztönös (Test/Düh: 8, 9, 1), Érzelmi (Szív/Szégyen: 2, 3, 4) és Mentális (Fej/Félelem: 5, 6, 7). Segít felismerni az alapvető belső félelmeinket és azokat a védekező mechanizmusokat, amelyekkel tudattalanul próbáljuk védeni magunkat.",
-      "Az MBTI (Myers-Briggs Típusindikátor) Carl Jung funkciótanára épül: hogyan gyűjtünk információt (Érzékelés vs. Intuíció) és hogyan hozunk döntéseket (Gondolkodás vs. Érzés), valamint honnan nyerünk energiát (Extraverzió vs. Introverzió).",
+      "Az integrál szemlélet egyik tájékozódási szempontja a típusok kérdése: milyen viszonylag tartós preferenciák és visszatérő sajátosságok jelennek meg az emberek működésében. Ez nem jelenti azt, hogy egyetlen tipológia teljes képet adhatna valakiről.",
+      "Az Enneagram kilenc típust és három központot különböztet meg a saját elméleti keretén belül. Ezt a rendszert érdemes kérdésfeltevésre használni: milyen motivációkat, félelmeket vagy visszatérő reakciókat ismersz fel magadban, és mi az, ami nem illik rád?",
+      "Az MBTI Carl Jung tipológiai elképzeléseiből merít. A kérdőív négy preferenciapárt használ a személyes preferenciák leírására. Az eredményt nem érdemes végleges besorolásként kezelni: a helyzet, az életszakasz és az önismeret is árnyalhatja, hogyan írjuk le magunkat.",
       "Az integrál tanácsadásban a típustanok önreflexiós támpontként segíthetnek felismerni a saját működésedet és erősségeidet."
     ],
     tags: ["Enneagram", "MBTI", "Típustan", "Wilber Types"]
@@ -105,14 +110,15 @@ export const knowledgeArticles = [
     slug: "sarkany-es-taltos-paripa",
     category: "Népmesei Mélylélektan",
     title: "A Sárkány és a Táltos Paripa Szimbolikája",
-    subtitle: "Az árnyék energiájának megszelídítése a mesék tükrében",
+    subtitle: "Egy lehetséges szimbolikus olvasat a mesék képeivel",
     readTime: "5 perc olvasás",
     icon: "shield",
-    summary: "A sárkányfejek lecsapása és a rühös csikó parázzsal etetése a mélylélektani árnyékmunka és a tiszta tudatosság ősi receptje.",
+    summary: "A sárkány és a táltos paripa egy lehetséges szimbolikus olvasatban a nehéz érzésekhez, a belső erőforrásokhoz és a változáshoz kapcsolódó képekké válhatnak.",
+    editorialNote: "A sárkány és a táltos paripa itt egy lehetséges, személyes szimbolikus olvasat részei. Nem egységes népmesei magyarázatot vagy klinikai módszert mutat be az írás.",
     content: [
-      "A népmese mély szimbolikus igazságokat hordoz. A hős útján a sárkány a tudattalanba szorult düh, félelem és életerő képeként is olvasható.",
-      "Ha a hős karddal csak vagdossa a fejeket anélkül, hogy megértené a természetüket, a fejek visszanőnek. A valódi győzelem az, amikor a hős beveszi a várat, megszabadítja az elrabolt királylányt (az Anima, a lélek tiszta érzéseit), és magáévá teszi a sárkány kincseit.",
-      "A Táltos Paripa a felébredő tudatosság képe. A mesében a hős egy sovány, elhanyagolt csikóra talál rá a trágyadomb tetején. Parázzsal (tudatossággal, belső tűzzel) kell etetni, hogy felragyogjon aranyszőre és szárnyai nőjenek. Ez az önismereti munka igazi jutalma: a látszólag gyenge, elhanyagolt részeinkből válik a legfőbb belső támaszunk."
+      "Egy lehetséges szimbolikus olvasatban a sárkány olyan nehéz vagy félelmet keltő belső tapasztalatokat idézhet fel, amelyekkel a hősnek szembe kell néznie. Ez az értelmezés nem zárja ki, hogy a mese más olvasatokra is lehetőséget ad.",
+      "A történetben a próbatétel, a szembenézés és a megszerzett kincs többféleképpen értelmezhető. Az egyik lehetőség, hogy a hős útját egy nehéz helyzet megértésének és átalakításának képeként olvassuk.",
+      "A táltos paripa ebben az olvasatban a gondoskodással és figyelemmel kibontakozó belső erőforrás képe lehet. A mese képei arra hívhatnak, hogy megvizsgáljuk, mit hanyagolunk el magunkban, és mi segíthet újra kapcsolatba kerülni az erőnkkel."
     ],
     tags: ["Sárkány", "Táltos", "Népmese", "Árnyékmunka"]
   }

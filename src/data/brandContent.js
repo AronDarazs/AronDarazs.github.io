@@ -1,12 +1,12 @@
 export const heroContent = {
-  eyebrow: 'Élményalapú önismereti és közösségi műhely',
+  eyebrow: 'INTEGRÁL SZEMLÉLETŰ ÖNISMERETI KÍSÉRÉS',
   title: 'Teljesebb kép önmagadról.',
   subtitle:
-    'Egyéni önismereti beszélgetések döntésekhez, visszatérő kapcsolati nehézségekhez és élethelyzeti váltásokhoz.',
+    'Egyéni önismereti beszélgetések, ha döntés előtt állsz, visszatérő kapcsolati helyzetek foglalkoztatnak, vagy szeretnéd jobban érteni a saját működésedet.',
   body:
-    'Figyelmesen meghallgatom, mi foglalkoztat. Együtt megnézzük, mi történik benned, hogyan hat rád a környezeted, és milyen irány illik a saját helyzetedhez.',
-  primaryCta: { label: 'Egyéni kísérés', route: 'egyeni-utitars' },
-  secondaryCta: { label: 'Közös programok', route: 'programok' },
+    'Figyelmes, személyes beszélgetésekben együtt vizsgáljuk meg, mi történik benned és körülötted. A gondolataid, érzéseid, testi tapasztalataid, kapcsolataid és élethelyzeted felől is megközelítjük azt, ami most foglalkoztat. Nem kész válaszokat vagy recepteket keresünk: abban kísérlek, hogy tisztábban lásd a helyzetedet, és megtaláld a számodra megfelelő következő lépést.',
+  primaryCta: { label: 'Első beszélgetés egyeztetése', route: 'egyeni-utitars' },
+  secondaryCta: { label: 'Hogyan dolgozom?', route: 'szemlelet' },
   image: null,
   imageSlot: 'hero',
   imageCaption: '',
@@ -35,16 +35,16 @@ export const helpTopics = [
 
 export const introStory = {
   eyebrow: 'Röviden rólam',
-  title: 'Rendszerek, távolság és visszatérés',
+  title: 'Rendszerek, kultúra és emberi tapasztalat',
   lead:
-    'Integrál tanácsadóként abban kísérlek, hogy jobban értsd a saját működésedet és az élethelyzeteid összefüggéseit. A rendszerszemléletű szoftverfejlesztés, a Dániában töltött évek és az Integrál Akadémia mind alakítják a figyelmemet.',
+    'Integrál tanácsadóként abban kísérlek, hogy több nézőpontból is megérthesd azt, ami most foglalkoztat. A rendszerszemléletű gondolkodás, a külföldön töltött évek, a magyar kultúrához és közösségekhez való közeledésem, valamint az Integrál Akadémián szerzett tanulmányaim egyaránt formálták a szemléletemet.',
   paragraphs: [
-    'Dániában tanultam rendszerszemléletű szoftverfejlesztést: onnan hozom a tiszta struktúra és az összefüggések iránti figyelmet. A külföldi évek biztonságos, jó időszak voltak, mégis ott vált világossá számomra, mennyire számít a kulturális távolság és a visszatérés tapasztalata.',
-    'Hazatérésem után hangszert tanultam, és közösségi kulturális programokra jártam. Ezek az alkalmak közelebb vittek a közös élményhez és ahhoz, ahogyan a kultúra formálja az otthonosság érzését. Ezt a figyelmet viszem az egyéni beszélgetésekbe és a közös programokba.'
+    'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Ez az időszak megerősítette bennem az összefüggések és a különböző nézőpontok iránti érdeklődést. A külföldön töltött évek a kulturális távolság és a hazatérés kérdéseit is közelebb hozták hozzám.',
+    'Hazatérésem után fokozatosan közelebb kerültem a magyar kultúrához, a közösségi élményekhez, a zenéhez és a tánchoz. Ezek a tapasztalatok tovább gazdagították azt, ahogyan az emberi kapcsolatokra, az otthonosságra és az önismeretre tekintek.'
   ],
   highlights: [
-    { label: 'Háttér', value: 'Szoftverfejlesztés és rendszerszemlélet (Dánia)' },
-    { label: 'Tapasztalat', value: 'Hangszeres és közösségi kulturális programok' },
+    { label: 'Háttér', value: 'Rendszerszemléletű szoftverfejlesztési tanulmányok Dániában' },
+    { label: 'Érdeklődés', value: 'Magyar kultúra, közösség, zene és mozgás' },
     { label: 'Képzés', value: 'Integrál Akadémia, integrál tanácsadó és körvezető' }
   ],
   ctaLabel: 'A teljes történetem',
@@ -57,11 +57,11 @@ export const entryPaths = [
     eyebrow: 'Személyes tér',
     title: 'Egyéni útitárs',
     desc:
-      'Ha egy döntés, visszatérő konfliktus vagy személyes váltás foglalkoztat, együtt nézünk rá arra, mi történik benned és körülötted. A beszélgetések segíthetnek megérteni a saját mintáidat és megtalálni, milyen irány illik hozzád.',
+      'Ha egy döntés, visszatérő kapcsolati helyzet vagy élethelyzeti változás foglalkoztat, személyes beszélgetésekben együtt tisztázzuk, mi történik, mi fontos neked, és milyen irányban szeretnél továbbindulni.',
     meta: 'Személyesen Budapesten vagy online · 50 perc',
     points: [
       'Az első beszélgetésen közösen tisztázzuk, mi foglalkoztat, és hogyan lenne érdemes továbbhaladni',
-      'Konkrét élethelyzetre fókuszáló 1–3 alkalom vagy hosszabb folyamat',
+      'Egy konkrét kérdésre fókuszáló 1–3 alkalom vagy hosszabb folyamat',
       'Tiszta kommunikáció, egyéni ritmus és világos keretek'
     ],
     ctaLabel: 'Megnézem az Egyéni útitárs oldalt',

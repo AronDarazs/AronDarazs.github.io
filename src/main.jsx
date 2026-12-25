@@ -16,9 +16,9 @@ const app = (
   </React.StrictMode>
 );
 
-const isPrerenderedHome = !window.location.hash || window.location.hash === '#/' || window.location.hash === '#/home';
+const hasPrerenderedMarkup = rootElement.hasChildNodes();
 
-if (rootElement.hasChildNodes() && isPrerenderedHome) {
+if (hasPrerenderedMarkup) {
   hydrateRoot(rootElement, app);
 } else {
   createRoot(rootElement).render(app);

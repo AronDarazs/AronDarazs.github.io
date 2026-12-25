@@ -38,13 +38,13 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 >
                   {heroContent.primaryCta.label}
                 </button>
-                {/* <button
+                <button
                   type="button"
                   className="btn btn-secondary"
                   onClick={() => go(heroContent.secondaryCta.route)}
                 >
                   {heroContent.secondaryCta.label}
-                </button> */}
+                </button>
               </div>
 
               <div className="tk-hero-tagline">
@@ -378,8 +378,8 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow" style={{ color: '#9BD0BC' }}>Kapcsolat és első találkozás</span>
               <h2>Írj pár sort, és megnézzük együtt, mi lehet a következő lépés.</h2>
               <p>
-                Egy rövid bemutatkozó levél után 1–2 munkanapon belül
-                válaszolok, és átláthatóan egyeztetjük a kereteket.
+                Írj pár sort arról, mi foglalkoztat. Általában 1–2 munkanapon belül
+                válaszolok, és egyeztetjük a következő lépést.
               </p>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>

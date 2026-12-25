@@ -5,7 +5,7 @@ export const podcastData = {
   subtitle:
     'Beszélgetések arról, hogyan érthetjük meg jobban a saját reakcióinkat, kapcsolatainkat, döntéseinket és a hazatérés tapasztalatát.',
   description:
-    'Az első epizódok előkészületben vannak',
+    'A Szóköz jelenleg előkészületben van. A tervezett témák és rovatok már körvonalazódnak; megjelenő epizódok egyelőre nincsenek.',
   themes: [
     'Önismeret és mindennapi nézőpontváltás',
     'Kultúra, hagyomány és kortárs élet',
@@ -28,9 +28,9 @@ export const podcastData = {
     },
     {
       number: '02',
-      status: 'Előkészületben',
+      status: 'Tervezett téma',
       title: 'Mit ad a szünet a rálátásnak?',
-      desc: 'Tervezett jegyzet arról, hogyan segít a lelassulás és a figyelem abban, hogy másképp lássuk a helyzeteinket.'
+      desc: 'Rövid írás vagy beszélgetés terve arról, milyen szerepe lehet a lelassulásnak és a figyelemnek a hétköznapi helyzetek átgondolásában.'
     },
     {
       number: '03',
@@ -111,7 +111,7 @@ export const digitalLabProjects = [
     tag: 'Személyes eszköz',
     desc:
       'Egyszerű, reklámmentes digitális naplóötlet, amely a négy nézőpont (belső élmény, testi állapot, kapcsolatok, környezet) mentén segít rögzíteni és visszanézni a mindennapi tapasztalatokat.',
-    note: 'Nem készül orvosi vagy terápiás alkalmazásnak; jelenleg koncepció- és igényfelmérési szakaszban van.'
+    note: 'Jelenleg koncepció- és igényfelmérési szakaszban van; még nem használható digitális eszköz.'
   },
   {
     id: 'szobokor-tudastar',
@@ -120,7 +120,7 @@ export const digitalLabProjects = [
     tag: 'Nyelv és kultúra',
     desc:
       'Interaktív szótár- és térképterv, amely a magyar szavak történeti és mindennapi jelentésrétegeit mutatná be.',
-    note: 'Első lépésként a weboldal Tudástár és Szóköz-rovataiban teszteljük a tartalmi szerkezetet.'
+    note: 'Korai koncepció. A tartalmi szerkezetet elsőként a weboldal Tudástárában és a tervezett Szóköz-rovatban lehet kipróbálni.'
   },
   {
     id: 'hatarhid-eszkoz',

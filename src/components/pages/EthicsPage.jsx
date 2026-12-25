@@ -14,8 +14,8 @@ export function EthicsPage({ onNavigate }) {
           <span className="eyebrow">Szakmai hitelesség és biztonság</span>
           <h1>Etika, kompetenciahatárok és adatvédelem</h1>
           <p className="section-lead">
-            A bizalom alapja, hogy világosan látható: mi tartozik az önismereti kísérés és a
-            közösségi facilitáció körébe, és hol kezdődik a klinikai vagy orvosi ellátás.
+            Az együttműködés alapja a kölcsönös figyelem, a világos keretek és annak közös átgondolása,
+            hogy miben tudok kísérést nyújtani.
           </p>
         </div>
       </section>

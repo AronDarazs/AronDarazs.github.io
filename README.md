@@ -1,88 +1,60 @@
-# Darázs Áron – Személyes Weboldal (React + Vite + pnpm)
-> **Integrál Szemlélet és Magyar Népi Hagyományok**  
-> *„Ősi gyökerek. Integrál tudat. Élő hagyomány.”*
+# TELJESKÉP – Darázs Áron weboldala
 
-Ez a projekt **Darázs Áron** személyes bemutatkozó és önismereti facilitációs React webalkalmazása, amely Ken Wilber integrálszemléletének (AQAL rendszer) és a magyar népi hagyományoknak (népmesék, bodywork, népdalok, ősök tisztelete) szerves szintézisére épül a szerző diplomamunkája (*„Magyar népi hagyományok integrál rendszerben”*, Integrál Akadémia) alapján.
+Személyes bemutatkozó oldal az integrál szemléletű önismereti kísérésről, a közösségi programokról, a szemléleti háttérről és a kapcsolódó írásokról.
 
----
+A weboldal jelenlegi fő szolgáltatása az **Egyéni útitárs**: személyes önismereti beszélgetések Budapesten és online. A közösségi programformátumok és a Szóköz podcast jelenleg előkészületben vannak; meghirdetett időpont vagy megjelent epizód csak a tényleges indulás után kerül az oldalra.
 
-## 🛠️ Technológiai Stack és Minták
+## Technológia
 
-- **React 18**: Deklaratív, moduláris komponens-architektúra.
-- **Vite 5**: Villámgyors fejlesztői szerver (HMR) és optimalizált rollup produkciós build.
-- **pnpm**: Hatékony, gyors és lemezterület-kímélő csomagkezelő.
-- **Custom React Hooks és Context**:
-  - `ThemeContext` és `useTheme`: Sötét (*Mélység*) és világos (*Fény*) téma kezelése `localStorage` perzisztenciával.
-  - Szolgáltatás-kiválasztó és állapot-szinkronizáló logika a szekciók és a kapcsolati űrlap között.
-- **Adat-vezérelt felépítés (`src/data/`)**:
-  - `journeyData.js`: Személyes fejlődéstörténet (Dánia -> Táncház -> Integrál Akadémia)
-  - `pillarsData.js`: Az 5 terápiás pillér mélylélektani és gyakorlati anyagai
-  - `quadrantsData.js`: Ken Wilber 4 kvadránsa és a magyar néphagyományok
-  - `quizData.js`: 3 lépéses Önismereti Iránytű kvíz és döntési algoritmus
-  - `servicesData.js`: Egyéni és csoportos önismereti szolgáltatások
-- **CSS3 Design System (`src/styles/index.css`)**:
-  - Organikus-modern színpaletta, glassmorphism, responsive `clamp()` tipográfia, finom animációk.
+- React 18
+- Vite 5
+- pnpm
+- Vanilla CSS, saját reszponzív design rendszer
+- Hash-alapú kliensoldali navigáció
 
----
+## Felépítés
 
-## 📂 Mappaszerkezet
+- src/components/pages/: az egyes oldalnézetek
+- src/components/layout/: navigáció és lábléc
+- src/components/sections/: újrahasználható oldalszekciók és korábbi komponensek
+- src/data/: a weboldal szövegei és tartalmi adatai
+- src/config/brand.js: központi márka- és kapcsolati konfiguráció
+- src/styles/index.css: globális stílusok és komponensosztályok
+- scripts/prerender.mjs: a kezdőlap és a Tudástár-cikkek statikus előrenderelése
 
-```
-Projects/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── layout/
-│   │   │   ├── Navbar.jsx
-│   │   │   └── Footer.jsx
-│   │   └── sections/
-│   │       ├── Hero.jsx
-│   │       ├── Journey.jsx
-│   │       ├── Pillars.jsx
-│   │       ├── Quadrants.jsx
-│   │       ├── Compass.jsx
-│   │       ├── Services.jsx
-│   │       └── Contact.jsx
-│   ├── context/
-│   │   └── ThemeContext.jsx
-│   ├── data/
-│   │   ├── journeyData.js
-│   │   ├── pillarsData.js
-│   │   ├── quadrantsData.js
-│   │   ├── quizData.js
-│   │   └── servicesData.js
-│   ├── styles/
-│   │   └── index.css
-│   ├── App.jsx
-│   └── main.jsx
-├── index.html
-├── package.json
-├── pnpm-lock.yaml
-├── pnpm-workspace.yaml
-├── vite.config.js
-└── README.md
-```
+A fontosabb tartalmi fájlok:
+- brandContent.js: kezdőlap, belépési utak és négy nézőpont
+- programsData.js: Egyéni útitárs és a közösségi programformátumok
+- journeyData.js: személyes bemutatkozás és szakmai út
+- aboutData.js, quadrantsData.js: integrál szemlélet és módszertani tartalmak
+- knowledgeData.js: Tudástár-cikkek és kategóriák
+- ethicsData.js: szakmai keretek, résztvevői biztonság és adatvédelem
+- mediaData.js: podcast- és digitális műhelytervek, közösségi csatornák
 
----
-
-## 🚀 Fejlesztés és Futtatás
+## Fejlesztés
 
 ```bash
-# Függőségek telepítése
 pnpm install
-
-# Helyi fejlesztői szerver indítása (Hot Module Replacement)
 pnpm dev
+```
 
-# Produkciós build készítése
+## Build és előnézet
+
+```bash
 pnpm build
-
-# Elkészült build előnézete
 pnpm preview
 ```
 
----
+A GitHub Actions munkafolyamat a main branchre történő push után készíti el és telepíti a GitHub Pages buildet. A külön feature branch önmagában nem változtatja meg az éles weboldalt.
 
-## 📄 Licenc
+## Tudástár-hivatkozások
+
+A cikkek közvetlenül megosztható, saját statikus útvonalat kapnak:
+
+`/tudastar/<cikk-slug>/`
+
+A build minden cikkhez külön HTML-fájlt készít, egyedi címmel, leírással és canonical URL-lel. A cikk továbbra is a meglévő modalos olvasóban jelenik meg.
+
+## Licenc
 
 © 2026 Darázs Áron. Minden jog fenntartva.
