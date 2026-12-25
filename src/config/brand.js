@@ -12,9 +12,9 @@ export const brandConfig = {
   tagline: 'A tapasztalatból rálátás lesz.',
   altTagline: 'Élményekből új nézőpontok. Egyénileg és közösen.',
   founderName: 'Darázs Áron',
-  founderRole: 'Integrál tanácsadó és körvezető · szoftverfejlesztő',
+  founderRole: 'Integrál tanácsadó és körvezető',
   location: 'Budapest (személyesen) és online',
-  phone: '', // Telefonszám: a megadásod után jelenik meg a Kapcsolat oldalon
+  phone: '+36 20 621 1515', // Telefonszám: a megadásod után jelenik meg a Kapcsolat oldalon
   // Megjegyzés: véglegesítés előtt ellenőrizd a valós kapcsolati e-mail-címet
   email: 'darazs.aron@integralhagyomany.hu',
   podcastWorkingTitle: 'Szóköz',

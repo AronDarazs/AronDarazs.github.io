@@ -151,12 +151,9 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                 </div>
 
                 <div className="contact-meta-row">
-                  <span className="contact-meta-icon" aria-hidden="true">
-                    <InstagramIcon width={18} height={18} />
-                  </span>
                   <div>
                     <strong>Közösségi profilok</strong>
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', marginTop: '0.35rem' }}>
+                    <div style={{ display: 'flex', flexDirection: 'column', marginTop: '0.35rem' }}>
                       {activeSocialChannels.map((channel) => {
                         const Icon = socialIcons[channel.id];
                         return (
@@ -170,7 +167,6 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                           >
                             <Icon width={18} height={18} />
                             <span>{channel.name}</span>
-                            <span>{channel.handle}</span>
                           </a>
                         );
                       })}

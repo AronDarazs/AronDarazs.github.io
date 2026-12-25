@@ -84,7 +84,7 @@ export function Footer({ onNavigate }) {
 
         <div className="footer-bottom">
           <span>
-            © {brandConfig.copyrightYear} {brandConfig.name} · {brandConfig.founderName}
+            © {brandConfig.copyrightYear} {brandConfig.name} · {brandConfig.founderName} {brandConfig.founderRole}
           </span>
           <button
             type="button"
