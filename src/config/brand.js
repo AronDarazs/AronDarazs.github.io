@@ -37,18 +37,8 @@ export const serviceNames = {
 export const navItems = [
   { id: 'home', label: 'Kezdőlap', hash: '#/' },
   { id: 'egyeni-utitars', label: 'Egyéni útitárs', hash: '#/egyeni-utitars' },
-  {
-    id: 'programok',
-    label: 'Programok',
-    hash: '#/programok',
-    children: [
-      { id: 'programok', label: 'Népkör', filter: 'nepkor', hash: '#/programok?tipus=nepkor' },
-      { id: 'programok', label: 'Tematikus esték', filter: 'estek', hash: '#/programok?tipus=estek' },
-      { id: 'programok', label: 'Élményműhelyek', filter: 'elmenymuhelyek', hash: '#/programok?tipus=elmenymuhelyek' },
-      { id: 'programok', label: 'Elvonulások', filter: 'elvonulasok', hash: '#/programok?tipus=elvonulasok' }
-    ]
-  },
-  { id: 'uton-otthon', label: 'Úton–otthon', hash: '#/uton-otthon' },
+  // { id: 'programok', label: 'Programok', hash: '#/programok' },
+  // { id: 'uton-otthon', label: 'Úton–otthon', hash: '#/uton-otthon' },
 
   { id: 'podcast', label: brandConfig.podcastWorkingTitle, hash: '#/podcast' },
   { id: 'tudastar', label: 'Tudástár', hash: '#/tudastar' },

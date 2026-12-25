@@ -45,7 +45,7 @@ export const socialChannels = [
   {
     id: 'instagram',
     name: 'Instagram',
-    handle: '',
+    handle: '@arondarazs.integral',
     url: 'https://www.instagram.com/arondarazs.integral',
     available: true,
     desc: 'Rövid videók és jegyzetek az önismeretről és a hétköznapi tapasztalatokról.'
@@ -53,7 +53,7 @@ export const socialChannels = [
   {
     id: 'tiktok',
     name: 'TikTok',
-    handle: '',
+    handle: '@arondarazs.integral',
     url: 'https://www.tiktok.com/@arondarazs.integral',
     available: true,
     desc: 'Rövid videók és jegyzetek az önismeretről és a hétköznapi tapasztalatokról.'
@@ -94,8 +94,8 @@ export const shortVideoPillars = [
     desc: 'Rövid bevágások, tájak, gondolatok az Úton–otthon útjairól.'
   },
   {
-    title: 'Közösségi alkalmak és programok',
-    desc: 'Betekintés a Népkör, Tematikus esték és Élményműhelyek készülésébe és hangulatába.'
+    title: 'Közösség és kapcsolódás',
+    desc: 'Történetek arról, hogyan segíthetnek a közös élmények és mások nézőpontjai jobban érteni a saját helyzetünket.'
   },
   {
     title: 'Szakmai reflexiók',

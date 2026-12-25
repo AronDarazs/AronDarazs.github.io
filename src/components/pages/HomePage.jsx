@@ -7,8 +7,6 @@ import {
   helpTopics,
   fourPerspectives
 } from '../../data/brandContent';
-import { programFormats, upcomingPrograms } from '../../data/programsData';
-import { utonOtthonData } from '../../data/travelData';
 import { podcastData } from '../../data/mediaData';
 import { EditorialFrame } from '../common/EditorialFrame';
 
@@ -40,13 +38,13 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 >
                   {heroContent.primaryCta.label}
                 </button>
-                <button
+                {/* <button
                   type="button"
                   className="btn btn-secondary"
                   onClick={() => go(heroContent.secondaryCta.route)}
                 >
                   {heroContent.secondaryCta.label}
-                </button>
+                </button> */}
               </div>
 
               <div className="tk-hero-tagline">
@@ -162,24 +160,26 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 <div className="entry-card-body">
                   <span className="eyebrow">{path.eyebrow}</span>
                   <h3>{path.title}</h3>
-                  <p className="entry-card-meta">{path.meta}</p>
+                  {path.meta && <p className="entry-card-meta">{path.meta}</p>}
                   <p style={{ marginBottom: '1.15rem' }}>{path.desc}</p>
-                  <ul className="clean-list">
-                    {path.points.map((pt, idx) => (
-                      <li key={idx}>
-                        <span className="list-dot" aria-hidden="true" />
-                        <span>{pt}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  {path.points.length > 0 && (
+                    <ul className="clean-list">
+                      {path.points.map((pt, idx) => (
+                        <li key={idx}>
+                          <span className="list-dot" aria-hidden="true" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   <div className="entry-card-footer">
-                    <button
-                      type="button"
-                      className={path.id === 'egyeni' ? 'btn btn-primary' : 'btn btn-secondary'}
-                      onClick={() => go(path.route)}
-                    >
-                      {path.ctaLabel} →
-                    </button>
+                    {path.id === 'egyeni' ? (
+                      <button type="button" className="btn btn-primary" onClick={() => go(path.route)}>
+                        {path.ctaLabel} →
+                      </button>
+                    ) : (
+                      <span className="status-pill" aria-label="A közösségi alkalmak hamarosan indulnak">Hamarosan</span>
+                    )}
                   </div>
                 </div>
               </article>
@@ -188,7 +188,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* 4. PROGRAMAJÁNLÓ */}
+      {/* Ideiglenesen rejtve: programajánló.
       <section className="section section-surface" id="programajanlo">
         <div className="container">
           <div className="section-head">
@@ -248,7 +248,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* 5. SZEMLÉLET */}
       <section className="section" id="szemlelet-alap">
@@ -282,7 +282,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* 6. ÚTON–OTTHON */}
+      {/* Ideiglenesen rejtve: Úton–otthon főoldali blokk.
       <section className="section section-alt" id="uton-otthon-blokk">
         <div className="container">
           <div className="feature-split">
@@ -313,7 +313,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* 8. PODCAST ÉS TARTALMAK */}
       <section className="section section-surface" id="tartalmak">
@@ -356,15 +356,15 @@ export function HomePage({ onNavigate, onSelectTopic }) {
 
             <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
               <span className="status-pill status-pill-teal" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                Kísérleti irányok
+                Hamarosan
               </span>
               <h3>Digitális műhely</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Készülő ötletek ahhoz, hogyan lehet a mindennapi önreflexiót és saját tapasztalataink követését egyszerűbbé tenni.
+                Digitális segédanyagok, feladatok és gyakorlatok készülnek az otthoni gyakorláshoz, többféle formátumban.
               </p>
-              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
+              {/* <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
                 Projektek megtekintése →
-              </button>
+              </button> */}
             </article>
           </div>
         </div>

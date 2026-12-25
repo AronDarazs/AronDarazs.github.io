@@ -74,17 +74,13 @@ export const entryPaths = [
   },
   {
     id: 'kozos',
-    eyebrow: 'Együtt töltött idő',
+    eyebrow: 'Közösségben',
     title: 'Közös élmények',
     desc:
-      'Népkör, tematikus esték és gyakorlati Élményműhelyek: olyan alkalmak, ahol a beszélgetés mellett a történetek, a zene, a mozgás és a közös figyelem teremtenek új nézőpontokat.',
-    meta: 'Népkör · Tematikus esték · Élményműhelyek · Elvonulások',
-    points: [
-      'Figyelmes közeg, ahol mások történetei segíthetnek új szemmel nézni a saját helyzetedre',
-      'Tematikus esték zenével, történetekkel és hétköznapi kérdésekről szóló beszélgetéssel',
-      'Élményműhelyek, ahol mozgással és közös gyakorlatokkal is közelebb kerülhetsz egy témához'
-    ],
-    ctaLabel: 'Programok és formátumok',
+      'Közösségben mások történetei és nézőpontjai segíthetnek rálátni a saját helyzetedre. A közös figyelem megtartó közeget adhat, és új szempontokat hozhat az önismereti munkába.',
+    meta: '',
+    points: [],
+    ctaLabel: 'Hamarosan',
     route: 'programok',
     image: null,
     imageSlot: 'kozos',

@@ -27,19 +27,19 @@ export function Footer({ onNavigate }) {
             </a>
             <p className="footer-tagline">„{brandConfig.tagline}”</p>
             <p className="footer-desc">
-              {brandConfig.subtitle}. Egyéni kísérés, közösségi élmények, kulturális találkozások és
-              nyitott gondolkodás. Alapítója {brandConfig.founderName}.
+              {brandConfig.subtitle}. Egyéni kíséréssel, közösségi élményekkel, kulturális találkozásokkal
+              és nyitott gondolkodással foglalkozom.
             </p>
           </div>
 
           <div>
-            <h4 className="footer-col-title">Kísérés és programok</h4>
+            <h4 className="footer-col-title">Kísérés</h4>
             <ul className="footer-links">
               <li><a href="#/egyeni-utitars" className="footer-link" onClick={(e) => go(e, 'egyeni-utitars')}>Egyéni útitárs</a></li>
-              <li><a href="#/programok?tipus=nepkor" className="footer-link" onClick={(e) => go(e, 'programok', { tipus: 'nepkor' })}>Népkör</a></li>
+              {/* <li><a href="#/programok?tipus=nepkor" className="footer-link" onClick={(e) => go(e, 'programok', { tipus: 'nepkor' })}>Népkör</a></li>
               <li><a href="#/programok?tipus=estek" className="footer-link" onClick={(e) => go(e, 'programok', { tipus: 'estek' })}>Tematikus esték</a></li>
               <li><a href="#/programok?tipus=elmenymuhelyek" className="footer-link" onClick={(e) => go(e, 'programok', { tipus: 'elmenymuhelyek' })}>Élményműhelyek</a></li>
-              <li><a href="#/uton-otthon" className="footer-link" onClick={(e) => go(e, 'uton-otthon')}>Úton–otthon</a></li>
+              <li><a href="#/uton-otthon" className="footer-link" onClick={(e) => go(e, 'uton-otthon')}>Úton–otthon</a></li> */}
             </ul>
           </div>
 
@@ -49,7 +49,7 @@ export function Footer({ onNavigate }) {
               <li><a href="#/szemlelet" className="footer-link" onClick={(e) => go(e, 'szemlelet')}>Szemlélet és AQAL</a></li>
               <li><a href="#/tudastar" className="footer-link" onClick={(e) => go(e, 'tudastar')}>Tudástár</a></li>
               <li><a href="#/podcast" className="footer-link" onClick={(e) => go(e, 'podcast')}>{brandConfig.podcastWorkingTitle} podcast</a></li>
-              <li><a href="#/digitalis-muhely" className="footer-link" onClick={(e) => go(e, 'digitalis-muhely')}>Digitális műhely</a></li>
+              <li><span className="footer-link">Digitális műhely</span> <span className="status-pill">Hamarosan</span></li>
               <li><a href="#/rolam" className="footer-link" onClick={(e) => go(e, 'rolam')}>Rólam</a></li>
             </ul>
           </div>
@@ -69,10 +69,10 @@ export function Footer({ onNavigate }) {
                       href={channel.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`${channel.name}, ${channel.handle}`}
+                      aria-label={`${channel.name} megnyitása új lapon`}
                     >
                       <Icon width={18} height={18} />
-                      <span>{channel.name} {channel.handle}</span>
+                      <span>{channel.name}</span>
                     </a>
                   </li>
                 );

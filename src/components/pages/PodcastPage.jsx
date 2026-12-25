@@ -129,13 +129,9 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
                     className="text-link"
                     style={{ marginTop: 'auto', width: 'fit-content' }}
                   >
-                    {ch.handle} ↗
+                    Megnyitás ↗
                   </a>
-                ) : (
-                  <span style={{ fontSize: '0.84rem', color: 'var(--color-ink-soft)', marginTop: 'auto' }}>
-                    {ch.handle}
-                  </span>
-                )}
+                ) : null}
               </div>
             ))}
           </div>

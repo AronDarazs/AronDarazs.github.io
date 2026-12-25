@@ -13,7 +13,7 @@ export const journeyData = [
   {
     step: "02",
     badge: "A Táncház és a Zene",
-    title: "A moldvai táncház, a furulya és a közösségi rítus",
+    title: "Zene, mozgás és a közösségi rítus",
     paragraphs: [
       "Hazaköltözésem után meghívtak egy moldvai táncházba, ahol egy teljesen új világ tárult fel előttem. Annyira magával ragadott az élmény, hogy népi hangszereken kezdtem tanulni: az Óbudai Népzenei Iskolába négy évig jártam, ahol erdélyi furulyán és moldvai kavalon tanultam, mellette somogyi hosszúfurulyán, dorombon játszottam, és egy közösségi rituálé keretében elkészítettem a saját sámándobomat is.",
       "Részt vettem a Kurultáj és az Everness fesztiválokon, valamint az Egyszólam népzenei táborban. Itt értettem meg, hogy a zene, a tánc, a nyelv, a mese, a rítus és a megtartó közösség egymást éltető rétegek, amelyek együtt formálják a belső világunkat."

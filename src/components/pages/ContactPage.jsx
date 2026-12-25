@@ -3,14 +3,8 @@ import { brandConfig } from '../../config/brand';
 
 const topicOptions = [
   'Egyéni útitárs',
-  'Népkör (előzetes érdeklődés)',
-  'Tematikus esték (előzetes érdeklődés)',
-  'Élményműhelyek (előzetes érdeklődés)',
-  'Elvonulások (előzetes érdeklődés)',
-
-  'Úton–otthon / facilitált önismereti utazás',
+  'Közösségi alkalmak / előzetes érdeklődés',
   'Podcast / vendég- vagy témaajánló',
-  'Digitális műhely / visszajelzés vagy együttműködés',
   'Egyéb kérdés'
 ];
 
@@ -81,7 +75,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
           <span className="eyebrow">Kapcsolat és első találkozás</span>
           <h1>Írj pár sort</h1>
           <p className="section-lead">
-            Akár az egyéni kísérés, akár egy közösségi program vagy egy készülő digitális ötlet kapcsán keresel, írj bátran. Amint lehet, válaszolok.
+            Egyéni kísérés vagy közösségi alkalom kapcsán is írhatsz. Amint lehet, válaszolok.
           </p>
         </div>
       </section>

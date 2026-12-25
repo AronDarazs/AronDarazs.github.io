@@ -226,7 +226,7 @@ export function Navbar({ currentRoute, onNavigate }) {
                   Szemlélet és AQAL
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a
                   href="#/digitalis-muhely"
                   className={`mobile-nav-link ${currentRoute === 'digitalis-muhely' ? 'active' : ''}`}
@@ -234,7 +234,7 @@ export function Navbar({ currentRoute, onNavigate }) {
                 >
                   Digitális műhely
                 </a>
-              </li>
+              </li> */}
               <li>
                 <a
                   href="#/etika"

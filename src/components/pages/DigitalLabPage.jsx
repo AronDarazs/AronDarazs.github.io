@@ -11,10 +11,10 @@ export function DigitalLabPage({ onNavigate, onSelectTopic }) {
             <span>/</span>
             <span>Digitális műhely</span>
           </div>
-          <span className="eyebrow">Fejlesztési és validációs projektek</span>
+          <span className="eyebrow">Otthoni gyakorlás</span>
           <h1>Digitális műhely</h1>
           <p className="section-lead">
-            Olyan digitális ötleteket mutatok be, amelyek segíthetik a hétköznapi tapasztalatok és visszatérő minták átlátását. A napló és a tudástár még koncepció, most azt vizsgálom, mire lenne valóban hasznos a gyakorlatban.
+            Digitális segédanyagok, feladatok, gyakorlatok és többféle formátum készül az otthoni gyakorláshoz. A tartalmak a saját tapasztalatok átgondolását és az önismereti munka folytatását segítik majd.
           </p>
         </div>
       </section>
