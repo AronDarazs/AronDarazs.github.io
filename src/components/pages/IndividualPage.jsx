@@ -127,16 +127,7 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
 
           <div className="callout-box" style={{ marginTop: '2rem' }}>
             <p>
-              Az Egyéni útitárs önismereti beszélgetés. A közös munka szakmai kereteiről az{' '}
-              <button
-                type="button"
-                className="text-link"
-                style={{ background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0, padding: 0, fontSize: 'inherit' }}
-                onClick={() => onNavigate('etika')}
-              >
-                Etika és keretek oldalon
-              </button>{' '}
-              olvashatsz.
+              Az Egyéni útitárs önismereti tanácsadói kísérés, nem minősül terápiának vagy egészségügyi ellátásnak.
             </p>
           </div>
         </div>

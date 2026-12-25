@@ -235,15 +235,6 @@ export function Navbar({ currentRoute, onNavigate }) {
                   Digitális műhely
                 </a>
               </li> */}
-              <li>
-                <a
-                  href="#/etika"
-                  className={`mobile-nav-link ${currentRoute === 'etika' ? 'active' : ''}`}
-                  onClick={(e) => handleLink(e, 'etika')}
-                >
-                  Etika és keretek
-                </a>
-              </li>
             </ul>
 
             <a

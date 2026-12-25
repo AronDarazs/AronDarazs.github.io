@@ -4,7 +4,6 @@ import { brandConfig } from '../../config/brand';
 const topicOptions = [
   'Egyéni útitárs',
   'Közösségi alkalmak / előzetes érdeklődés',
-  'Podcast / vendég- vagy témaajánló',
   'Egyéb kérdés'
 ];
 
@@ -86,7 +85,6 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
             <div>
               <h2>Elérhetőségek és keretek</h2>
               <p>
-                A statikus GitHub Pages oldal nem tárol űrlapadatokat külső szerveren.
                 Az űrlap kitöltése után a saját levelezőprogramod nyílik meg az előre kitöltött
                 levéllel. Az e-mail-címet egy kattintással is kimásolhatod.
               </p>
@@ -143,15 +141,6 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div className="callout-box callout-terracotta">
-                <h4>Sürgős krízishelyzet esetén</h4>
-                <p>
-                  A Teljeskép nem krízisellátó és nem egészségügyi szolgáltatás. Sürgős lelki
-                  krízis esetén Magyarországon a <strong>116-123</strong> (Lelki Elsősegély Szolgálat)
-                  díjmentesen, éjjel-nappal hívható, életveszély esetén a <strong>112</strong>.
-                </p>
               </div>
             </div>
 
@@ -214,9 +203,6 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                     value={form.message}
                     onChange={handleChange}
                   />
-                  <div className="form-hint">
-                    Kérlek, ne küldj bizalmas egészségügyi vagy diagnosztikai adatokat e-mailben.
-                  </div>
                 </div>
 
                 <div className="form-actions-row">
@@ -251,19 +237,6 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
                   </p>
                 )}
               </form>
-
-              <p style={{ marginTop: '1.25rem', fontSize: '0.82rem', color: 'var(--color-ink-soft)' }}>
-                Elküldés előtt érdemes átfutni az{' '}
-                <button
-                  type="button"
-                  className="text-link"
-                  style={{ background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0, padding: 0, fontSize: '0.82rem' }}
-                  onClick={() => onNavigate('etika')}
-                >
-                  Etika és adatvédelem
-                </button>{' '}
-                oldalt.
-              </p>
             </div>
           </div>
         </div>

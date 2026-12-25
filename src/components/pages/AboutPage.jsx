@@ -41,10 +41,11 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
 
             <div className="feature-split-media" style={{ maxWidth: '380px', marginLeft: 'auto', width: '100%' }}>
               <EditorialFrame
-                slot="portrait"
-                alt="Visszafogott, geometrikus portréhelykitöltő, amíg valódi portré nem kerül az oldalra"
+                src="/images/aron-darazs-portrait.jpg"
+                alt="Darázs Áron portréja, természetes és közvetlen megjelenésben"
                 showHint={false}
                 ratio="4 / 5"
+                className="personal-portrait-frame"
               />
             </div>
           </div>

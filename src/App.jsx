@@ -11,7 +11,6 @@ import { AboutPage } from './components/pages/AboutPage';
 import { ApproachPage } from './components/pages/ApproachPage';
 import { KnowledgePage } from './components/pages/KnowledgePage';
 import { DigitalLabPage } from './components/pages/DigitalLabPage';
-import { EthicsPage } from './components/pages/EthicsPage';
 import { ContactPage } from './components/pages/ContactPage';
 
 const validRoutes = new Set([
@@ -24,7 +23,6 @@ const validRoutes = new Set([
   'szemlelet',
   'tudastar',
   'digitalis-muhely',
-  'etika',
   'kapcsolat'
 ]);
 
@@ -38,7 +36,6 @@ const routeTitles = {
   szemlelet: `Szemlélet és AQAL – ${brandConfig.name}`,
   tudastar: `Tudástár – ${brandConfig.name}`,
   'digitalis-muhely': `Digitális műhely – ${brandConfig.name}`,
-  etika: `Etika, keretek és adatvédelem – ${brandConfig.name}`,
   kapcsolat: `Kapcsolat – ${brandConfig.name}`
 };
 
@@ -155,9 +152,6 @@ export function App() {
         )}
         {currentRoute === 'digitalis-muhely' && (
           <DigitalLabPage onNavigate={navigate} onSelectTopic={handleSelectTopic} />
-        )}
-        {currentRoute === 'etika' && (
-          <EthicsPage onNavigate={navigate} />
         )}
         {currentRoute === 'kapcsolat' && (
           <ContactPage selectedTopic={selectedTopic} onNavigate={navigate} />

@@ -2,12 +2,10 @@ import React from 'react';
 import { brandConfig } from '../../config/brand';
 import {
   heroContent,
-  introStory,
   entryPaths,
   helpTopics,
   fourPerspectives
 } from '../../data/brandContent';
-import { podcastData } from '../../data/mediaData';
 import { EditorialFrame } from '../common/EditorialFrame';
 
 export function HomePage({ onNavigate, onSelectTopic }) {
@@ -56,11 +54,11 @@ export function HomePage({ onNavigate, onSelectTopic }) {
 
             <div>
               <EditorialFrame
-                src={heroContent.image}
-                alt={heroContent.imageAlt}
-                slot={heroContent.imageSlot}
-                caption={heroContent.imageCaption}
+                src="/images/aron-darazs-portrait.jpg"
+                alt="Darázs Áron portréja, természetes és közvetlen megjelenésben"
+                caption="Darázs Áron · integrál tanácsadó és közösségi körvezető"
                 ratio="4 / 5"
+                className="personal-portrait-frame"
               />
             </div>
           </div>
@@ -88,49 +86,6 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             <button type="button" className="text-link" onClick={() => go('egyeni-utitars')}>
               Így zajlik az egyéni kísérés →
             </button>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. RÖVID BEMUTATKOZÁS */}
-      <section className="section section-alt" id="bemutatkozas">
-        <div className="container">
-          <div className="intro-split">
-            <div>
-              <span className="eyebrow">{introStory.eyebrow}</span>
-              <h2>{introStory.title}</h2>
-              <p className="section-lead" style={{ marginBottom: '1.25rem' }}>
-                {introStory.lead}
-              </p>
-              {introStory.paragraphs.map((p, idx) => (
-                <p key={idx}>{p}</p>
-              ))}
-              <div style={{ marginTop: '1.5rem' }}>
-                <button
-                  type="button"
-                  className="text-link"
-                  style={{ background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0 }}
-                  onClick={() => go(introStory.ctaRoute)}
-                >
-                  {introStory.ctaLabel} →
-                </button>
-              </div>
-            </div>
-
-            <aside className="intro-meta-card" aria-label="Háttér röviden">
-              {introStory.highlights.map((item) => (
-                <div className="meta-stat-row" key={item.label}>
-                  <span className="meta-stat-label">{item.label}</span>
-                  <span className="meta-stat-value">{item.value}</span>
-                </div>
-              ))}
-              <div className="meta-stat-row">
-                <span className="meta-stat-label">Szakmai keretek</span>
-                <span className="meta-stat-value">
-                  Önismereti kísérés és közösségi facilitáció
-                </span>
-              </div>
-            </aside>
           </div>
         </div>
       </section>
@@ -315,61 +270,6 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section> */}
 
-      {/* 8. PODCAST ÉS TARTALMAK */}
-      <section className="section section-surface" id="tartalmak">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Podcast és tartalmak</span>
-            <h2 className="section-title">Hangok, történetek és gondolatok</h2>
-            <p className="section-lead">
-              Beszélgetések és írások, amelyek segítenek más nézőpontból ránézni a döntéseidre, kapcsolataidra és hétköznapi tapasztalataidra.
-            </p>
-          </div>
-
-          <div className="grid-3">
-            <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
-              <span className="status-pill" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                <span className="status-dot" aria-hidden="true" />
-                {podcastData.status}
-              </span>
-              <h3>{podcastData.workingTitle} podcast</h3>
-              <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                A beszélgetésekben döntésekről, kapcsolatokról, kultúráról és önismeretről lesz szó.
-              </p>
-              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('podcast')}>
-                Podcast oldal →
-              </button>
-            </article>
-
-            <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
-              <span className="status-pill status-pill-forest" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                Olvasnivaló
-              </span>
-              <h3>Tudástár</h3>
-              <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Közérthető háttéranyagok, amelyek új kérdéseket adhatnak az önismereti munkádhoz.
-              </p>
-              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('tudastar')}>
-                Cikkek olvasása →
-              </button>
-            </article>
-
-            <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
-              <span className="status-pill status-pill-teal" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                Hamarosan
-              </span>
-              <h3>Digitális műhely</h3>
-              <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Digitális segédanyagok, feladatok és gyakorlatok készülnek az otthoni gyakorláshoz, többféle formátumban.
-              </p>
-              {/* <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
-                Projektek megtekintése →
-              </button> */}
-            </article>
-          </div>
-        </div>
-      </section>
-
       {/* 9. KAPCSOLAT ÉS ELSŐ TALÁLKOZÁS */}
       <section className="section" id="kapcsolat-cta">
         <div className="container">
@@ -385,9 +285,6 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
               <button type="button" className="btn btn-primary" onClick={() => go('kapcsolat')}>
                 Kapcsolatfelvétel
-              </button>
-              <button type="button" className="btn btn-secondary" onClick={() => go('etika')}>
-                Etika és keretek
               </button>
             </div>
           </div>

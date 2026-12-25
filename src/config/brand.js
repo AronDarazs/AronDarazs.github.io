@@ -40,7 +40,7 @@ export const navItems = [
   // { id: 'programok', label: 'Programok', hash: '#/programok' },
   // { id: 'uton-otthon', label: 'Úton–otthon', hash: '#/uton-otthon' },
 
-  { id: 'podcast', label: brandConfig.podcastWorkingTitle, hash: '#/podcast' },
+  // { id: 'podcast', label: brandConfig.podcastWorkingTitle, hash: '#/podcast' },
   { id: 'tudastar', label: 'Tudástár', hash: '#/tudastar' },
   { id: 'rolam', label: 'Rólam', hash: '#/rolam' }
 ];
