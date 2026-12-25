@@ -14,6 +14,7 @@ export const brandConfig = {
   founderName: 'Darázs Áron',
   founderRole: 'Integrál tanácsadó és körvezető · szoftverfejlesztő',
   location: 'Budapest (személyesen) és online',
+  phone: '', // Telefonszám: a megadásod után jelenik meg a Kapcsolat oldalon
   // Megjegyzés: véglegesítés előtt ellenőrizd a valós kapcsolati e-mail-címet
   email: 'darazs.aron@integralhagyomany.hu',
   podcastWorkingTitle: 'Szóköz',
