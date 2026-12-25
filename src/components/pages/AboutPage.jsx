@@ -18,16 +18,17 @@ export function AboutPage({ onNavigate, onSelectTopic }) {
               <span className="eyebrow">Rólam</span>
               <h1>{brandConfig.founderName}</h1>
               <p className="section-lead" style={{ marginBottom: '1rem' }}>
-                Darázs Áron vagyok. Mindig sok minden érdekelt egyszerre: a technológia és a mítoszok, az emberek
-                történetei, a zene, a természet és a közösségi élmények. Sokáig külön utakon jártak ezek az érdeklődések,
-                aztán lassan egyre több kapcsolódást találtam közöttük.
+                Mindig is vonzottak a különböző világok: a technológia és a mítoszok, a zene, a történetek, az emberek.
+                Nem gondoltam, hogy ezek egyszer összeérnek, de az évek során egyre több kapcsolatot találtam közöttük.
+                Ma már ez a kíváncsiság a munkámban is jelen van.
               </p>
               <p>
-                Gimnázium után Dániában tanultam rendszerszemléletű szoftverfejlesztést. Később hazaköltöztem, és
-                magával ragadott a táncházak, a népzene és a közös zenélés világa. Az Integrál Akadémián végül olyan
-                szemlélettel találkoztam, amely segített összekapcsolni a rendszerek iránti kíváncsiságomat a személyes
-                tapasztalatokkal. Ma integrál tanácsadóként és közösségi körvezetőként dolgozom.
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
+                Gimnázium után Dániába mentem, ahol rendszerszemléletű szoftverfejlesztést tanultam. Hazatérésem után
+                a táncházak és a népzene nyitottak számomra új világot: hangszereket tanultam, táborokba jártam,
+                és sokat adott a közös zenélés élménye. Később az Integrál Akadémián találtam olyan szemléletre,
+                amelyben ezek a tapasztalatok egymás mellé kerülhettek. Ma integrál tanácsadóként és közösségi
+                körvezetőként dolgozom.
+              </p><div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.5rem' }}>
                 <button type="button" className="btn btn-primary" onClick={() => onSelectTopic('Egyéni útitárs')}>
                   Kapcsolatfelvétel
                 </button>
