@@ -4,11 +4,11 @@ import { ThemeProvider } from './context/ThemeContext';
 import { PreferencesProvider } from './context/PreferencesContext';
 import App from './App';
 
-export function render(initialHash = '#/') {
+export function render() {
   return renderToString(
     <ThemeProvider>
       <PreferencesProvider>
-        <App initialHash={initialHash} />
+        <App />
       </PreferencesProvider>
     </ThemeProvider>
   );
