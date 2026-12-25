@@ -6,7 +6,7 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
   const s = individualService;
 
   return (
-    <div className="tk-page">
+    <div className="tk-page tk-individual-page">
       <section className="page-hero">
         <div className="container">
           <div className="breadcrumb">
@@ -125,26 +125,18 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
             </div>
           </div>
 
-          <div className="callout-box callout-terracotta" style={{ marginTop: '2rem' }}>
-            <h4>Mire nem való az Egyéni útitárs?</h4>
-            <ul className="clean-list" style={{ marginTop: '0.75rem' }}>
-              {s.notFor.map((item, i) => (
-                <li key={i}>
-                  <span className="list-dot list-dot-terracotta" aria-hidden="true" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <p style={{ marginTop: '1rem', fontSize: '0.88rem' }}>
-              Részletes kompetenciahatárok és adatvédelmi tájékoztató:{' '}
+          <div className="callout-box" style={{ marginTop: '2rem' }}>
+            <p>
+              Az Egyéni útitárs önismereti beszélgetés. A közös munka szakmai kereteiről az{' '}
               <button
                 type="button"
                 className="text-link"
-                style={{ background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0, padding: 0, fontSize: '0.88rem' }}
+                style={{ background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0, padding: 0, fontSize: 'inherit' }}
                 onClick={() => onNavigate('etika')}
               >
-                Etika és keretek oldal →
-              </button>
+                Etika és keretek oldalon
+              </button>{' '}
+              olvashatsz.
             </p>
           </div>
         </div>

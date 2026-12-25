@@ -3,7 +3,7 @@ export const podcastData = {
   isWorkingTitle: true,
   status: 'Hamarosan indul',
   subtitle:
-    'Beszélgetések és hangzó jegyzetek az önismeret, a kultúra, az emberi tapasztalat, az utazás, az identitás, a közösség és a nyelv határán.',
+    'Beszélgetések arról, hogyan érthetjük meg jobban a saját reakcióinkat, kapcsolatainkat, döntéseinket és a hazatérés tapasztalatát.',
   description:
     'Az első epizódok előkészületben vannak',
   themes: [

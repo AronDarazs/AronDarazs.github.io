@@ -8,8 +8,8 @@ export const quadrantsData = {
     accentColor: "#C69643",
     aspects: [
       {
-        label: "Mesék szimbolikája:",
-        text: "A belső út próbatételei, a sárkányok (mint elakadások és árnyék) és a táltos paripa (mint felébredt tudatosság)."
+        label: "Történetek és szereplők:",
+        text: "A hős, a segítő, az útra kelő vándor vagy a sárkány olyan emberi tapasztalatokat idézhet fel, mint a bátorság, az elakadás, a kitartás és az önmagunkra találás."
       },
       {
         label: "Érzelmi tudatosság:",

@@ -22,9 +22,7 @@ export function ApproachPage({ onNavigate, onSelectTopic }) {
           <span className="eyebrow">Hogyan dolgozom?</span>
           <h1>Szemlélet és AQAL</h1>
           <p className="section-lead">
-            A főoldalon a tapasztalat és az emberi találkozás áll elöl. Itt mélyebben is
-            bepillanthatsz a mögöttes gondolati keretrendszerbe: Ken Wilber integrál modelljébe,
-            a Tiszta Kommunikáció és a körvezetés elveibe.
+            Az integrál szemlélet segít, hogy egy elakadást több oldalról érts meg: figyelünk arra, amit gondolsz és érzel, a tested jelzéseire, a kapcsolataidra és az élethelyzetedre. Így könnyebb lehet észrevenni, hol érdemes elkezdeni a közös munkát.
           </p>
         </div>
       </section>

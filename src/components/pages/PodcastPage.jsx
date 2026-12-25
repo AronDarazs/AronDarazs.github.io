@@ -3,7 +3,7 @@ import { podcastData, socialChannels, shortVideoPillars } from '../../data/media
 
 export function PodcastPage({ onNavigate, onSelectTopic }) {
   return (
-    <div className="tk-page">
+    <div className="tk-page tk-podcast-page">
       <section className="page-hero">
         <div className="container page-hero-narrow">
           <div className="breadcrumb">
@@ -32,8 +32,7 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
               <p>{podcastData.description}</p>
 
               <p className="section-lead">
-                A Szóköz első adásai előkészületben vannak. A beszélgetésekben az önismeret, a nyelv,
-                a kultúra, az utazás és az emberi tapasztalat kerül majd közös látótérbe.
+                A tervezett beszélgetések hétköznapi kérdésekből indulnak: hogyan ismerhetjük fel a visszatérő mintáinkat, hogyan hozunk döntéseket, és miként találjuk meg a helyünket egy változás után.
               </p>
             </div>
 
@@ -55,11 +54,8 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
 
           {/* Planned slots clearly labeled as upcoming */}
           <div className="section-head">
-            <span className="eyebrow">Tervezett adásmenet</span>
-            <h2>Előkészületben lévő epizódok</h2>
-            <p className="section-lead">
-              Ezek a tervezett témák még nem megjelent adások.
-            </p>
+            <span className="eyebrow">Tervezett témák</span>
+            <h2>Beszélgetések, amelyek készülnek</h2>
           </div>
           <div className="grid-3">
             {podcastData.plannedSlots.map((slot) => (
@@ -102,7 +98,7 @@ export function PodcastPage({ onNavigate, onSelectTopic }) {
                 milyen új kérdéseket nyitnak meg a saját tapasztalatainkról.
               </p>
               <p style={{ marginTop: '0.85rem' }}>
-                A szakdolgozatban használt szimbolikus keretről a Tudástárban olvashatsz.
+                A magyar szavak jelentésrétegeiről a Tudástárban olvashatsz.
               </p>
             </div>
           </div>

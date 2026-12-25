@@ -2,7 +2,7 @@ export const utonOtthonData = {
   eyebrow: 'Úton–otthon',
   title: 'Elindulás, távolság és visszatérés.',
   lead:
-    'Belhoni és külhoni helyszínekhez, kulturális találkozásokhoz és emberi történetekhez kapcsolódó tartalmak és programötletek. Az utazás új nézőpontot adhat, ha időt hagyunk a megfigyelésre és a hazatérés utáni átgondolásra.',
+    'Az Úton–otthon önismereti, facilitált utazások gondolati és programkerete. Az út során a helyszínek, a megfigyelés és a vezetett önreflexiós gyakorlatok segítenek ránézni arra, hogyan hat rád az elindulás, az idegenség és a hazatérés. Az egyes utak részleteit meghirdetéskor teszem közzé.',
   heroImage: null,
   heroImageSlot: 'uton',
   heroImageCaption: 'Elindulás, távolság és visszatérés',
@@ -10,26 +10,26 @@ export const utonOtthonData = {
     'Úton–otthon utazási és helyszíni fotó helye',
   principle: {
     eyebrow: 'Mögöttes gondolati keret',
-    title: 'A penduláció ritmusa: az ismerős és az idegen között',
+    title: 'Mit veszünk észre, amikor elindulunk otthonról?',
     desc:
-      'Amikor kimozdulunk a megszokott közegünkből, élesebben látszik az, amit otthon természetesnek vettünk. Amikor pedig visszatérünk, az otthon is másképp szólal meg. A dániai évek és a későbbi hazatérés személyes tapasztalatából is ezt hozom: a mozgás és a megállás váltakozása adja a tágabb rálátást.'
+      'A megszokott közegtől távol gyakran feltűnik, mit vettünk természetesnek otthon. Hazatérve pedig az ismerős helyekre nézünk más szemmel. A dániai évek és a hazatérés nekem is ezt tanították.'
   },
   pillars: [
     {
-      title: 'Belhoni és külhoni helyszínek',
-      desc: 'Lassabb időtöltés konkrét városokban, tájakon és közösségekben, figyelemmel a hely mindennapi életére.'
+      title: 'Facilitált önismereti út',
+      desc: 'Az utazást közös téma, átgondolt keret és vezetett önreflexiós gyakorlatok kísérik. Ezek segítenek észrevenni, milyen kérdések és érzések kerülnek elő benned útközben.'
     },
     {
-      title: 'Kulturális és közösségi találkozások',
-      desc: 'Helyi emberek, történetek, zene, nyelvhasználat és hétköznapi szokások megismerése kölcsönös nyitottsággal.'
+      title: 'Figyelem a helyre',
+      desc: 'Városok, tájak és helyi kultúrák felfedezése ráérősen, nyitott figyelemmel. A környezet részletei új nézőpontot adhatnak a saját történetedhez.'
     },
     {
-      title: 'Nézőpontváltás és reflexió',
-      desc: 'Helyszíni jegyzetek, fotók, hangok és beszélgetések arról, mit mutat meg rólunk egy idegen táj vagy egy régi utca.'
+      title: 'Önreflexió útközben',
+      desc: 'Egyéni jegyzetek, megfigyelési feladatok és közös feldolgozás segítenek kapcsolatot találni az út élményei és a saját élethelyzeted között.'
     },
     {
-      title: 'Visszatérés és integráció',
-      desc: 'Nem elég elutazni: az élmények akkor válnak valódi tapasztalattá, ha meg tudjuk őket fogalmazni és hazahozni a mindennapokba.'
+      title: 'A tapasztalat hazahozása',
+      desc: 'Az út végén idő jut arra, hogy összerendezd, mit ismertél fel magadról, és mi az, amit a hétköznapokban is tovább szeretnél vinni.'
     }
   ],
   noteEntries: [
@@ -49,10 +49,6 @@ export const utonOtthonData = {
       desc: 'Rövid vizuális és szöveges útinaplók arról, hogyan segít a gyaloglás és a lassú megfigyelés lelassítani a gondolkodást.'
     }
   ],
-  disclaimers: [
-    'Az Úton–otthon tartalmak és helyszíni programok nem minősülnek terápiának: egy utazás önmagában nem jelent feldolgozást vagy gyógyulást.',
-    'Ha egy program utazással vagy szállással is összekapcsolódik, annak pontos feltételeit és díjazását közvetlenül a meghirdetéskor ismertetjük. Az itt bemutatott utazási jegyzetek önmagukban nem jelentenek szervezett utazási ajánlatot.'
-  ]
 };
 
 export const hatarhidData = {

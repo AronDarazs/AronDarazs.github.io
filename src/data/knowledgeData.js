@@ -37,7 +37,7 @@ export const knowledgeArticles = [
     summary: "A Tejút a pásztor- és lovas népek hagyományában az égi folyó, a lelkek országútja és a belső átlényegülés szakrális iránya.",
     content: [
       "A csillagos ég látványa a néphagyományban a „Hadak Útja” és az égi Tündérösvény képét idézte fel. A néphit szerint a földi születés és az eltávozás ezen a fénylő hídon keresztül történik.",
-      "A szakdolgozatomban bemutatott integrál értelmezésben a Tejút a tudat éjszakai, elcsendesedő és szemlélődő oldalát jelképezi. A hétköznapi rohanás lecsendesedése után ez a kép segíthet új nézőpontból ránézni arra, merre tartunk.",
+      "A Tejút az elcsendesedés és a szemlélődés képeként is olvasható. A hétköznapi rohanás lelassulása után ez a kép segíthet új nézőpontból ránézni arra, merre tartunk.",
       "A Csodaszarvas legendájában Hunor és Magor az égi szarvast követi. A történet az új haza és a tágasabb látókör képével kapcsolódik a Tejút-motívumhoz."
     ],
     tags: ["Tejút", "Csodaszarvas", "Hadak Útja", "Transzperszonális"]
@@ -65,21 +65,23 @@ export const knowledgeArticles = [
     id: "vezergyokok",
     slug: "a-7-magyar-vezergyok",
     category: "Nyelv és Tudat",
-    title: "Vezérgyökök és szóbokrok a szakdolgozatban",
-    subtitle: "Egy saját szimbolikus értelmezési rendszer",
-    readTime: "6 perc olvasás",
+    title: "Vezérgyökök és jelentésköreik",
+    subtitle: "Egy szimbolikus térkép a nyelv és a tapasztalat kapcsolatáról",
+    readTime: "7 perc olvasás",
     icon: "sprout",
-    summary: "A cikk a szakdolgozat magyar szavakból kiinduló, saját szimbolikus értelmezési rendszerét mutatja be.",
+    summary: "A kiemelt gyökök egymásra épülő sora az eredettől és az érzékeléstől a kapcsolódáson és megértésen át a tágabb összefüggésekig vezet.",
     content: [
-      "A szakdolgozatomban a magyar nyelv egyes rövid alakjaihoz és szócsaládjaihoz társított jelentésmezőket gondolati térképként használom. A kiemelt ív: ŐS → BŐ → ÍZ / IS → SZER → SZÓ → LÁT → TEN. Az IS–TEN kapcsolat is része ennek a szimbolikus rendnek.",
-      "Az ŐS köré rendezett szavak a kezdet, a gyökér, a test, a föld, az alap és az otthonosság képzetét idézik. Ide kapcsolódik a dolgozat értelmezésében a RÖG, FÖLD, MAG és AL szóköre, valamint a gyökerezés és a megérkezés tapasztalata.",
-      "A BŐ jelentésmezejében a bőség és az áramlás kerül előtérbe; a dolgozat a VÉR, ÁR és BŐR alakokat is ehhez a szimbolikus körhöz társítja. Az ÍZ / IS mezőjében az érzékelés, a belső indíttatás, az energia és a cselekvőerő kap helyet, az ER, TŰZ, DÜH és DAC kapcsolódó alakjaival.",
-      "A SZER a dolgozatban az illeszkedés és a szerves rend képe. A SZÍV, REND, HŰ és HIT szóköre a kapcsolódást, a közös rendet és a bizalmat idézi. A SZÓ mezője a kimondás, a történet, a gondolkodás és a mérlegelés felé nyílik; ide tartozó társítás a SZÁM, OK, ÉSZ, ÉR és MÉR.",
-      "A LÁT jelentésmezejében a rálátás és a belátás mellett az épség, az egység, az élet és az önismeret jelenik meg. A dolgozat az ÉP, EGY, ÉL és ÖN alakokat kapcsolja ehhez a gondolati körhöz.",
-      "A RÉV-hez társított ÉRZ, SEJT, SZÉL és LÉL az átmenet, az érzékelés, a ráérzés és a figyelem képeit hozzák be. A TEN körében a FÉNY, ÁG, ÉG, ÁLD és SZENT magasabb szellemi távlatokat jelöl a rendszer szimbolikus értelmezésében. Az ŰR, CSEND és REJT az elcsendesedéshez, míg az EGY, MIND és TEL az egység és teljesség képzetéhez kapcsolódik.",
-      "Ezek a kapcsolatok a szakdolgozatom saját értelmezési keretét írják le; a szavak történeti eredete külön nyelvtörténeti vizsgálat kérdése. Számomra arra adnak lehetőséget, hogy a hétköznapi szavak jelentésrétegein keresztül új kérdéseket tegyek fel a tapasztalatról és a nyelvről."
+      "A vezérgyökök egy sajátos gondolati térkép alapjai. Rövid magyar szóalakokból indulnak ki, és olyan jelentésköröket rendeznek egymás mellé, mint az eredet, az érzékelés, a kapcsolódás, a kimondás vagy az önismeret. A hozzájuk társított szavak így egy-egy témát idéznek fel. A „gyök” ebben a rendszerben jelképes kiindulópontot jelent.",
+      "A térkép úgy alakult ki, hogy az integrál szemlélet fejlődési íve magyar népi képekkel és szókapcsolatokkal került párbeszédbe. A hét kiemelt állomás az ŐS, a BŐ, az ÍZ / IS, a SZER, a SZÓ, a LÁT és a TEN. Ez a sorrend az alapélményektől a cselekvőerőn és az emberi kapcsolatokon át a megértés és a tágabb szellemi összefüggések felé halad. A hozzájuk kapcsolódó további alakok ezt az ívet árnyalják.",
+      "Az ŐS a kezdet, a test és az otthonosság felől indítja a gondolkodást. A RÖG, a FÖLD, a MAG és az AL a talaj, a gyökér és az alap képeit hozzák közel. Ezt követi a BŐ, amely a bőség és az áramlás tapasztalatára irányítja a figyelmet. A VÉR, az ÁR és a BŐR az elevenség, az érzéki tapasztalat és az érzelmi gazdagság felől kapcsolódik ide. Az ÍZ és az IS a megérzés és az energia felé visz tovább; az ER, a TŰZ, a DÜH és a DAC a belső indíttatás, az akarat és a cselekvőerő különböző oldalait idézi.",
+      "A SZER a kapcsolatokban megjelenő illeszkedés és szerves rend képe. A SZÍV, a REND, a HŰ és a HIT a bizalom, a hűség, az egymásra figyelés és a közös kapaszkodók felé nyit. Innen a SZÓ következik: a kimondás és a történet formát ad annak, amit átélünk. A SZÁM, az OK és az ÉSZ a gondolkodás, az ÉR a megértés, a MÉR pedig a mérlegelés oldalát idézi. Így kapcsolódik össze a belső élmény azzal, ahogyan beszélünk róla, és ahogyan értelmezzük.",
+      "A LÁT a rálátás és a belátás állomása. Az ÉP, az EGY, az ÉL és az ÖN az egész, az élet és az önismeret felé tágítja ezt a jelentéskört. A térkép itt a részletek összekapcsolását és a saját működésünk jobb megértését hangsúlyozza. A RÉV az átmenet és az érzékelés képét adja hozzá. Az ÉRZ, a SEJT, a SZÉL és a LÉL a ráérzés, a figyelem és a még nehezen megfogalmazható benyomások megfigyelésére hív.",
+      "A TEN a tágabb szellemi összefüggések felé fordul. A FÉNY, az ÁG, az ÉG, az ÁLD és a SZENT ebben a gondolati körben a transzcendens távlat képei. Az IS–TEN kapcsolat a rendszerben az emberi tapasztalat és e tágabb távlat összekapcsolását fejezi ki. Az ŰR, a CSEND és a REJT az elcsendesedéshez, a szünethez és az elmélyülő figyelemhez ad további képeket. Az EGY, a MIND és a TEL pedig az összkép és a teljesség felé vezeti vissza a gondolatot.",
+      "A térképet önreflexióra lehet használni. Egy helyzeten végighaladva megkérdezheted magadtól, mi ad most biztonságot és talajt, mi mozog benned, mi indít cselekvésre, hogyan vagy jelen a kapcsolataidban, és milyen szavakkal tudod megnevezni a tapasztalatodat. Ezután ránézhetsz arra is, mit értesz meg belőle, és milyen tágabb összefüggésben látod az egészet. A test jelzései, az érzések, a beszéd és a gondolkodás így egyazon önismereti folyamat különböző bejáratai lehetnek.",
+      "A gyökök gyakorlati használata nem igényel előzetes nyelvészeti tudást. Kiindulhatsz egy szóból, egy történetből vagy egy testi benyomásból, majd megfigyelheted, milyen emlékeket és kérdéseket hív elő benned. A kapcsolódások személyes értelmezési lehetőséget adnak, és segíthetnek más szempontból ránézni egy élethelyzetre.",
+      "A cikkben bemutatott szimbolikus értelmezési keretet a szakdolgozatomban dolgoztam ki. A szókapcsolatok gondolati társítások; számomra a test, a beszéd és a gondolkodás közötti kapcsolatok megfigyeléséhez adnak támpontokat."
     ],
-    tags: ["Nyelv és tapasztalat", "Szakdolgozat"]
+    tags: ["Nyelv és tapasztalat", "Szimbolikus értelmezés"]
   },
   {
     id: "tipustanok",

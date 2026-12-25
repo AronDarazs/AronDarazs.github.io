@@ -5,7 +5,7 @@ import { EditorialFrame } from '../common/EditorialFrame';
 
 export function AboutPage({ onNavigate, onSelectTopic }) {
   return (
-    <div className="tk-page">
+    <div className="tk-page tk-about-page">
       <section className="page-hero">
         <div className="container">
           <div className="breadcrumb">

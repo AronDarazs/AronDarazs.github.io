@@ -24,8 +24,7 @@ export function ProgramsPage({ initialFilter = 'mind', onNavigate, onSelectTopic
           <span className="eyebrow">Közös élmények</span>
           <h1>Programok és találkozási formátumok</h1>
           <p className="section-lead">
-            Népkör, Tematikus esték és gyakorlati Élményműhelyek, Elvonulások és külhoni programok.
-            Mindegyik részvételi, emberi léptékű és ideológiamentes találkozásra épül.
+            A közös alkalmakon történetek, zene, mozgás és beszélgetés adhat új nézőpontot ahhoz, ami most foglalkoztat. Válaszd azt a formát, amelyik közel áll hozzád.
           </p>
         </div>
       </section>
@@ -98,10 +97,6 @@ export function ProgramsPage({ initialFilter = 'mind', onNavigate, onSelectTopic
                   <div>
                     <div className="detail-block-label">Keretek</div>
                     <p className="detail-block-text">{prog.frames}</p>
-                  </div>
-                  <div>
-                    <div className="detail-block-label">Mire nem való?</div>
-                    <p className="detail-block-text">{prog.notFor}</p>
                   </div>
                 </div>
 

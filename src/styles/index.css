@@ -385,11 +385,17 @@ body.dark-mode .btn-primary {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  padding: 0 0 2px;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1.5px solid rgba(46, 89, 72, 0.28);
+  border-radius: 0;
+  font-family: var(--font-sans);
   font-weight: 600;
   font-size: 0.94rem;
+  line-height: 1.5;
   color: var(--color-forest);
-  border-bottom: 1.5px solid rgba(46, 89, 72, 0.28);
-  padding-bottom: 2px;
   transition: border-color var(--transition-fast), color var(--transition-fast);
 }
 
@@ -919,6 +925,20 @@ body.dark-mode .status-pill {
   padding: clamp(1.35rem, 2.5vw, 2rem);
 }
 
+.help-topic-card {
+  height: 100%;
+}
+
+.help-topic-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.35rem;
+}
+
+.help-topic-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
 .clean-list {
   list-style: none;
   margin: 0;
@@ -1170,8 +1190,10 @@ body.dark-mode .root-words {
 }
 
 .breadcrumb {
-  display: inline-flex;
+  display: flex;
   align-items: center;
+  width: fit-content;
+  max-width: 100%;
   gap: 0.45rem;
   font-size: 0.84rem;
   color: var(--color-ink-soft);
@@ -2084,6 +2106,145 @@ body.dark-mode .cta-band {
   .btn {
     white-space: normal;
     text-align: center;
+  }
+}
+
+.tk-home #bemutatkozas {
+  background-image: url('/images/decor/tree-outline.svg');
+  background-repeat: no-repeat;
+  background-position: right 1rem bottom 1.25rem;
+  background-size: clamp(5rem, 8vw, 7rem) auto;
+}
+
+.tk-home #programajanlo {
+  background-image: url('/images/decor/forest-outline.svg'), url('/images/decor/forest-outline.svg');
+  background-repeat: no-repeat;
+  background-position: left 1.5rem top 2.5rem, right 1.5rem top 2.5rem;
+  background-size: 6rem auto, 6rem auto;
+}
+
+.tk-page .page-hero {
+  background-image: url('/images/decor/forest-outline.svg'), url('/images/decor/forest-outline.svg');
+  background-repeat: no-repeat;
+  background-position: left max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center,
+    right max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center;
+  background-size: 7rem auto, 7rem auto;
+}
+
+.tk-about-page .page-hero,
+.tk-individual-page .page-hero {
+  background-image: url('/images/decor/forest-outline.svg'), url('/images/decor/tree-outline.svg');
+  background-position: left 1.5rem center, right 1.5rem center;
+  background-size: 6rem auto, 5rem auto;
+}
+
+.tk-knowledge-page .page-hero {
+  background-image: url('/images/decor/book-paper-outline.svg'), url('/images/decor/book-paper-outline.svg');
+  background-position: left max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center,
+    right max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center;
+  background-size: 7rem auto, 7rem auto;
+}
+
+.tk-podcast-page .page-hero {
+  background-image: url('/images/decor/microphone-outline.svg'), url('/images/decor/microphone-outline.svg');
+  background-position: left max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center,
+    right max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) center;
+  background-size: 5rem auto, 5rem auto;
+}
+
+.tk-travel-page .page-hero {
+  background-image: url('/images/decor/airplane-outline.svg'), url('/images/decor/mountain-outline.svg');
+  background-position: left max(1.5rem, calc((100vw - var(--container-max)) / 2 - 8rem)) center,
+    right max(1.5rem, calc((100vw - var(--container-max)) / 2 - 8rem)) center;
+  background-size: 4.5rem auto, 5rem auto;
+}
+
+.tk-travel-page > section:nth-of-type(2) {
+  background-image: url('/images/decor/train-outline.svg'), url('/images/decor/car-outline.svg');
+  background-repeat: no-repeat;
+  background-position: left max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) bottom 2rem,
+    right max(1.5rem, calc((100vw - var(--container-narrow)) / 2 - 8rem)) bottom 2rem;
+  background-size: 6rem auto, 5rem auto;
+}
+
+.tk-knowledge-page .page-hero .eyebrow {
+  display: block;
+  width: fit-content;
+  margin-bottom: 1.15rem;
+  line-height: 1.5;
+}
+
+.tk-knowledge-page .page-hero h1 {
+  margin: 0 0 1.1rem;
+  line-height: 1.18;
+}
+
+.tk-knowledge-page .page-hero .section-lead {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+
+.tk-knowledge-page .article-card h2 {
+  margin-top: 0.15rem;
+  line-height: 1.28;
+}
+
+.tk-home #szemlelet-alap {
+  background-image: url('/images/decor/sun-outline.svg');
+  background-repeat: no-repeat;
+  background-position: right 7% top 2.5rem;
+  background-size: clamp(4.5rem, 7vw, 6.5rem) auto;
+}
+
+.tk-home #tartalmak {
+  background-image: url('/images/decor/bird-outline.svg');
+  background-repeat: no-repeat;
+  background-position: right 6% top 2.75rem;
+  background-size: clamp(7rem, 10vw, 9rem) auto;
+}
+
+body.dark-mode .tk-home #bemutatkozas,
+body.dark-mode .tk-home #programajanlo,
+body.dark-mode .tk-home #szemlelet-alap,
+body.dark-mode .tk-home #tartalmak,
+body.dark-mode .tk-page .page-hero,
+body.dark-mode .tk-travel-page > section:nth-of-type(2) {
+  background-blend-mode: screen;
+}
+
+@media (max-width: 1360px) {
+  .tk-home #programajanlo,
+  .tk-home #bemutatkozas,
+  .tk-about-page .page-hero,
+  .tk-individual-page .page-hero {
+    background-image: none;
+  }
+}
+
+@media (max-width: 1320px) {
+  .tk-travel-page .page-hero,
+  .tk-travel-page > section:nth-of-type(2) {
+    background-image: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .tk-page .page-hero {
+    background-image: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .tk-home #bemutatkozas {
+    background-position: right 0.75rem bottom 0.5rem;
+    background-size: 4.5rem auto;
+  }
+
+  .tk-home #programajanlo,
+  .tk-home #szemlelet-alap,
+  .tk-home #tartalmak {
+    background-position: right 1rem bottom 0.75rem;
+    background-size: 3.75rem auto;
   }
 }
 

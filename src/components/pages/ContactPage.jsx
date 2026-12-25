@@ -7,8 +7,8 @@ const topicOptions = [
   'Tematikus esték (előzetes érdeklődés)',
   'Élményműhelyek (előzetes érdeklődés)',
   'Elvonulások (előzetes érdeklődés)',
-  'Határhíd (külhoni közösségi együttműködés)',
-  'Úton–otthon / helyszíni találkozás',
+
+  'Úton–otthon / facilitált önismereti utazás',
   'Podcast / vendég- vagy témaajánló',
   'Digitális műhely / visszajelzés vagy együttműködés',
   'Egyéb kérdés'
@@ -81,8 +81,7 @@ export function ContactPage({ selectedTopic = 'Egyéni útitárs', onNavigate })
           <span className="eyebrow">Kapcsolat és első találkozás</span>
           <h1>Írj pár sort</h1>
           <p className="section-lead">
-            Akár az Egyéni útitárs, akár egy közösségi program, a Határhíd, egy vendégbeszélgetés
-            vagy a Digitális műhely kapcsán keresel, írj bátran. Amint lehet, válaszolok.
+            Akár az egyéni kísérés, akár egy közösségi program vagy egy készülő digitális ötlet kapcsán keresel, írj bátran. Amint lehet, válaszolok.
           </p>
         </div>
       </section>

@@ -1,12 +1,12 @@
 export const heroContent = {
-  eyebrow: 'TELJESKÉP · Élményalapú önismereti és közösségi műhely',
-  title: 'Élményekből új nézőpontok.',
+  eyebrow: 'Élményalapú önismereti és közösségi műhely',
+  title: 'Teljesebb kép önmagadról.',
   subtitle:
-    'Egyéni kísérés és közös élményműhelyek az önismeret, a személyes tapasztalat és a közösségi élmények metszetében.',
+    'Egyéni önismereti beszélgetések döntésekhez, visszatérő kapcsolati nehézségekhez és élethelyzeti váltásokhoz.',
   body:
-    'Másképp ránézni önmagunkra, a helyzeteinkre és a minket körülvevő világra. Egyéni beszélgetéseken, közös programokon, zenén, mozgáson és utazásokon keresztül.',
-  primaryCta: { label: 'Egyéni útitárs', route: 'egyeni-utitars' },
-  secondaryCta: { label: 'Közelgő programok', route: 'programok' },
+    'Figyelmesen meghallgatom, mi foglalkoztat. Együtt megnézzük, mi történik benned, hogyan hat rád a környezeted, és milyen irány illik a saját helyzetedhez.',
+  primaryCta: { label: 'Egyéni kísérés', route: 'egyeni-utitars' },
+  secondaryCta: { label: 'Közös programok', route: 'programok' },
   image: null,
   imageSlot: 'hero',
   imageCaption: '',
@@ -14,18 +14,37 @@ export const heroContent = {
     'Természetközeli, geometrikus ábra az élményből születő rálátásról'
 };
 
+export const helpTopics = [
+  {
+    title: 'Döntés és változás',
+    desc: 'Munka, lakóhely vagy egy új életszakasz előtt állsz. A beszélgetésben szétválasztjuk, mi sürget, mi fontos neked, és milyen lehetőségeid vannak.'
+  },
+  {
+    title: 'Visszatérő kapcsolati helyzetek',
+    desc: 'Újra megjelennek a félreértések, konfliktusok vagy kimondatlan elvárások. Ránézünk a saját reakcióidra, szükségleteidre és határaidra.'
+  },
+  {
+    title: 'Túl sok minden egyszerre',
+    desc: 'Nehéz rendet tenni a gondolataid, érzéseid és teendőid között. Együtt lassítunk, és megnézzük, mi kér most figyelmet.'
+  },
+  {
+    title: 'Önismeret és személyes minták',
+    desc: 'Szeretnéd jobban érteni, hogyan működsz, mi mozgat egy-egy döntésben, és mely régi szokásaidat vinnéd tovább vagy alakítanád át.'
+  }
+];
+
 export const introStory = {
   eyebrow: 'Röviden rólam',
   title: 'Rendszerek, távolság és visszatérés',
   lead:
-    'Szoftverfejlesztői háttérrel, több év külföldi tapasztalattal és az Integrál Akadémia képzésével keresem azt a közös nyelvet, amelyben a józan gondolkodás és a megélt élmény egyszerre kap helyet.',
+    'Integrál tanácsadóként abban kísérlek, hogy jobban értsd a saját működésedet és az élethelyzeteid összefüggéseit. A rendszerszemléletű szoftverfejlesztés, a Dániában töltött évek és az Integrál Akadémia mind alakítják a figyelmemet.',
   paragraphs: [
     'Dániában tanultam rendszerszemléletű szoftverfejlesztést: onnan hozom a tiszta struktúra és az összefüggések iránti figyelmet. A külföldi évek biztonságos, jó időszak voltak, mégis ott vált világossá számomra, mennyire számít a kulturális távolság és a visszatérés tapasztalata.',
-    'Hazatérés után a táncház, a népzene, a furulya és a közösségi együttlétek mutatták meg, hogyan válhat a személyes önismeret élő, testben is megélt tapasztalattá. Az Integrál Akadémián készült szakdolgozatomban ezt a gondolkodást és a magyar nyelvi-kulturális rétegeket kapcsoltam össze egy gyakorlati keretrendszerré.'
+    'Hazatérésem után hangszert tanultam, és közösségi kulturális programokra jártam. Ezek az alkalmak közelebb vittek a közös élményhez és ahhoz, ahogyan a kultúra formálja az otthonosság érzését. Ezt a figyelmet viszem az egyéni beszélgetésekbe és a közös programokba.'
   ],
   highlights: [
     { label: 'Háttér', value: 'Szoftverfejlesztés és rendszerszemlélet (Dánia)' },
-    { label: 'Tapasztalat', value: 'Népzene, furulya, kaval és közösségi körök' },
+    { label: 'Tapasztalat', value: 'Hangszeres és közösségi kulturális programok' },
     { label: 'Képzés', value: 'Integrál Akadémia, integrál tanácsadó és körvezető' }
   ],
   ctaLabel: 'A teljes történetem',
@@ -38,10 +57,10 @@ export const entryPaths = [
     eyebrow: 'Személyes tér',
     title: 'Egyéni útitárs',
     desc:
-      'Nyugodt, bizalmi keretek között zajló egyéni önismereti kísérés. Amikor egy konkrét helyzetet szeretnél tisztábban látni, vagy rendszeres beszélgetésekben néznél rá a saját mintáidra.',
+      'Ha egy döntés, visszatérő konfliktus vagy személyes váltás foglalkoztat, együtt nézünk rá arra, mi történik benned és körülötted. A beszélgetések segíthetnek megérteni a saját mintáidat és megtalálni, milyen irány illik hozzád.',
     meta: 'Személyesen Budapesten vagy online · 50 perc',
     points: [
-      'Első találkozás összehangolódással, elköteleződési kényszer nélkül',
+      'Az első beszélgetésen közösen tisztázzuk, mi foglalkoztat, és hogyan lenne érdemes továbbhaladni',
       'Konkrét élethelyzetre fókuszáló 1–3 alkalom vagy hosszabb folyamat',
       'Tiszta kommunikáció, egyéni ritmus és világos keretek'
     ],
@@ -61,9 +80,9 @@ export const entryPaths = [
       'Népkör, tematikus esték és gyakorlati Élményműhelyek: olyan alkalmak, ahol a beszélgetés mellett a történetek, a zene, a mozgás és a közös figyelem teremtenek új nézőpontokat.',
     meta: 'Népkör · Tematikus esték · Élményműhelyek · Elvonulások',
     points: [
-      'Egyenrangú, kéretlen tanácsok nélküli közösségi figyelem',
-      'A tematikus estéken történetek, zene, beszélgetés és közös tapasztalás kap helyet.',
-      'Külhoni és utazós formátumok a Határhíd és Úton–otthon keretében'
+      'Figyelmes közeg, ahol mások történetei segíthetnek új szemmel nézni a saját helyzetedre',
+      'Tematikus esték zenével, történetekkel és hétköznapi kérdésekről szóló beszélgetéssel',
+      'Élményműhelyek, ahol mozgással és közös gyakorlatokkal is közelebb kerülhetsz egy témához'
     ],
     ctaLabel: 'Programok és formátumok',
     route: 'programok',
@@ -78,31 +97,31 @@ export const entryPaths = [
 export const fourPerspectives = [
   {
     id: 'belso',
-    tag: '01 · Én / belső',
+    tag: '01 · Belső világ',
     title: 'Belső élmények',
     desc:
-      'Gondolatok, érzések, belső kérdések, képek és történetek. Hogyan élem meg belül ugyanazt a helyzetet, amely kívülről egyértelműnek tűnik?'
+      'Észrevenni, milyen érzések, belső mondatok és régi tapasztalatok alakítják azt, ahogyan most megélsz egy helyzetet.'
   },
   {
     id: 'testi',
-    tag: '02 · Test / egyéni',
+    tag: '02 · Testi tapasztalat',
     title: 'Testi tapasztalat',
     desc:
-      'Légzés, ritmus, mozgás, fáradtság és jelenlét. Mit jelez a test a terhelésről, a nyugalomról vagy arról, amikor valami nincs a helyén?'
+      'Figyelni a légzésre, a fáradtságra és a feszültségre. A test jelzései segíthetnek felismerni, mikor van szükséged pihenésre vagy változtatásra.'
   },
   {
     id: 'kozosseg',
-    tag: '03 · Mi / kapcsolatok',
+    tag: '03 · Kapcsolatok',
     title: 'Közösség és emberi kapcsolatok',
     desc:
-      'Közös történetek, határok, kimondott és kimondatlan elvárások. Hogyan alakulunk egymás figyelmében és visszajelzéseiben?'
+      'Megérteni, hogyan hatnak rád a kapcsolataid, hol nehéz megszólalnod, és milyen elvárásokat lenne jó tisztázni.'
   },
   {
     id: 'kornyezet',
-    tag: '04 · Rendszer / környezet',
-    title: 'Környezet és életrendszerek',
+    tag: '04 · Mindennapi környezet',
+    title: 'Környezet és életritmus',
     desc:
-      'Munkaritmus, lakókörnyezet, évszakok, digitális szokások és kulturális háttér. Milyen keretek támogatnak vagy merítenek ki a mindennapokban?'
+      'Ránézni, hogyan hat rád a munka ritmusa, az otthonod és a napi szokásaid, és min tudsz változtatni a hétköznapjaidban.'
   }
 ];
 

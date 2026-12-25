@@ -6,7 +6,7 @@ export function UtonOtthonPage({ onNavigate, onSelectTopic }) {
   const d = utonOtthonData;
 
   return (
-    <div className="tk-page">
+    <div className="tk-page tk-travel-page">
       <section className="page-hero">
         <div className="container">
           <div className="breadcrumb">
@@ -76,17 +76,6 @@ export function UtonOtthonPage({ onNavigate, onSelectTopic }) {
             ))}
           </div>
 
-          <div className="callout-box callout-terracotta" style={{ marginTop: '2.5rem' }}>
-            <h4>Fontos keretek</h4>
-            <ul className="clean-list" style={{ marginTop: '0.65rem' }}>
-              {d.disclaimers.map((text, idx) => (
-                <li key={idx}>
-                  <span className="list-dot list-dot-terracotta" aria-hidden="true" />
-                  <span>{text}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
       </section>
 
@@ -94,13 +83,13 @@ export function UtonOtthonPage({ onNavigate, onSelectTopic }) {
         <div className="container">
           <div className="cta-band">
             <div>
-              <h2>Kapcsolódó közös utazási vagy helyszíni ötleted van?</h2>
-              <p>Szívesen beszélgetek helyszíni programokról, kulturális találkozásokról vagy tartalmi együttműködésről.</p>
+              <h2>Érdekel egy önismereti utazás?</h2>
+              <p>Írj, ha szívesen csatlakoznál egy facilitált úthoz, vagy van egy hely, amelyet ilyen keretben fedeznél fel.</p>
             </div>
             <button
               type="button"
               className="btn btn-primary"
-              onClick={() => onSelectTopic('Úton–otthon / helyszíni találkozás')}
+              onClick={() => onSelectTopic('Úton–otthon / facilitált önismereti utazás')}
             >
               Írj nekem
             </button>

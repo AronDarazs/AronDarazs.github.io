@@ -24,7 +24,7 @@ export function KnowledgePage({ onNavigate }) {
   }, [activeArticle]);
 
   return (
-    <div className="tk-page">
+    <div className="tk-page tk-knowledge-page">
       <section className="page-hero">
         <div className="container page-hero-narrow">
           <div className="breadcrumb">

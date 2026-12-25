@@ -14,9 +14,7 @@ export function DigitalLabPage({ onNavigate, onSelectTopic }) {
           <span className="eyebrow">Fejlesztési és validációs projektek</span>
           <h1>Digitális műhely</h1>
           <p className="section-lead">
-            Szoftverfejlesztői háttérből hozott, korai szakaszban lévő digitális eszközötletek.
-            Ezek jelenleg fejlesztési ötletek; a megvalósításukról később döntök.
-            kísérleti státuszban mutatjuk be őket.
+            Olyan digitális ötleteket mutatok be, amelyek segíthetik a hétköznapi tapasztalatok és visszatérő minták átlátását. A napló és a tudástár még koncepció, most azt vizsgálom, mire lenne valóban hasznos a gyakorlatban.
           </p>
         </div>
       </section>

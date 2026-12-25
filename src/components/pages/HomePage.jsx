@@ -4,6 +4,7 @@ import {
   heroContent,
   introStory,
   entryPaths,
+  helpTopics,
   fourPerspectives
 } from '../../data/brandContent';
 import { programFormats, upcomingPrograms } from '../../data/programsData';
@@ -64,6 +65,31 @@ export function HomePage({ onNavigate, onSelectTopic }) {
                 ratio="4 / 5"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-alt" id="miben-segithetek">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Miben segíthetek?</span>
+            <h2 className="section-title">Hozd azt, ami most foglalkoztat</h2>
+            <p className="section-lead">
+              Elég, ha van valami, amit szeretnél jobban érteni, vagy amin változtatnál.
+            </p>
+          </div>
+          <div className="grid-4">
+            {helpTopics.map((topic) => (
+              <article className="card-sand help-topic-card" key={topic.title}>
+                <h3>{topic.title}</h3>
+                <p>{topic.desc}</p>
+              </article>
+            ))}
+          </div>
+          <div style={{ marginTop: '1.5rem' }}>
+            <button type="button" className="text-link" onClick={() => go('egyeni-utitars')}>
+              Így zajlik az egyéni kísérés →
+            </button>
           </div>
         </div>
       </section>
@@ -169,8 +195,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             <span className="eyebrow">Programajánló</span>
             <h2 className="section-title">Közelgő alkalmak és formátumok</h2>
             <p className="section-lead">
-              Nem hirdetünk fiktív dátumokat vagy kitalált eseményeket. Amint egy új alkalom
-              időpontja véglegesedik, itt jelenik meg jelentkezési lehetőséggel.
+              A meghirdetett alkalmak időpontját, helyszínét és részvételi feltételeit itt találod, amint véglegesítettük őket.
             </p>
           </div>
 
@@ -225,12 +250,12 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section>
 
-      {/* 5. SZEMLÉLET ÉS TELJESKÉP */}
+      {/* 5. SZEMLÉLET */}
       <section className="section" id="szemlelet-alap">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Szemlélet és teljeskép</span>
-            <h2 className="section-title">Egy helyzet mindig több nézőpontból látható</h2>
+            <span className="eyebrow">Tágabb rálátás</span>
+            <h2 className="section-title">Mi segít megérteni, mi zajlik benned?</h2>
             <p className="section-lead">
               Az integrál szemlélet a gondolatok mellett a test, a kapcsolatok és a környezet tapasztalatát is figyelembe veszi.
             </p>
@@ -297,8 +322,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
             <span className="eyebrow">Podcast és tartalmak</span>
             <h2 className="section-title">Hangok, történetek és gondolatok</h2>
             <p className="section-lead">
-              Készülő podcast, rövid videós reflexiók és szerkesztett írások az önismeret,
-              a kultúra, a nyelv és az emberi tapasztalat határterületeiről.
+              Beszélgetések és írások, amelyek segítenek más nézőpontból ránézni a döntéseidre, kapcsolataidra és hétköznapi tapasztalataidra.
             </p>
           </div>
 
@@ -310,7 +334,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               </span>
               <h3>{podcastData.workingTitle} podcast</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Beszélgetések és jegyzetek. A „{podcastData.workingTitle}” az első epizódok előkészületben vannak.
+                A beszélgetésekben döntésekről, kapcsolatokról, kultúráról és önismeretről lesz szó.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('podcast')}>
                 Podcast oldal →
@@ -323,8 +347,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               </span>
               <h3>Tudástár</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Magazinszerű írások a magyar nyelvről, mesékről, archetípusokról és
-                személyiségtípusokról (MBTI, Enneagram).
+                Közérthető háttéranyagok, amelyek új kérdéseket adhatnak az önismereti munkádhoz.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('tudastar')}>
                 Cikkek olvasása →
@@ -337,8 +360,7 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               </span>
               <h3>Digitális műhely</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Fejlesztési és validációs szakaszban lévő digitális eszközötletek: önreflexiós napló,
-                tudástár és külhoni közösségi tér.
+                Készülő ötletek ahhoz, hogyan lehet a mindennapi önreflexiót és saját tapasztalataink követését egyszerűbbé tenni.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
                 Projektek megtekintése →
