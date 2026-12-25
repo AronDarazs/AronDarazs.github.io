@@ -1,12 +1,12 @@
 export const heroContent = {
-  eyebrow: 'INTEGRÁL SZEMLÉLETŰ ÖNISMERETI KÍSÉRÉS',
+  eyebrow: 'TÖBB NÉZŐPONT, SZEMÉLYES FIGYELEM',
   title: 'Teljesebb kép önmagadról.',
   subtitle:
-    'Egyéni önismereti beszélgetések, ha döntés előtt állsz, visszatérő kapcsolati helyzetek foglalkoztatnak, vagy szeretnéd jobban érteni a saját működésedet.',
+    'A világ ritkán fér bele egyetlen nézőpontba. Ami bennünk zajlik, amit a testünk jelez, ahogyan egymáshoz kapcsolódunk és amilyen közegben élünk – mind része a történetnek.',
   body:
-    'Figyelmes, személyes beszélgetésekben együtt vizsgáljuk meg, mi történik benned és körülötted. A gondolataid, érzéseid, testi tapasztalataid, kapcsolataid és élethelyzeted felől is megközelítjük azt, ami most foglalkoztat. Nem kész válaszokat vagy recepteket keresünk: abban kísérlek, hogy tisztábban lásd a helyzetedet, és megtaláld a számodra megfelelő következő lépést.',
-  primaryCta: { label: 'Első beszélgetés egyeztetése', route: 'egyeni-utitars' },
-  secondaryCta: { label: 'Hogyan dolgozom?', route: 'szemlelet' },
+    'A Teljeskép azt a kíváncsiságot jelenti számomra, hogy mi történik, ha nem választjuk szét ezeket a tapasztalatokat. Szeretek együtt gondolkodni, kérdezni, történeteket és élményeket meghallgatni – és hagyni, hogy a kép fokozatosan álljon össze.',
+  primaryCta: { label: 'Egyéni útitárs', route: 'egyeni-utitars' },
+  secondaryCta: { label: 'A szemléletről', route: 'szemlelet' },
   image: null,
   imageSlot: 'hero',
   imageCaption: '',
@@ -35,17 +35,17 @@ export const helpTopics = [
 
 export const introStory = {
   eyebrow: 'Röviden rólam',
-  title: 'Rendszerek, kultúra és emberi tapasztalat',
+  title: 'Egy kanyargós út, sokféle érdeklődés',
   lead:
-    'Integrál tanácsadóként abban kísérlek, hogy több nézőpontból is megérthesd azt, ami most foglalkoztat. A rendszerszemléletű gondolkodás, a külföldön töltött évek, a magyar kultúrához és közösségekhez való közeledésem, valamint az Integrál Akadémián szerzett tanulmányaim egyaránt formálták a szemléletemet.',
+    'A technológia világa, a mítoszok és a népzene elsőre távolinak tűnhetnek egymástól. Az én történetemben mégis szépen lassan összekapcsolódtak.',
   paragraphs: [
-    'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Ez az időszak megerősítette bennem az összefüggések és a különböző nézőpontok iránti érdeklődést. A külföldön töltött évek a kulturális távolság és a hazatérés kérdéseit is közelebb hozták hozzám.',
-    'Hazatérésem után fokozatosan közelebb kerültem a magyar kultúrához, a közösségi élményekhez, a zenéhez és a tánchoz. Ezek a tapasztalatok tovább gazdagították azt, ahogyan az emberi kapcsolatokra, az otthonosságra és az önismeretre tekintek.'
+    'Dániában rendszerszemléletű szoftverfejlesztést tanultam. Szabadidőmben mítoszokkal, filozófiával és pszichológiával foglalkoztam; sokat kérdezgettem magamtól, hogyan működünk, és mi minden formál bennünket.',
+    'Hazatérésem után a táncházak, a népzene és a közösségi alkalmak kerültek közel hozzám. Később az Integrál Akadémián találtam olyan szemléletre, amelyben ezek a különböző tapasztalatok párbeszédbe kerülhettek.'
   ],
   highlights: [
-    { label: 'Háttér', value: 'Rendszerszemléletű szoftverfejlesztési tanulmányok Dániában' },
-    { label: 'Érdeklődés', value: 'Magyar kultúra, közösség, zene és mozgás' },
-    { label: 'Képzés', value: 'Integrál Akadémia, integrál tanácsadó és körvezető' }
+    { label: 'Tanulmányok', value: 'Rendszerszemléletű szoftverfejlesztés Dániában' },
+    { label: 'Ami közel áll hozzám', value: 'Zene, tánc, történetek és természet' },
+    { label: 'Szakmai út', value: 'Integrál Akadémia' }
   ],
   ctaLabel: 'A teljes történetem',
   ctaRoute: 'rolam'
