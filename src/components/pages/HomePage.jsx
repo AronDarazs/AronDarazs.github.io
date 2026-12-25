@@ -7,7 +7,6 @@ import {
   helpTopics,
   fourPerspectives
 } from '../../data/brandContent';
-import { podcastData } from '../../data/mediaData';
 import { EditorialFrame } from '../common/EditorialFrame';
 
 export function HomePage({ onNavigate, onSelectTopic }) {
@@ -315,39 +314,26 @@ export function HomePage({ onNavigate, onSelectTopic }) {
         </div>
       </section> */}
 
-      {/* 8. PODCAST ÉS TARTALMAK */}
+      {/* 8. TOVÁBBI OLVASNIVALÓK */}
       <section className="section section-surface" id="tartalmak">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Podcast és tartalmak</span>
-            <h2 className="section-title">Hangok, történetek és gondolatok</h2>
+            <span className="eyebrow">Továbbgondolásra</span>
+            <h2 className="section-title">Olvasnivalók és háttér</h2>
             <p className="section-lead">
-              Beszélgetések és írások, amelyek segítenek más nézőpontból ránézni a döntéseidre, kapcsolataidra és hétköznapi tapasztalataidra.
+              Vannak kérdések, amelyekhez jó később is visszatérni. Itt találsz néhány kapaszkodót
+              a szemlélethez, a történetekhez és az önismerethez.
             </p>
           </div>
 
           <div className="grid-3">
-            <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
-              <span className="status-pill" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                <span className="status-dot" aria-hidden="true" />
-                {podcastData.status}
-              </span>
-              <h3>{podcastData.workingTitle} podcast</h3>
-              <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                A beszélgetésekben döntésekről, kapcsolatokról, kultúráról és önismeretről lesz szó.
-              </p>
-              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('podcast')}>
-                Podcast oldal →
-              </button>
-            </article>
-
             <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
               <span className="status-pill status-pill-forest" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
                 Olvasnivaló
               </span>
               <h3>Tudástár</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Közérthető háttéranyagok, amelyek új kérdéseket adhatnak az önismereti munkádhoz.
+                Írások népmesékről, jelképekről, a magyar kultúráról és az önismeret különböző megközelítéseiről.
               </p>
               <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('tudastar')}>
                 Cikkek olvasása →
@@ -356,15 +342,28 @@ export function HomePage({ onNavigate, onSelectTopic }) {
 
             <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
               <span className="status-pill status-pill-teal" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
-                Hamarosan
+                Szemlélet
               </span>
-              <h3>Digitális műhely</h3>
+              <h3>Hogyan dolgozom?</h3>
               <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
-                Digitális segédanyagok, feladatok és gyakorlatok készülnek az otthoni gyakorláshoz, többféle formátumban.
+                Az integrál szemlélet négy nézőpontja, a Tiszta Kommunikáció és a közös körök alapelvei.
               </p>
-              {/* <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('digitalis-muhely')}>
-                Projektek megtekintése →
-              </button> */}
+              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('szemlelet')}>
+                A szemlélet megismerése →
+              </button>
+            </article>
+
+            <article className="card" style={{ display: 'flex', flexDirection: 'column' }}>
+              <span className="status-pill" style={{ width: 'fit-content', marginBottom: '0.85rem' }}>
+                Bemutatkozás
+              </span>
+              <h3>Rólam</h3>
+              <p style={{ fontSize: '0.93rem', marginBottom: '1.25rem' }}>
+                Hogyan találkozott az életemben a rendszerszemlélet, a magyar népzene, a történetek és az integrál szemlélet?
+              </p>
+              <button type="button" className="btn btn-ghost" style={{ marginTop: 'auto', width: 'fit-content' }} onClick={() => go('rolam')}>
+                A történetem →
+              </button>
             </article>
           </div>
         </div>
