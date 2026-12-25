@@ -48,8 +48,6 @@ export function Footer({ onNavigate }) {
             <ul className="footer-links">
               <li><a href="#/szemlelet" className="footer-link" onClick={(e) => go(e, 'szemlelet')}>Szemlélet és AQAL</a></li>
               <li><a href="#/tudastar" className="footer-link" onClick={(e) => go(e, 'tudastar')}>Tudástár</a></li>
-              <li><a href="#/podcast" className="footer-link" onClick={(e) => go(e, 'podcast')}>{brandConfig.podcastWorkingTitle} podcast</a></li>
-              <li><span className="footer-link">Digitális műhely</span> <span className="status-pill">Hamarosan</span></li>
               <li><a href="#/rolam" className="footer-link" onClick={(e) => go(e, 'rolam')}>Rólam</a></li>
             </ul>
           </div>
