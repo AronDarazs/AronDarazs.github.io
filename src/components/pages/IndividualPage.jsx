@@ -39,11 +39,11 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
             </div>
             <div className="feature-split-media">
               <EditorialFrame
-                src="https://images.unsplash.com/photo-1758273240360-76b908e7582a?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000"
-                alt="Két nő beszélget egy világos, modern térben; egyikük figyelmesen hallgatja a másikat."
+                src="https://images.pexels.com/photos/23496459/pexels-photo-23496459.jpeg?cs=srgb&dl=pexels-silverkblack-23496459.jpg&fm=jpg"
+                alt="Fiatal felnőtt tanácsadó és kliens négyszemközti ülésen, egymással szemben, egy világos szobában."
                 slot="egyeni"
-                caption="Fotó: Vitaly Gariev / Unsplash"
-                ratio="4 / 3"
+                caption="Fotó: Vitaly Gariev / Pexels"
+                ratio="16 / 9"
               />
             </div>
           </div>
