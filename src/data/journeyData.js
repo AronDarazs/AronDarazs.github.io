@@ -1,35 +1,34 @@
 export const journeyData = [
   {
     step: "01",
-    badge: "Dánia és a rendszerszemlélet",
-    title: "Megtanulni összefüggésekben gondolkodni",
+    badge: "Dánia és az útkeresés",
+    title: "Rendszerek, mítoszok és a hazatérés gondolata",
     paragraphs: [
-      "Gimnáziumi éveim után Dániában tanultam rendszerszemléletű szoftverfejlesztést. Ez az időszak megerősítette bennem az összefüggések, a struktúrák és a különböző nézőpontok iránti érdeklődést.",
-      "A külföldön töltött évek sok szempontból jó és biztonságos időszakot jelentettek. Közben egyre inkább foglalkoztatni kezdett, mit jelent az otthonosság, a kulturális kötődés és a hazatérés."
-    ],
-    quote: "„A külföldön töltött évek alatt értettem meg igazán, mennyire fontos számomra az otthonosság és a kulturális kapcsolódás.”"
+      "Gimnázium után Dániába költöztem, és rendszerszemléletű szoftverfejlesztést tanultam. Szerettem azt a gondolkodásmódot, amelyben egy bonyolult rendszer apró részei lassan összeállnak valami érthető egésszé.",
+      "Közben a szabadidőmben egészen másfelé kalandoztam: mítoszokat olvastam, képeket gyűjtöttem különböző kultúrákról, és egyre többet foglalkoztam filozófiával, pszichológiával. Dániában jól éreztem magam, mégis egyre inkább hiányozni kezdett az otthonosság és az a kulturális közeg, amelyből érkeztem. Végül hazaköltöztem, hogy közelebbről is megismerjem a saját gyökereimet."
+    ]
   },
   {
     step: "02",
-    badge: "Kultúra és közösség",
-    title: "Közelebb kerülni a magyar kultúrához és a közös élményekhez",
+    badge: "Népzene és közösség",
+    title: "Egy táncház, amely új világot nyitott",
     paragraphs: [
-      "Hazatérésem után fokozatosan közelebb kerültem a magyar kultúrához, a közösségi alkalmakhoz, a zenéhez és a tánchoz. Ezek az élmények új kapcsolódási pontokat nyitottak meg számomra, és közelebb vittek ahhoz, hogyan formálják a közös történetek és hagyományok az összetartozás élményét.",
-      "Ezekben a tapasztalatokban az fogott meg, ahogyan az egyéni élmény találkozik a közösségivel: ahogyan a zene, a mozgás, a nyelv és a történetek közös teret teremtenek."
+      "Hazatérésem után eljutottam egy moldvai táncházba. Nagyon megfogott az élő zene, a tánc és az, ahogyan a közös ritmus összehozza az embereket. Ebből aztán komolyabb kaland lett: négy évig jártam az Óbudai Népzenei Iskolába, ahol erdélyi furulyán és moldvai kavalon tanultam. Később somogyi hosszúfurulyával és dorombbal is foglalkoztam, és saját sámándobot is készítettem.",
+      "A Kurultáj, az Everness és az Egyszólam népzenei tábor élményei tovább erősítették bennem, hogy a zene, a mese, a tánc és a közösségi együttlét mennyi mindent tud adni. Ezek nemcsak érdeklődési területek maradtak: ma is fontos részei annak, ahogyan a világhoz kapcsolódom."
     ],
     points: [
-      "Kapcsolódás a magyar kulturális hagyományokhoz és közösségekhez",
-      "Zenei és táncos élmények, közös alkalmak",
-      "A történetek, a nyelv és a hagyományok iránti érdeklődés"
+      "Négy év az Óbudai Népzenei Iskolában",
+      "Erdélyi furulya, moldvai kaval, somogyi hosszúfurulya és doromb",
+      "Táncházak, Kurultáj, Everness és Egyszólam népzenei tábor"
     ]
   },
   {
     step: "03",
     badge: "Integrál szemlélet",
-    title: "Különböző nézőpontok összekapcsolása",
+    title: "Amikor a különböző szálak összeértek",
     paragraphs: [
-      "Később rátaláltam Ken Wilber integrál elméletére, amely keretet adott ahhoz, hogy a rendszerszemléletű gondolkodást, a személyes tapasztalatokat és a kulturális-közösségi kérdéseket együtt vizsgáljam. Az Integrál Akadémián végeztem; diplomamunkám címe: „Magyar népi hagyományok integrál rendszerben”.",
-      "A munkámban azt vizsgáltam, hogyan kerülhetnek párbeszédbe a magyar kulturális hagyományok, a történetek, a testtudat és a közösségi tapasztalatok a mai ember önismeretével."
+      "Később rátaláltam Ken Wilber integrál elméletére. Az fogott meg benne, hogy nem kell választani a rendszerszerű gondolkodás, a személyes megélés, a test, a kapcsolatok vagy a kulturális háttér között: ezek mind hozzátartoznak ahhoz, ahogyan emberként jelen vagyunk a világban.",
+      "Az Integrál Akadémián végeztem, a diplomamunkám címe „Magyar népi hagyományok integrál rendszerben”. A képzés abban segített, hogy a korábbi érdeklődéseimet egy közös keretben tudjam továbbgondolni. Ma ezt a kíváncsiságot viszem magammal az egyéni beszélgetésekbe és a közösségi körökbe is."
     ],
     thesisHighlight: "Diplomamunka: Magyar népi hagyományok integrál rendszerben"
   }
