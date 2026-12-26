@@ -16,7 +16,7 @@ export const brandConfig = {
   location: 'Budapest (személyesen) és online',
   phone: '+36 20 621 1515', // Telefonszám: a megadásod után jelenik meg a Kapcsolat oldalon
   // Megjegyzés: véglegesítés előtt ellenőrizd a valós kapcsolati e-mail-címet
-  email: 'darazs.aron@integralhagyomany.hu',
+  email: 'arondarazs.integral@gmail.com',
   podcastWorkingTitle: 'Szóköz',
 
   copyrightYear: 2026,

@@ -62,7 +62,7 @@ export function Contact({ selectedService, onServiceChange }) {
                   <span className="m-icon"><EmailIcon width={18} height={18} /></span>
                   <div>
                     <strong>Email</strong>
-                    <a href="mailto:darazs.aron@integralhagyomany.hu">darazs.aron@integralhagyomany.hu</a>
+                    <a href="mailto:arondarazs.integral@gmail.com">arondarazs.integral@gmail.com</a>
                   </div>
                 </div>
                 <div className="meta-row">

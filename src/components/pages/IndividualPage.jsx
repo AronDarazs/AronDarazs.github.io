@@ -42,7 +42,6 @@ export function IndividualPage({ onNavigate, onSelectTopic }) {
                 src="https://images.pexels.com/photos/23496459/pexels-photo-23496459.jpeg?cs=srgb&dl=pexels-silverkblack-23496459.jpg&fm=jpg"
                 alt="Fiatal felnőtt tanácsadó és kliens négyszemközti ülésen, egymással szemben, egy világos szobában."
                 slot="egyeni"
-                caption="Fotó: Vitaly Gariev / Pexels"
                 ratio="16 / 9"
               />
             </div>

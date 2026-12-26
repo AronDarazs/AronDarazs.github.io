@@ -16,12 +16,11 @@ export const journeyData = [
     title: "Zene, mozgás és a közösségi rítus",
     paragraphs: [
       "Hazaköltözésem után meghívtak egy moldvai táncházba, ahol egy teljesen új világ tárult fel előttem. Annyira magával ragadott az élmény, hogy népi hangszereken kezdtem tanulni: az Óbudai Népzenei Iskolába négy évig jártam, ahol erdélyi furulyán és moldvai kavalon tanultam, mellette somogyi hosszúfurulyán, dorombon játszottam, és egy közösségi rituálé keretében elkészítettem a saját sámándobomat is.",
-      "Részt vettem a Kurultáj és az Everness fesztiválokon, valamint az Egyszólam népzenei táborban. Itt értettem meg, hogy a zene, a tánc, a nyelv, a mese, a rítus és a megtartó közösség egymást éltető rétegek, amelyek együtt formálják a belső világunkat."
+      "Részt vettem számos kultúrális és hagyományőrző táborokban és fesztiválokon. Itt értettem meg, hogy a zene, a tánc, a nyelv, a mese, a rítus és a megtartó közösség egymást éltető rétegek, amelyek együtt formálják a belső világunkat."
     ],
     points: [
-      "4 év az Óbudai Népzenei Iskolában (erdélyi furulya, moldvai kaval)",
-      "Somogyi hosszúfurulya, doromb és saját készítésű sámándob",
-      "Moldvai táncházak, Kurultáj, Everness és Egyszólam tábori tapasztalások",
+      "Táncházak, kultúrális és hagyományörző események",
+      "Tanulmányok népi és sámán hangszereken",
       "A népmese, népzene és rítus mint élő önismereti nyelv"
     ]
   },

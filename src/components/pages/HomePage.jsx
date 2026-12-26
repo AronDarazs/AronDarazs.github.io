@@ -56,7 +56,6 @@ export function HomePage({ onNavigate, onSelectTopic }) {
               <EditorialFrame
                 src="/images/aron-darazs-portrait.jpg"
                 alt="Darázs Áron portréja, természetes és közvetlen megjelenésben"
-                caption="Darázs Áron · Integrál tanácsadó és közösségi körvezető"
                 ratio="4 / 5"
                 className="personal-portrait-frame"
               />
